@@ -7,17 +7,15 @@
 \let\addcontentsline\paperaddcontentsline
 \usepackage{subcaption}
 \hypersetup{pdflinkmargin=0pt,bookmarksnumbered=true,bookmarksdepth=2}
+% Keep a bibliography entry and its clickable address in the same column.
+\AddToHook{env/thebibliography/begin}{\interlinepenalty=10000}
 \AddToHook{cmd/bibsection/after}{\addcontentsline{toc}{section}{\refname}}
-\newcommand{\objectref}[2]{\hyperref[#2]{#1~\ref*{#2}}}
-% Place an anchor at each definition without changing the current float or equation label.
-\DeclareRobustCommand{\symdef}[1]{\raisebox{.8\baselineskip}[0pt][0pt]{\hypertarget{symbol.#1}{}}}
-\DeclareRobustCommand{\symref}[2]{\hyperlink{symbol.#1}{#2}}
 \newcommand{\doi}[1]{doi: \href{https://doi.org/#1}{\begingroup\urlstyle{rm}\nolinkurl{#1}\endgroup}}
-\newcommand{\studycode}{%
+\newcommand{\studyavailability}{%
   \ificmlshowauthors
-    \href{https://github.com/hojiahao/same-graph-different-verdict}{study code and replay records}%
+    We provide \href{https://github.com/hojiahao/same-graph-different-verdict}{study code and replay records} for the matched redraws.%
   \else
-    \hyperlink{review.code}{supplementary code and replay records}%
+    The supplementary material includes the analysis scripts and per-target decisions for the matched companion redraws.%
   \fi}
 \icmltitlerunning{Batch Effects in Graph Out-of-Distribution Detection}
 \begin{document}
@@ -35,6 +33,7 @@
 \begin{NoHyper}\printAffiliationsAndNotice{}\end{NoHyper}
 \input{sections/abstract}
 \input{sections/study}
+\paragraph{Code and data.} \studyavailability{}
 \section*{Impact Statement}\addcontentsline{toc}{section}{Impact Statement}
 A detector can change which molecule or file-system block it flags when other graphs enter the same batch. Recording batch membership alongside each alert would allow operators to reproduce such decisions.
 \section*{AI Disclosure Statement}\addcontentsline{toc}{section}{AI Disclosure Statement}
@@ -47,8 +46,4 @@ OpenAI Codex assisted with experimental design, implementation, analysis and man
 \input{sections/thresholds}
 \clearpage
 \input{sections/hdfs-details}
-\ificmlshowauthors\else
-\paragraph[Supplementary code and replay records.]{\hypertarget{review.code}{Supplementary code and replay records.}}
-Download \texttt{Same-Graph-Review-Code.zip} from this submission's supplementary materials. It contains the analysis code and per-target records for the matched companion redraws.
-\fi
 \end{document}

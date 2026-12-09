@@ -1,8 +1,8 @@
 # Same Graph, Different Verdict?
 
-Upload this directory to Overleaf and select **ICML2027-Graph-Batch-Effects.tex** as the main document. Compile with pdfLaTeX. The default ICML review format hides the author block. Its first-page code link opens the supplement instructions at the end of Appendix B. Upload the review PDF and the separate `Same-Graph-Review-Code.zip` as manuscript and supplementary material, respectively. The editable source contains the author details.
+Upload this directory to Overleaf and select **ICML2027-Graph-Batch-Effects.tex** as the main document. Compile with pdfLaTeX. The default ICML review format hides the author block. The code and data paragraph at the end of the discussion describes the supplementary material. The review PDF and the anonymous code supplement are separate submission files. The editable source contains the author details.
 
-For a signed preprint, replace `\usepackage{icml2027}` with `\usepackage[preprint]{icml2027}`. The conference `accepted` option also displays the author details. Both signed modes link the first-page code text to the public study repository.
+For a signed preprint, replace `\usepackage{icml2027}` with `\usepackage[preprint]{icml2027}`. The conference `accepted` option also displays the author details. Both signed modes link the code and data paragraph to the public study repository.
 
 ```sh
 pdflatex ICML2027-Graph-Batch-Effects
