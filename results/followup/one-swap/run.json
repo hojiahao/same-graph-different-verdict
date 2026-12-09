@@ -1,0 +1,9 @@
+{
+  "code_sha256": "6d4fda5299cf3c8f60a88632308e847440a06f815e6beee2197272ae8385a952",
+  "protocol_sha256": "7ac8b47268b21a24020d664db6fb6dbd105883301df357e7728e09ae52cb5dae",
+  "run_py_sha256": "3275627ce76ea655a20a0739dca7eeed686d251e41e6b52ae2c8a8b64b0d78ad",
+  "split_sha256": "68994f9cbe558b00b587fb94bac534ebb7146f10ba2aff8b70b22f6e7f89c088",
+  "numpy": "2.5.5",
+  "python": "3.12.13",
+  "guard_score_units": 1e-10
+}

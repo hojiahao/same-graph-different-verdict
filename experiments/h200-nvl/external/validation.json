@@ -1,0 +1,16 @@
+{
+  "fits": 9,
+  "literal_forward_checks": 216,
+  "literal_decision_disagreements": 0,
+  "max_literal_abs_score_discrepancy": 0.00011029341655444114,
+  "paired_target_trials_per_detector": 32616,
+  "control_direct_test_target_forwards": 97848,
+  "control_source_flips": 0,
+  "control_redraw_flips": 0,
+  "control_max_abs_delta": 0.0,
+  "sum_training_seconds": 543.6446800297126,
+  "sum_audit_seconds": 59.27955664182082,
+  "gpu": [
+    "NVIDIA H200 NVL"
+  ]
+}

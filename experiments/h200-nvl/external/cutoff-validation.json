@@ -1,0 +1,9 @@
+{
+  "calibration_forwards": 1350,
+  "close_test_forwards": 12,
+  "decision_disagreements": {
+    "calibration": 0,
+    "test": 0
+  },
+  "max_cutoff_abs_error": 1.5054076413889561e-05
+}

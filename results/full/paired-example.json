@@ -1,0 +1,74 @@
+{
+  "pair": "BZR-COX2",
+  "seed": 41,
+  "batch": 16,
+  "repeat": 0,
+  "target": "BZR:99",
+  "target_is_ood": false,
+  "ordinal_in_manifest_test_targets": 47,
+  "selection": "First test target in manifest order with an ID/OOD peer decision change in repetition zero.",
+  "settings": {
+    "id": {
+      "peers": [
+        "BZR:102",
+        "BZR:233",
+        "BZR:336",
+        "BZR:395",
+        "BZR:341",
+        "BZR:188",
+        "BZR:393",
+        "BZR:1",
+        "BZR:305",
+        "BZR:149",
+        "BZR:387",
+        "BZR:391",
+        "BZR:75",
+        "BZR:145",
+        "BZR:119"
+      ],
+      "direct": {
+        "b": 0.05668935924768448,
+        "n": 1.4303802251815796,
+        "cross": 2.718071460723877,
+        "g": 2.581882953643799,
+        "full": 139.04568481445312
+      },
+      "replay_full": 139.04568677022525,
+      "cutoff": 138.95921508969198,
+      "predicted_ood": true,
+      "correct": false
+    },
+    "ood": {
+      "peers": [
+        "COX2:467",
+        "COX2:2",
+        "COX2:431",
+        "COX2:370",
+        "COX2:109",
+        "COX2:106",
+        "COX2:276",
+        "COX2:358",
+        "COX2:365",
+        "COX2:350",
+        "COX2:263",
+        "COX2:298",
+        "COX2:95",
+        "COX2:129",
+        "COX2:57"
+      ],
+      "direct": {
+        "b": 0.05668935924768448,
+        "n": 1.4303802251815796,
+        "cross": 2.718071222305298,
+        "g": 1.8086519241333008,
+        "full": 137.18246459960938
+      },
+      "replay_full": 137.1824768271885,
+      "cutoff": 138.95921508969198,
+      "predicted_ood": false,
+      "correct": true
+    }
+  },
+  "change": "corrected",
+  "checkpoint_sha256": "7e1439a3a644ec31054f1673d29a373f318244120a91e4698593ea3262b205d1"
+}

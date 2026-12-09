@@ -1,0 +1,138 @@
+{
+  "numpy": "2.5.5",
+  "model_checks": [
+    {
+      "model": "AIDS-DHFR-17",
+      "export_sha256": "e1ca4c8af075329b6488abb26245d8dd32716115f5aedf5241677a8c7ac11ae1",
+      "panels_sha256": "d025672bf5ec53089e718e75e49b687c2e9a5a1f863df6718a0619878080d478",
+      "replay_sha256": "4450abf4ea0b3738a659ee7d7dbc679a42f9beb3374fb0b910037cca18c3ac15",
+      "independent_deque_checks": 248,
+      "max_deque_error": 7.105427357601002e-15,
+      "archived_start_end_max_error": 7.105427357601002e-15,
+      "fixed_history_mismatches": 0,
+      "live_history_mismatches": 0,
+      "paired_control_max_error": 0.0,
+      "start_end_decision_mismatches": 0
+    },
+    {
+      "model": "AIDS-DHFR-41",
+      "export_sha256": "c3f1ac479eaf9d66203a4b5d375c5a1b5036228ad7d57c3ff67614268ac1b65b",
+      "panels_sha256": "415be0d34e790f25a330af40f6fcb142c25ade76949edab33d34352b59bcc34a",
+      "replay_sha256": "976241926fda690f20490f393780683b43a7cba191df483de02574a26f3303c1",
+      "independent_deque_checks": 248,
+      "max_deque_error": 7.105427357601002e-15,
+      "archived_start_end_max_error": 3.552713678800501e-15,
+      "fixed_history_mismatches": 0,
+      "live_history_mismatches": 0,
+      "paired_control_max_error": 0.0,
+      "start_end_decision_mismatches": 0
+    },
+    {
+      "model": "AIDS-DHFR-73",
+      "export_sha256": "8eab9ec1231d6139f75bc81bf9c3250729c79750c0b4a9e7e1d5ddf9bdeb15e1",
+      "panels_sha256": "27742722ead56a791ea7d0872299b0472e75f00358571c55d1555238d3a598c0",
+      "replay_sha256": "ae0b0bc0e8cb5f13e1ad781847d9e0ebdf75045a694b95f92015c70a797fa3ae",
+      "independent_deque_checks": 248,
+      "max_deque_error": 5.329070518200751e-15,
+      "archived_start_end_max_error": 7.105427357601002e-15,
+      "fixed_history_mismatches": 0,
+      "live_history_mismatches": 0,
+      "paired_control_max_error": 0.0,
+      "start_end_decision_mismatches": 0
+    },
+    {
+      "model": "BZR-COX2-17",
+      "export_sha256": "0fb34781549d9707dd3c17ce14c280732445fb7023b4f599255deab54f5c48f9",
+      "panels_sha256": "5226e30c03125ba878c7bb3c9e07d30d790b7b1b588090628e82c7cf40924508",
+      "replay_sha256": "0b8e59132ad8d20cf307f096507adf3b1c5b937dc1348b1b09255c3c8e749005",
+      "independent_deque_checks": 248,
+      "max_deque_error": 2.842170943040401e-14,
+      "archived_start_end_max_error": 0.0,
+      "fixed_history_mismatches": 0,
+      "live_history_mismatches": 0,
+      "paired_control_max_error": 0.0,
+      "start_end_decision_mismatches": 0
+    },
+    {
+      "model": "BZR-COX2-41",
+      "export_sha256": "a622b1c26d96b8ca29eea34b667af63640c028ce8229e6f1eceebed110e40be4",
+      "panels_sha256": "6bf06d3bd9a5b8b304d3b02264279ac46d0d6a44486f08f4ec472e35666cbc05",
+      "replay_sha256": "a737b8c01649d6716a5368528ab996c6b2948988916923f771230eb8220717b7",
+      "independent_deque_checks": 248,
+      "max_deque_error": 2.842170943040401e-14,
+      "archived_start_end_max_error": 0.0,
+      "fixed_history_mismatches": 0,
+      "live_history_mismatches": 0,
+      "paired_control_max_error": 0.0,
+      "start_end_decision_mismatches": 0
+    },
+    {
+      "model": "BZR-COX2-73",
+      "export_sha256": "2145cbf00b327c42d60cc414544b868846c1ffc94b8930cdd33e4b5e3333a557",
+      "panels_sha256": "401d6ed2537e4a826dd3559b7bad53a3971f8bfa50b8321c6a12395fb4d21774",
+      "replay_sha256": "dc8f128e4416b4ab13fd2d90acbd7e0f8a7656373abaae0a926f1e3741cace5a",
+      "independent_deque_checks": 248,
+      "max_deque_error": 2.842170943040401e-14,
+      "archived_start_end_max_error": 0.0,
+      "fixed_history_mismatches": 0,
+      "live_history_mismatches": 0,
+      "paired_control_max_error": 0.0,
+      "start_end_decision_mismatches": 0
+    },
+    {
+      "model": "ENZYMES-PROTEINS-17",
+      "export_sha256": "12c8866b2dbc322e852a36e9c3b384af5a28ca93eaac4b2cf584f8549a26b683",
+      "panels_sha256": "add0b011e7ea142fefbca179136579719723d5ac37f0f3ce0fb3af31b78eb082",
+      "replay_sha256": "9fd0803e99162e9a2c6ef47bbe914cd5b90cc5e6c2e0c1b69c03cda895cae114",
+      "independent_deque_checks": 248,
+      "max_deque_error": 3.552713678800501e-15,
+      "archived_start_end_max_error": 0.0,
+      "fixed_history_mismatches": 0,
+      "live_history_mismatches": 0,
+      "paired_control_max_error": 0.0,
+      "start_end_decision_mismatches": 0
+    },
+    {
+      "model": "ENZYMES-PROTEINS-41",
+      "export_sha256": "398ee28098f0f87aee04d91637ade111badf0af7a2bba37ebcbd738d3d3757b7",
+      "panels_sha256": "42fcf45cba445df7df6ee3f920e4d3a62791edc5157fe6d5249f4b1ba6e3aaec",
+      "replay_sha256": "126bd3144e5b9d72f1d5db85142ec277d1d36ca12251ccc7cb31d97c03e552db",
+      "independent_deque_checks": 248,
+      "max_deque_error": 3.552713678800501e-15,
+      "archived_start_end_max_error": 0.0,
+      "fixed_history_mismatches": 0,
+      "live_history_mismatches": 0,
+      "paired_control_max_error": 0.0,
+      "start_end_decision_mismatches": 0
+    },
+    {
+      "model": "ENZYMES-PROTEINS-73",
+      "export_sha256": "ba19398f72e7af5b77877fc1e5ca10f659159ba728c6b6678425975efd192c4d",
+      "panels_sha256": "bb4a00cb2194c5e45bc4d2f138c799d0899183c47403859b9926c71509e2cbe0",
+      "replay_sha256": "8660295072879b6eafb4910d13ce3b1b801707d41e2375720a65b1edfc6b33a3",
+      "independent_deque_checks": 248,
+      "max_deque_error": 3.552713678800501e-15,
+      "archived_start_end_max_error": 0.0,
+      "fixed_history_mismatches": 0,
+      "live_history_mismatches": 0,
+      "paired_control_max_error": 0.0,
+      "start_end_decision_mismatches": 0
+    }
+  ],
+  "split_sha256": "68994f9cbe558b00b587fb94bac534ebb7146f10ba2aff8b70b22f6e7f89c088",
+  "protocol_sha256": "c7ccfd6b948e2e2464b03dba48549a403d97e116dfd270e1376df18f5ffa1a2f",
+  "axes": [
+    "clean or stress",
+    "step before next update",
+    "repeat",
+    "target"
+  ],
+  "control_axes": [
+    "repeat",
+    "target"
+  ],
+  "delay_codes": {
+    "-1": "ineligible",
+    "-2": "censored at 15"
+  }
+}

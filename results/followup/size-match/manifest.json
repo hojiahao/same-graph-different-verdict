@@ -1,0 +1,155 @@
+{
+  "python": "3.12.13",
+  "numpy": "2.2.6",
+  "arm_order": [
+    "id",
+    "id2",
+    "ood",
+    "ood2"
+  ],
+  "repeats": 12,
+  "npz_peer_index": "zero-based index into graph_ids",
+  "npz_score_axes": [
+    "arm",
+    "repeat",
+    "target"
+  ],
+  "independent_template_repeat_offsets": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "bootstrap_seed": 824109,
+  "bootstrap_repeats": 5000,
+  "split_sha256": "68994f9cbe558b00b587fb94bac534ebb7146f10ba2aff8b70b22f6e7f89c088",
+  "archive_sha256": {
+    "AIDS": "ef65a8095846588ffd6e17f95c1968a247d8ada7295a61209c401bda23d19ab9",
+    "DHFR": "c88ed128a632d2e9b04838b9c752537caddb3c4dd8f9fadc8fa898c5c3f08dc4",
+    "BZR": "584cb76f63cf5d0459cabfa254603b4e89823de0c03c96d60ab338f2d71a8b55",
+    "COX2": "aad0f932851a9ee308b3b65bb23d9eb94d4072de9593e988090ae837fa17c430"
+  },
+  "program_sha256": "8e34e5f8593df4b0ada59f670c4537254b3e1e19a38d1d539045cd585fa8c952",
+  "inputs": [
+    {
+      "pair": "AIDS-DHFR",
+      "seed": 17,
+      "batch": 8,
+      "threshold": -14.004480108184364,
+      "export_sha256": "1147a0db4ed54bb14b3306cf03a65567e2497e8716673b07835a64f3535942e5",
+      "checkpoint_sha256": "606ad6f107ea8d9db335e87c7992c8fcfec0c258becd1dc0a38aef01b04f1467",
+      "replay_summary_sha256": "787c58dca359125eb4fd864be595e806541cb2d92cbdb427ff30f9d3c2f7d4b3",
+      "replay_scores_sha256": "1c59f612b5a1c54a91a4293570994aa9ad7fe5d5a2149b045e8eda6c9f3f6585"
+    },
+    {
+      "pair": "AIDS-DHFR",
+      "seed": 17,
+      "batch": 16,
+      "threshold": -12.460968907902,
+      "export_sha256": "1147a0db4ed54bb14b3306cf03a65567e2497e8716673b07835a64f3535942e5",
+      "checkpoint_sha256": "606ad6f107ea8d9db335e87c7992c8fcfec0c258becd1dc0a38aef01b04f1467",
+      "replay_summary_sha256": "8f9baef5b46b1fb49e04ff5c50dc80e8f77a8ae85d014944df92ff617d727dc1",
+      "replay_scores_sha256": "002ba4cb93eebb6c3c53d788f6ed10f7e3ac4414fc3cfebc09271d314a7111a8"
+    },
+    {
+      "pair": "AIDS-DHFR",
+      "seed": 41,
+      "batch": 8,
+      "threshold": -19.70045357228861,
+      "export_sha256": "0a2dce4e357c799f3d78859012f17856246659dd36fd26692028de4d7757c40d",
+      "checkpoint_sha256": "24bb352f12f7f7090f71d58ecfe1b4c5e07830576d6468fd70efb5525bff4b01",
+      "replay_summary_sha256": "ccc9a3574ee7266f6f02900cfe65d9b4ab7fd38170b0919b9f262ba071a9c4a7",
+      "replay_scores_sha256": "ce00ebfb36c18f0ae18a18bee0653f18ad73908d9dca751cb8acb5748fbb8756"
+    },
+    {
+      "pair": "AIDS-DHFR",
+      "seed": 41,
+      "batch": 16,
+      "threshold": -18.241562113915442,
+      "export_sha256": "0a2dce4e357c799f3d78859012f17856246659dd36fd26692028de4d7757c40d",
+      "checkpoint_sha256": "24bb352f12f7f7090f71d58ecfe1b4c5e07830576d6468fd70efb5525bff4b01",
+      "replay_summary_sha256": "fb92e610a85ce989b9f980a546ff20863076f233400c75a8054bedb2149778d3",
+      "replay_scores_sha256": "3b30c48d1c3b8fb8c0721ad350a7baf3f35a6c11563c9e31533305b9582ed6ff"
+    },
+    {
+      "pair": "AIDS-DHFR",
+      "seed": 73,
+      "batch": 8,
+      "threshold": -11.992683640664634,
+      "export_sha256": "7c56aa74a24cdf60f191c729fd11a124e0536a5dc53e568ad002748775eb6ee2",
+      "checkpoint_sha256": "65548ab7957e3d22de7ae962b31238664685e5d06c7b056c6c8de4a86d71a13d",
+      "replay_summary_sha256": "00389c3d0cc384bfdfbdd6e292cae7aa8dace2f35ff918c4697e747364d0b7fd",
+      "replay_scores_sha256": "8b63a4074196d6e35705e6ca925160bcd8de6bb4ce42dc6dabae353927ad4e70"
+    },
+    {
+      "pair": "AIDS-DHFR",
+      "seed": 73,
+      "batch": 16,
+      "threshold": -10.238851246527894,
+      "export_sha256": "7c56aa74a24cdf60f191c729fd11a124e0536a5dc53e568ad002748775eb6ee2",
+      "checkpoint_sha256": "65548ab7957e3d22de7ae962b31238664685e5d06c7b056c6c8de4a86d71a13d",
+      "replay_summary_sha256": "2601979eb5efb1bc641fa94b688b44e644d8b32bf87dca8c398f16b4ac19fde4",
+      "replay_scores_sha256": "1909fb9da22edaf14a416aa4d36020ab58b697f3783d99d74243231ae8ad207d"
+    },
+    {
+      "pair": "BZR-COX2",
+      "seed": 17,
+      "batch": 8,
+      "threshold": 194.4634925946073,
+      "export_sha256": "9153dfb9eae8ebee11396a5897832826f885ef4639ee98fdbd16c1797a4878b4",
+      "checkpoint_sha256": "fc2dbf28c274576098cf2ff7443c27a0a014c5d9c7fb49244c895e452aaf437c",
+      "replay_summary_sha256": "2fd7a26c984042f7fefbde500931398f911e5a749c280536262c22439c06525d",
+      "replay_scores_sha256": "8184f56550d6c1151632f9d7b5582133f48a991f0bf4636f21a92984a05238d1"
+    },
+    {
+      "pair": "BZR-COX2",
+      "seed": 17,
+      "batch": 16,
+      "threshold": 195.5121397694297,
+      "export_sha256": "9153dfb9eae8ebee11396a5897832826f885ef4639ee98fdbd16c1797a4878b4",
+      "checkpoint_sha256": "fc2dbf28c274576098cf2ff7443c27a0a014c5d9c7fb49244c895e452aaf437c",
+      "replay_summary_sha256": "e9226ba42f61a7359938c76dd78efce035755918cba036fb1fde743f4dac9264",
+      "replay_scores_sha256": "0c9c2e2f369b89f7ea5d93a24d2986b78ea8dd117570a424bf13ef51b47c5f71"
+    },
+    {
+      "pair": "BZR-COX2",
+      "seed": 41,
+      "batch": 8,
+      "threshold": 137.4569298825071,
+      "export_sha256": "d82ef768caff4f1f86f14245ad212a3b7da7cee313927d996fb1c5f51bbdccd6",
+      "checkpoint_sha256": "7e1439a3a644ec31054f1673d29a373f318244120a91e4698593ea3262b205d1",
+      "replay_summary_sha256": "7a6b92829e52258355558a12dda6789b8d9b28000dabc8a07cc3ff18c1abd4d6",
+      "replay_scores_sha256": "01856153ec00b892d03dc6a0ae9c157cdb67c086ac5a35f7cdc216d2670d7f3b"
+    },
+    {
+      "pair": "BZR-COX2",
+      "seed": 41,
+      "batch": 16,
+      "threshold": 138.95921508969198,
+      "export_sha256": "d82ef768caff4f1f86f14245ad212a3b7da7cee313927d996fb1c5f51bbdccd6",
+      "checkpoint_sha256": "7e1439a3a644ec31054f1673d29a373f318244120a91e4698593ea3262b205d1",
+      "replay_summary_sha256": "2f93c76363740ccda13ad3171a0d3f6771780b6cc1c7fc546a3754949488ea2d",
+      "replay_scores_sha256": "9204fbeff5be00c7ff940b58c2fb5e1c013bc2bf70d00785ea6dd1884455ba36"
+    },
+    {
+      "pair": "BZR-COX2",
+      "seed": 73,
+      "batch": 8,
+      "threshold": 52.678015364419345,
+      "export_sha256": "a7c16fba5ae195bd11a458b4ab5a95e97e8db9eef034dfee06fa80ebad6a11e1",
+      "checkpoint_sha256": "003d40f88ffc09352a1b04a8df2bb23d742f350b7912b7240796c71086625d3d",
+      "replay_summary_sha256": "203dc58ca87458f07a82da032085cb19462f2d197ff5665d6e536985cc1e8a56",
+      "replay_scores_sha256": "e8c142bf98dd64a3effa7569500a559fcf22c72c7ed724626e49ca42f34387f1"
+    },
+    {
+      "pair": "BZR-COX2",
+      "seed": 73,
+      "batch": 16,
+      "threshold": 54.20304440179392,
+      "export_sha256": "a7c16fba5ae195bd11a458b4ab5a95e97e8db9eef034dfee06fa80ebad6a11e1",
+      "checkpoint_sha256": "003d40f88ffc09352a1b04a8df2bb23d742f350b7912b7240796c71086625d3d",
+      "replay_summary_sha256": "e8990609f2575745bd7e4e24b49b3e7931cb2eaf583a946b6d7ab24c52be8faf",
+      "replay_scores_sha256": "77097e529a63e4ffa1c5b4694f3472af0ca1cbf53712a26b7633076f5b8b779b"
+    }
+  ]
+}

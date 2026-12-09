@@ -1,0 +1,51 @@
+{
+  "python": "3.12.13",
+  "numpy": "2.2.6",
+  "pairs": [
+    [
+      "AIDS",
+      "DHFR"
+    ],
+    [
+      "BZR",
+      "COX2"
+    ],
+    [
+      "ENZYMES",
+      "PROTEINS"
+    ]
+  ],
+  "seeds": [
+    17,
+    41,
+    73
+  ],
+  "batch_sizes": [
+    8,
+    16,
+    32
+  ],
+  "repeats": 12,
+  "temperature": 0.2,
+  "alpha": 0.05,
+  "ridge": 0.1,
+  "dimensions": 6,
+  "archives_sha256": {
+    "AIDS": "ef65a8095846588ffd6e17f95c1968a247d8ada7295a61209c401bda23d19ab9",
+    "DHFR": "c88ed128a632d2e9b04838b9c752537caddb3c4dd8f9fadc8fa898c5c3f08dc4",
+    "BZR": "584cb76f63cf5d0459cabfa254603b4e89823de0c03c96d60ab338f2d71a8b55",
+    "COX2": "aad0f932851a9ee308b3b65bb23d9eb94d4072de9593e988090ae837fa17c430",
+    "ENZYMES": "13d832eb6ffa084192daf6e5750250028a18437ee692c38d29a10cd60e18aaf4",
+    "PROTEINS": "2da8de15284b88edabca2888ce5444d62f364ed41159260977088c4e53d4d848"
+  },
+  "dataset_graph_counts": {
+    "AIDS": 2000,
+    "DHFR": 756,
+    "BZR": 405,
+    "COX2": 467,
+    "ENZYMES": 600,
+    "PROTEINS": 1113
+  },
+  "source_url_template": "https://www.chrsmrrs.com/graphkerneldatasets/{name}.zip",
+  "hgood_commit": "609ec1f5ca12a42f8e81e12b8400e9db19f2cfbc"
+}

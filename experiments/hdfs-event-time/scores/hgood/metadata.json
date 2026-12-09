@@ -1,0 +1,29 @@
+{
+  "model": "hgood",
+  "calibration_count": 37184,
+  "calibration_interval": [
+    1226332623,
+    1226358755
+  ],
+  "calibration_excluded_tail": 12,
+  "nominal_fpr": 0.05,
+  "empirical_calibration_fpr": 0.049940834767641995,
+  "cutoff": 69.03319497929677,
+  "test_count": 288992,
+  "test_excluded_tail": 6,
+  "test_interval": [
+    1226370703,
+    1226401481
+  ],
+  "static_control": {
+    "cutoff": 69.14142195903806,
+    "fp": 7312,
+    "fn": 6304,
+    "across_order_mismatches": 0
+  },
+  "n_unique_test_graphs": 766,
+  "elapsed_seconds": 20.886496717997943,
+  "time_bins_15min": 35,
+  "time_bins_60min": 10,
+  "numpy": "2.5.5"
+}

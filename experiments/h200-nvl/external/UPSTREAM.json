@@ -1,0 +1,47 @@
+{
+  "commit": "89d00d0784014571ec8ef40e2e5ae64293037984",
+  "tree": "e31ba8fd64add595b873ab908acc006257ec6a93",
+  "repository": "https://github.com/yixinliu233/G-OOD-D",
+  "files": [
+    {
+      "path": "LICENSE.md",
+      "sha256": "e7afca23eca7dfccbcdc97782c68afa0b3d8c3a7912a66090bb76f172102ddc1",
+      "git_blob_sha1": "adac0c6c41d746904f4555a986590040b2017d6c"
+    },
+    {
+      "path": "README.md",
+      "sha256": "30b6323ceee2744d28480db6c0890229218ff0da5e1cf7da07c0f26b87e715a0",
+      "git_blob_sha1": "faa87b7f5522e5244bdd93c3eb8974d7fabffb8e"
+    },
+    {
+      "path": "data_loader.py",
+      "sha256": "3ab7a1f7b7c6523acbec1103cd752f45365e544263345c33acc57040cdf9daf3",
+      "git_blob_sha1": "9ee58cdf536779c3e6ef6271118fa3c47ae385ee"
+    },
+    {
+      "path": "main.py",
+      "sha256": "e417e7ac2224537ae50a0b4df211da05c0de82b6914db3e8056af6d8a85df414",
+      "git_blob_sha1": "04741a655650f83239923282ca561d9ee9acc0b7"
+    },
+    {
+      "path": "model.py",
+      "sha256": "685c239ca229c703cadbe662d17b845453e5dfac07d3a201fce1630459e25129",
+      "git_blob_sha1": "5933df55b8a51bd3ee158726199299cff5441d03"
+    },
+    {
+      "path": "script/oodd_AIDS+DHFR.sh",
+      "sha256": "5c366fb3634320cf48d7df7c60bd276e4ded3dd1be66b63e09ee3e7d54bf7e1a",
+      "git_blob_sha1": "29e4431b46676c1d9745104ee32d05c0b223ffc4"
+    },
+    {
+      "path": "script/oodd_BZR+COX2.sh",
+      "sha256": "fe956a1d9ff652c72eec1f562fb658b3cfd6ee3e04ad0503fe2e7f5dc002d371",
+      "git_blob_sha1": "331445ea6e25bf7557eee403c7a29d4f240fa102"
+    },
+    {
+      "path": "script/oodd_ENZYMES+PROTEINS.sh",
+      "sha256": "a6e2b600d4196975ef0a85642eb8a7c16768d55a52c7266f7520781b7f45084d",
+      "git_blob_sha1": "eebe5a44150ff16f8d1db0ab61db8e79b5cb7c3e"
+    }
+  ]
+}

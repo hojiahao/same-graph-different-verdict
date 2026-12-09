@@ -1,0 +1,260 @@
+{
+  "fits": 6,
+  "rows": [
+    {
+      "study": "policy",
+      "path": "calibration.csv",
+      "checked_records_or_arrays": 1080
+    },
+    {
+      "study": "policy",
+      "path": "intervals.csv",
+      "checked_records_or_arrays": 24
+    },
+    {
+      "study": "policy",
+      "path": "matched-recall.csv",
+      "checked_records_or_arrays": 576
+    },
+    {
+      "study": "policy",
+      "path": "parameters.csv",
+      "checked_records_or_arrays": 6
+    },
+    {
+      "study": "policy",
+      "path": "scores/AIDS-DHFR-17-B16.csv.gz",
+      "checked_records_or_arrays": 7200
+    },
+    {
+      "study": "policy",
+      "path": "scores/AIDS-DHFR-41-B16.csv.gz",
+      "checked_records_or_arrays": 7200
+    },
+    {
+      "study": "policy",
+      "path": "scores/AIDS-DHFR-73-B16.csv.gz",
+      "checked_records_or_arrays": 7200
+    },
+    {
+      "study": "policy",
+      "path": "scores/BZR-COX2-17-B16.csv.gz",
+      "checked_records_or_arrays": 1512
+    },
+    {
+      "study": "policy",
+      "path": "scores/BZR-COX2-41-B16.csv.gz",
+      "checked_records_or_arrays": 1512
+    },
+    {
+      "study": "policy",
+      "path": "scores/BZR-COX2-73-B16.csv.gz",
+      "checked_records_or_arrays": 1512
+    },
+    {
+      "study": "policy",
+      "path": "summary.csv",
+      "checked_records_or_arrays": 32
+    },
+    {
+      "study": "one-swap",
+      "path": "panels/AIDS-DHFR-17.csv.gz",
+      "checked_records_or_arrays": 7200
+    },
+    {
+      "study": "one-swap",
+      "path": "panels/AIDS-DHFR-41.csv.gz",
+      "checked_records_or_arrays": 7200
+    },
+    {
+      "study": "one-swap",
+      "path": "panels/AIDS-DHFR-73.csv.gz",
+      "checked_records_or_arrays": 7200
+    },
+    {
+      "study": "one-swap",
+      "path": "panels/BZR-COX2-17.csv.gz",
+      "checked_records_or_arrays": 1512
+    },
+    {
+      "study": "one-swap",
+      "path": "panels/BZR-COX2-41.csv.gz",
+      "checked_records_or_arrays": 1512
+    },
+    {
+      "study": "one-swap",
+      "path": "panels/BZR-COX2-73.csv.gz",
+      "checked_records_or_arrays": 1512
+    },
+    {
+      "study": "one-swap",
+      "path": "summary.csv",
+      "checked_records_or_arrays": 8
+    },
+    {
+      "study": "one-swap",
+      "path": "verification.csv",
+      "checked_records_or_arrays": 6
+    },
+    {
+      "study": "size-match",
+      "path": "AIDS-DHFR-17-B16-matched.npz",
+      "checked_records_or_arrays": 14
+    },
+    {
+      "study": "size-match",
+      "path": "AIDS-DHFR-17-B8-matched.npz",
+      "checked_records_or_arrays": 14
+    },
+    {
+      "study": "size-match",
+      "path": "AIDS-DHFR-41-B16-matched.npz",
+      "checked_records_or_arrays": 14
+    },
+    {
+      "study": "size-match",
+      "path": "AIDS-DHFR-41-B8-additional-id2.npz",
+      "checked_records_or_arrays": 6
+    },
+    {
+      "study": "size-match",
+      "path": "AIDS-DHFR-41-B8-disjoint_id.npz",
+      "checked_records_or_arrays": 14
+    },
+    {
+      "study": "size-match",
+      "path": "AIDS-DHFR-41-B8-matched.npz",
+      "checked_records_or_arrays": 14
+    },
+    {
+      "study": "size-match",
+      "path": "AIDS-DHFR-73-B16-matched.npz",
+      "checked_records_or_arrays": 14
+    },
+    {
+      "study": "size-match",
+      "path": "AIDS-DHFR-73-B8-additional-id2.npz",
+      "checked_records_or_arrays": 6
+    },
+    {
+      "study": "size-match",
+      "path": "AIDS-DHFR-73-B8-disjoint_id.npz",
+      "checked_records_or_arrays": 14
+    },
+    {
+      "study": "size-match",
+      "path": "AIDS-DHFR-73-B8-matched.npz",
+      "checked_records_or_arrays": 14
+    },
+    {
+      "study": "size-match",
+      "path": "BZR-COX2-17-B16-matched.npz",
+      "checked_records_or_arrays": 14
+    },
+    {
+      "study": "size-match",
+      "path": "BZR-COX2-17-B8-matched.npz",
+      "checked_records_or_arrays": 14
+    },
+    {
+      "study": "size-match",
+      "path": "BZR-COX2-41-B16-matched.npz",
+      "checked_records_or_arrays": 14
+    },
+    {
+      "study": "size-match",
+      "path": "BZR-COX2-41-B8-matched.npz",
+      "checked_records_or_arrays": 14
+    },
+    {
+      "study": "size-match",
+      "path": "BZR-COX2-73-B8-matched.npz",
+      "checked_records_or_arrays": 14
+    },
+    {
+      "study": "size-match",
+      "path": "additional-redraw-difference.csv",
+      "checked_records_or_arrays": 3
+    },
+    {
+      "study": "size-match",
+      "path": "additional-redraw-overlap.csv",
+      "checked_records_or_arrays": 2
+    },
+    {
+      "study": "size-match",
+      "path": "additional-redraw-summary.csv",
+      "checked_records_or_arrays": 3
+    },
+    {
+      "study": "size-match",
+      "path": "size-strata.csv",
+      "checked_records_or_arrays": 248
+    },
+    {
+      "study": "size-match",
+      "path": "summary.csv",
+      "checked_records_or_arrays": 49
+    },
+    {
+      "study": "size-match",
+      "path": "support.csv",
+      "checked_records_or_arrays": 24
+    },
+    {
+      "study": "size-match",
+      "path": "verification.csv",
+      "checked_records_or_arrays": 13
+    },
+    {
+      "study": "ablation",
+      "path": "matched-recall.csv",
+      "checked_records_or_arrays": 432
+    },
+    {
+      "study": "ablation",
+      "path": "summary.csv",
+      "checked_records_or_arrays": 6
+    },
+    {
+      "study": "replacements",
+      "path": "AIDS-DHFR-17.npz",
+      "checked_records_or_arrays": 9
+    },
+    {
+      "study": "replacements",
+      "path": "AIDS-DHFR-41.npz",
+      "checked_records_or_arrays": 9
+    },
+    {
+      "study": "replacements",
+      "path": "AIDS-DHFR-73.npz",
+      "checked_records_or_arrays": 9
+    },
+    {
+      "study": "replacements",
+      "path": "BZR-COX2-17.npz",
+      "checked_records_or_arrays": 9
+    },
+    {
+      "study": "replacements",
+      "path": "BZR-COX2-41.npz",
+      "checked_records_or_arrays": 9
+    },
+    {
+      "study": "replacements",
+      "path": "BZR-COX2-73.npz",
+      "checked_records_or_arrays": 9
+    },
+    {
+      "study": "replacements",
+      "path": "by-target.csv",
+      "checked_records_or_arrays": 10890
+    },
+    {
+      "study": "replacements",
+      "path": "summary.csv",
+      "checked_records_or_arrays": 10
+    }
+  ]
+}

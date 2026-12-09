@@ -1,0 +1,39 @@
+{
+  "pair": "ENZYMES-PROTEINS",
+  "seed": 73,
+  "epochs": 150,
+  "clusters": 15,
+  "alpha": 0.2,
+  "training_seconds": 16.397558694938198,
+  "audit_seconds": 3.1129910019226372,
+  "gpu": "NVIDIA H200 NVL",
+  "goodd_cutoff": 0.4801934279711706,
+  "control_cutoff": 13.287040642256422,
+  "goodd": {
+    "pairs": 2160,
+    "source_flips": 0,
+    "redraw_flips": 0,
+    "corrections": 0,
+    "introductions": 0,
+    "auc_base": 0.5277572016460906,
+    "auc_ood": 0.5237654320987655,
+    "max_source_abs_diff": 5.520364217863714,
+    "max_redraw_abs_diff": 5.244269055153022
+  },
+  "control": {
+    "pairs": 2160,
+    "source_flips": 0,
+    "redraw_flips": 0,
+    "corrections": 0,
+    "introductions": 0,
+    "auc_base": 0.6605555555555557,
+    "auc_ood": 0.6605555555555557,
+    "max_source_abs_diff": 0.0,
+    "max_redraw_abs_diff": 0.0
+  },
+  "literal_checks": 24,
+  "literal_disagreements": 0,
+  "literal_max_abs_error": 6.22550394879795e-06,
+  "checkpoint_sha256": "87593054a2bf7019b6506fa8e4e004d24e7513967131fde6cadcf564b85fdeac",
+  "split_sha256": "68994f9cbe558b00b587fb94bac534ebb7146f10ba2aff8b70b22f6e7f89c088"
+}

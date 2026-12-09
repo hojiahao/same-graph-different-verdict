@@ -1,0 +1,107 @@
+{
+  "pair": "AIDS-DHFR",
+  "seed": 41,
+  "device": "cuda",
+  "graphs": [
+    "AIDS:822",
+    "AIDS:769",
+    "AIDS:1018",
+    "AIDS:6",
+    "AIDS:1643",
+    "AIDS:1005",
+    "AIDS:1037",
+    "AIDS:299",
+    "AIDS:467",
+    "AIDS:330",
+    "AIDS:260",
+    "AIDS:538",
+    "AIDS:1200",
+    "AIDS:1256",
+    "AIDS:304",
+    "AIDS:497",
+    "AIDS:453",
+    "AIDS:905",
+    "AIDS:166",
+    "AIDS:562",
+    "AIDS:1790",
+    "AIDS:1521",
+    "AIDS:703",
+    "AIDS:1934",
+    "AIDS:1703",
+    "AIDS:1264",
+    "AIDS:1815",
+    "AIDS:332",
+    "AIDS:856",
+    "AIDS:945",
+    "AIDS:1159",
+    "AIDS:193"
+  ],
+  "fixed_reference_prototypes": true,
+  "output_errors": {
+    "b": {
+      "max_absolute": 1.1444091796875e-05,
+      "relative_l2": 1.0174816394112981e-07
+    },
+    "hyper_b": {
+      "max_absolute": 0.0205078125,
+      "relative_l2": 1.4050014265063251e-06
+    },
+    "gf": {
+      "max_absolute": 1.52587890625e-05,
+      "relative_l2": 8.332509739481875e-08
+    },
+    "gs": {
+      "max_absolute": 5.7220458984375e-06,
+      "relative_l2": 1.0995253746737496e-07
+    },
+    "nf": {
+      "max_absolute": 1.1920928955078125e-06,
+      "relative_l2": 4.677032830884709e-08
+    },
+    "ns": {
+      "max_absolute": 4.172325134277344e-07,
+      "relative_l2": 6.54983577541361e-08
+    },
+    "ghf": {
+      "max_absolute": 0.021484375,
+      "relative_l2": 1.3188456444920245e-06
+    },
+    "ghs": {
+      "max_absolute": 4.57763671875e-05,
+      "relative_l2": 1.5184066529212056e-07
+    },
+    "nhf": {
+      "max_absolute": 0.000457763671875,
+      "relative_l2": 1.386172072405927e-06
+    },
+    "nhs": {
+      "max_absolute": 2.384185791015625e-06,
+      "relative_l2": 2.0579799111939442e-07
+    }
+  },
+  "loss_errors": {
+    "b": {
+      "max_absolute": 7.152557373046875e-07,
+      "relative_l2": 1.0661842321707887e-07
+    },
+    "g": {
+      "max_absolute": 4.76837158203125e-07,
+      "relative_l2": 3.456219566003265e-08
+    },
+    "n": {
+      "max_absolute": 2.384185791015625e-07,
+      "relative_l2": 5.506617192847564e-08
+    },
+    "cross": {
+      "max_absolute": 4.76837158203125e-07,
+      "relative_l2": 2.5894022208209566e-08
+    }
+  },
+  "gradient_error": {
+    "max_absolute": 1.601874828338623e-07,
+    "relative_l2": 3.4528502589193654e-07
+  },
+  "max_layer_gradient_relative_l2": 3.6851300703436033e-06,
+  "gradient_tensors": 110,
+  "passed": true
+}

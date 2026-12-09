@@ -1,0 +1,5 @@
+mode,label,score_minus_cutoff_radius,natural_in_band,shuffled_mean_in_band,max_abs_rate_difference_change_per_1000
+global,0,0.0001,2,0.83,0.010026074880253947
+global,1,0.0001,1,0.14,0.16944114149821643
+within-hour,0,0.0001,2,0.77,0.00981350792166199
+within-hour,1,0.0001,1,0.13,0.16795481569560047

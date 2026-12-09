@@ -1,0 +1,49 @@
+pair,batch,condition,seed,slots,required_slots,feasible_seeds,feasible_model_count,outcome
+AIDS-DHFR,8,matched,17,24,7,17,1,estimated
+AIDS-DHFR,8,disjoint_id,17,5,7,,0,not estimable: insufficient slots
+AIDS-DHFR,16,matched,17,24,15,17,1,estimated
+AIDS-DHFR,16,disjoint_id,17,5,15,,0,not estimable: insufficient slots
+AIDS-DHFR,8,matched,41,22,7,41,1,estimated
+AIDS-DHFR,8,disjoint_id,41,7,7,41,1,estimated
+AIDS-DHFR,16,matched,41,22,15,41,1,estimated
+AIDS-DHFR,16,disjoint_id,41,7,15,,0,not estimable: insufficient slots
+AIDS-DHFR,8,matched,73,28,7,73,1,estimated
+AIDS-DHFR,8,disjoint_id,73,12,7,73,1,estimated
+AIDS-DHFR,16,matched,73,28,15,73,1,estimated
+AIDS-DHFR,16,disjoint_id,73,12,15,,0,not estimable: insufficient slots
+BZR-COX2,8,matched,17,17,7,17,1,estimated
+BZR-COX2,8,disjoint_id,17,6,7,,0,not estimable: insufficient slots
+BZR-COX2,16,matched,17,17,15,17,1,estimated
+BZR-COX2,16,disjoint_id,17,6,15,,0,not estimable: insufficient slots
+BZR-COX2,8,matched,41,15,7,41,1,estimated
+BZR-COX2,8,disjoint_id,41,3,7,,0,not estimable: insufficient slots
+BZR-COX2,16,matched,41,15,15,41,1,estimated
+BZR-COX2,16,disjoint_id,41,3,15,,0,not estimable: insufficient slots
+BZR-COX2,8,matched,73,13,7,73,1,estimated
+BZR-COX2,8,disjoint_id,73,5,7,,0,not estimable: insufficient slots
+BZR-COX2,16,matched,73,13,15,,0,not estimable: insufficient slots
+BZR-COX2,16,disjoint_id,73,5,15,,0,not estimable: insufficient slots
+ENZYMES-PROTEINS,8,matched,17,25,7,17,1,estimated
+ENZYMES-PROTEINS,8,disjoint_id,17,9,7,17,1,estimated
+ENZYMES-PROTEINS,16,matched,17,25,15,17,1,estimated
+ENZYMES-PROTEINS,16,disjoint_id,17,9,15,,0,not estimable: insufficient slots
+ENZYMES-PROTEINS,8,matched,41,26,7,41,1,estimated
+ENZYMES-PROTEINS,8,disjoint_id,41,13,7,41,1,estimated
+ENZYMES-PROTEINS,16,matched,41,26,15,41,1,estimated
+ENZYMES-PROTEINS,16,disjoint_id,41,13,15,,0,not estimable: insufficient slots
+ENZYMES-PROTEINS,8,matched,73,28,7,73,1,estimated
+ENZYMES-PROTEINS,8,disjoint_id,73,15,7,73,1,estimated
+ENZYMES-PROTEINS,16,matched,73,28,15,73,1,estimated
+ENZYMES-PROTEINS,16,disjoint_id,73,15,15,73,1,estimated
+AIDS-DHFR,8,matched,pooled,,7,"17,41,73",3,estimated
+AIDS-DHFR,8,disjoint_id,pooled,,7,"41,73",2,estimated
+AIDS-DHFR,16,matched,pooled,,15,"17,41,73",3,estimated
+AIDS-DHFR,16,disjoint_id,pooled,,15,,0,not estimable: no feasible model
+BZR-COX2,8,matched,pooled,,7,"17,41,73",3,estimated
+BZR-COX2,8,disjoint_id,pooled,,7,,0,not estimable: no feasible model
+BZR-COX2,16,matched,pooled,,15,"17,41",2,estimated
+BZR-COX2,16,disjoint_id,pooled,,15,,0,not estimable: no feasible model
+ENZYMES-PROTEINS,8,matched,pooled,,7,"17,41,73",3,estimated
+ENZYMES-PROTEINS,8,disjoint_id,pooled,,7,"17,41,73",3,estimated
+ENZYMES-PROTEINS,16,matched,pooled,,15,"17,41,73",3,estimated
+ENZYMES-PROTEINS,16,disjoint_id,pooled,,15,73,1,estimated

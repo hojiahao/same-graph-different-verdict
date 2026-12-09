@@ -1,0 +1,12 @@
+split,label,status,blocks,all_arrivals_in_split_class,share_of_arrivals,median_window_events,median_observed_lifespan_s
+cal,Anomaly,eligible,1391,1792,0.7762276785714286,13.0,1253.0
+cal,Anomaly,lifetime_crosses_end,401,1792,0.22377232142857142,13.0,22881.0
+cal,Normal,eligible,37196,71239,0.5221297323095495,13.0,2036.0
+cal,Normal,lifetime_crosses_end,34043,71239,0.47787026769045043,13.0,22225.0
+test,Anomaly,eligible,6729,6729,1.0,13.0,4621.0
+test,Normal,eligible,282269,282269,1.0,13.0,2141.0
+train,Anomaly,eligible,6195,8317,0.7448599254538896,4.0,5.0
+train,Anomaly,lifetime_crosses_end,2122,8317,0.2551400745461104,13.0,50442.5
+train,Normal,eligible,105518,204715,0.5154385365019661,13.0,38276.0
+train,Normal,lifetime_crosses_end,99188,204715,0.4845174999389395,13.0,36186.0
+train,Normal,window_crosses_end,9,204715,4.396355909435068e-05,13.0,18687.0

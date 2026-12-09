@@ -1,0 +1,13 @@
+{
+  "python": "3.12.3",
+  "numpy": "2.5.4",
+  "split_sha256": "68994f9cbe558b00b587fb94bac534ebb7146f10ba2aff8b70b22f6e7f89c088",
+  "protocol_sha256": "5a74dfebe2b709ccde9f574f37bd4d45f1df2dd0d5be2ae0dd54827f20e30fbe",
+  "code_sha256": "5e5e18175e0b90d80f7b01b05cc2b7d228d548ecabddfee8bb45f547144541f8",
+  "imported_modules_sha256": {
+    "run": "3275627ce76ea655a20a0739dca7eeed686d251e41e6b52ae2c8a8b64b0d78ad",
+    "replay_full": "034056f1517a527e3cbc16c48736ea8602596368def1dcdfa0d32890d1e72d55",
+    "full_ablation": "e326ea65bb6b4dc7def897cd20ec5244c82c08d120ba19cf205027fe47fbf006",
+    "matched_recall": "6315b3d2a3d905d9dafd405e9fc0496aaa26c7cd8f2498c3a0b2c39e5f31c606"
+  }
+}

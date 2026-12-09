@@ -1,0 +1,107 @@
+{
+  "pair": "ENZYMES-PROTEINS",
+  "seed": 41,
+  "device": "cuda",
+  "graphs": [
+    "ENZYMES:65",
+    "ENZYMES:309",
+    "ENZYMES:456",
+    "ENZYMES:182",
+    "ENZYMES:26",
+    "ENZYMES:103",
+    "ENZYMES:281",
+    "ENZYMES:487",
+    "ENZYMES:321",
+    "ENZYMES:290",
+    "ENZYMES:250",
+    "ENZYMES:109",
+    "ENZYMES:538",
+    "ENZYMES:220",
+    "ENZYMES:430",
+    "ENZYMES:586",
+    "ENZYMES:87",
+    "ENZYMES:172",
+    "ENZYMES:397",
+    "ENZYMES:587",
+    "ENZYMES:49",
+    "ENZYMES:63",
+    "ENZYMES:421",
+    "ENZYMES:117",
+    "ENZYMES:31",
+    "ENZYMES:541",
+    "ENZYMES:247",
+    "ENZYMES:407",
+    "ENZYMES:238",
+    "ENZYMES:110",
+    "ENZYMES:569",
+    "ENZYMES:451"
+  ],
+  "fixed_reference_prototypes": true,
+  "output_errors": {
+    "b": {
+      "max_absolute": 0.00018310546875,
+      "relative_l2": 1.4803475426688843e-07
+    },
+    "hyper_b": {
+      "max_absolute": 0.0703125,
+      "relative_l2": 4.303381381970445e-07
+    },
+    "gf": {
+      "max_absolute": 0.000194549560546875,
+      "relative_l2": 1.1918965724377928e-07
+    },
+    "gs": {
+      "max_absolute": 4.57763671875e-05,
+      "relative_l2": 1.4202536738657658e-07
+    },
+    "nf": {
+      "max_absolute": 2.288818359375e-05,
+      "relative_l2": 1.484085068644475e-07
+    },
+    "ns": {
+      "max_absolute": 4.76837158203125e-06,
+      "relative_l2": 1.944720276051801e-07
+    },
+    "ghf": {
+      "max_absolute": 0.109375,
+      "relative_l2": 4.2387364631201405e-07
+    },
+    "ghs": {
+      "max_absolute": 0.0003204345703125,
+      "relative_l2": 2.7970641578140555e-07
+    },
+    "nhf": {
+      "max_absolute": 0.00079345703125,
+      "relative_l2": 4.1489168876722234e-07
+    },
+    "nhs": {
+      "max_absolute": 1.239776611328125e-05,
+      "relative_l2": 4.380172085945599e-07
+    }
+  },
+  "loss_errors": {
+    "b": {
+      "max_absolute": 7.152557373046875e-07,
+      "relative_l2": 1.297209658255834e-07
+    },
+    "g": {
+      "max_absolute": 2.384185791015625e-07,
+      "relative_l2": 3.2407736359586586e-08
+    },
+    "n": {
+      "max_absolute": 7.152557373046875e-07,
+      "relative_l2": 5.810603960675143e-08
+    },
+    "cross": {
+      "max_absolute": 9.5367431640625e-07,
+      "relative_l2": 7.17962028258253e-08
+    }
+  },
+  "gradient_error": {
+    "max_absolute": 4.470348358154297e-07,
+    "relative_l2": 1.4911660998551276e-06
+  },
+  "max_layer_gradient_relative_l2": 1.5338389676838877e-05,
+  "gradient_tensors": 110,
+  "passed": true
+}

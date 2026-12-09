@@ -1,0 +1,14 @@
+key,value
+rows,11175629
+raw_labelled_blocks,575061
+unlabelled_ids,0
+no_block_rows,0
+multiblock_rows,0
+repeat_mentions_in_row,1402056
+labelled_event_links,11175629
+raw_time_inversions,0
+first_ts,1226262918
+cal_start,1226332553
+test_start,1226360407
+end_exclusive,1226402189
+training_vocabulary_size,15

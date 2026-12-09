@@ -1,0 +1,346 @@
+{
+  "python": "3.12.3",
+  "numpy": "2.5.4",
+  "fits": [
+    "AIDS-DHFR-17",
+    "AIDS-DHFR-41",
+    "AIDS-DHFR-73",
+    "BZR-COX2-17",
+    "BZR-COX2-41",
+    "BZR-COX2-73",
+    "ENZYMES-PROTEINS-17",
+    "ENZYMES-PROTEINS-41",
+    "ENZYMES-PROTEINS-73"
+  ],
+  "protocol_sha256": "0b48e460aa0802e3a026c1a829891aad68a706f41656f1c89b8f9b844918a964",
+  "split_sha256": "68994f9cbe558b00b587fb94bac534ebb7146f10ba2aff8b70b22f6e7f89c088",
+  "software": {
+    "run_followups.py": "12d3c2b04d38e6222c8269bfd58ebba2f43042775820f3d06aa47e1be7d6a4b7",
+    "target_summaries.py": "3b1510c39c940bfbfa10b0d3d281b810d38894bca347374d0eebe3347290ec07",
+    "analysis.patch": "9c0049d8d93639809c30d07d562ee1b8eb105cb65919e2f435b1c80b2eeba6ef"
+  },
+  "archive_sources": {
+    "src/run.py": "3275627ce76ea655a20a0739dca7eeed686d251e41e6b52ae2c8a8b64b0d78ad",
+    "src/replay_full.py": "034056f1517a527e3cbc16c48736ea8602596368def1dcdfa0d32890d1e72d55",
+    "src/matched_recall.py": "6315b3d2a3d905d9dafd405e9fc0496aaa26c7cd8f2498c3a0b2c39e5f31c606",
+    "src/full_summary.py": "9fc0e9521439b3eecb6db808e1dd9fc66833897d09cfc10ffa5c9c30716805f8",
+    "src/full_ablation.py": "b29ca25d9286bd79f72e1d7e3b4837e4c5cc8a77d72755829098ba08fd2c4aaa",
+    "src/full_size_match.py": "8e34e5f8593df4b0ada59f670c4537254b3e1e19a38d1d539045cd585fa8c952",
+    "src/full_size_audit.py": "32eb62191a858b4c54b866a5bca3f8ffb71dd7ddb5aedd294855a60e4938b058",
+    "src/full_replacements.py": "e16bacfdf8d14d89a4e23e00cb3eea97623cb3c081704220246445af280a3cbc",
+    "results/followup/policy/policy.py": "7f04acefad0a35422e63a333e2365b52b3a77cd9f7b903b199747a2841ec27e7",
+    "results/followup/one-swap/one_swap.py": "6d4fda5299cf3c8f60a88632308e847440a06f815e6beee2197272ae8385a952",
+    "results/followup/policy/PROTOCOL.md": "5a74dfebe2b709ccde9f574f37bd4d45f1df2dd0d5be2ae0dd54827f20e30fbe",
+    "results/followup/size-match/PROTOCOL.md": "12936f46358af84a0f808a56edd5fb024c60cc3b84b380da292788f46e4cf8db",
+    "results/followup/replacements/PROTOCOL.md": "6be59c64e0381cb1ddb7ae2e3f8714b8663a121e388d301222e6686298d42471",
+    "results/followup/one-swap/PROTOCOL.md": "7ac8b47268b21a24020d664db6fb6dbd105883301df357e7728e09ae52cb5dae",
+    "results/followup/transfer/PROTOCOL.md": "1d8fb7a74ec5b7f4255e879b6adb6b91984bd157713aa441e11a2282d4919325"
+  },
+  "executed_sources": {
+    "src/run.py": "3275627ce76ea655a20a0739dca7eeed686d251e41e6b52ae2c8a8b64b0d78ad",
+    "src/replay_full.py": "034056f1517a527e3cbc16c48736ea8602596368def1dcdfa0d32890d1e72d55",
+    "src/matched_recall.py": "6315b3d2a3d905d9dafd405e9fc0496aaa26c7cd8f2498c3a0b2c39e5f31c606",
+    "src/full_summary.py": "9fc0e9521439b3eecb6db808e1dd9fc66833897d09cfc10ffa5c9c30716805f8",
+    "src/full_ablation.py": "e326ea65bb6b4dc7def897cd20ec5244c82c08d120ba19cf205027fe47fbf006",
+    "src/full_size_match.py": "9742b07b18bf4087376fc0411da7f897e8c3a9a762889104d5b8191c5d362343",
+    "src/full_size_audit.py": "088e5669a9b130af5a409285aac4cee54a8a5fe5809df7c475cc150f9456c7ea",
+    "src/full_replacements.py": "e16bacfdf8d14d89a4e23e00cb3eea97623cb3c081704220246445af280a3cbc",
+    "results/followup/policy/policy.py": "5e5e18175e0b90d80f7b01b05cc2b7d228d548ecabddfee8bb45f547144541f8",
+    "results/followup/one-swap/one_swap.py": "1efad29bf0d6f56a0cfdd00dddb39d4f71748a12b8de6b955fb38cdbc1af28d1",
+    "results/followup/policy/PROTOCOL.md": "5a74dfebe2b709ccde9f574f37bd4d45f1df2dd0d5be2ae0dd54827f20e30fbe",
+    "results/followup/size-match/PROTOCOL.md": "12936f46358af84a0f808a56edd5fb024c60cc3b84b380da292788f46e4cf8db",
+    "results/followup/replacements/PROTOCOL.md": "6be59c64e0381cb1ddb7ae2e3f8714b8663a121e388d301222e6686298d42471",
+    "results/followup/one-swap/PROTOCOL.md": "7ac8b47268b21a24020d664db6fb6dbd105883301df357e7728e09ae52cb5dae",
+    "results/followup/transfer/PROTOCOL.md": "1d8fb7a74ec5b7f4255e879b6adb6b91984bd157713aa441e11a2282d4919325"
+  },
+  "input_files": [
+    {
+      "path": "score-parity/AIDS-DHFR-17.json",
+      "sha256": "c1e8b09fe5ca8b7840d0d9892605244f9ce2d5c095e0f1e3fd47dac4cabdd302"
+    },
+    {
+      "path": "exports/AIDS-DHFR-17.npz",
+      "sha256": "e1ca4c8af075329b6488abb26245d8dd32716115f5aedf5241677a8c7ac11ae1"
+    },
+    {
+      "path": "replay/AIDS-DHFR-17-B8-summary.json",
+      "sha256": "06805a9adadce1b56712f1a5ad23f6eaea72b18564771e6f798885bbbe5fb03f"
+    },
+    {
+      "path": "replay/AIDS-DHFR-17-B8-scores.csv.gz",
+      "sha256": "5cf3c3db46aa3ee560b929384b00d6ab0cec95af5a4d318e99d7b9ad9600dbe5"
+    },
+    {
+      "path": "replay/AIDS-DHFR-17-B16-summary.json",
+      "sha256": "4d69028ada66b8af21902e2a7d3b315bcfd76096ea21a4fc6b40b5c9c3ede26d"
+    },
+    {
+      "path": "replay/AIDS-DHFR-17-B16-scores.csv.gz",
+      "sha256": "4450abf4ea0b3738a659ee7d7dbc679a42f9beb3374fb0b910037cca18c3ac15"
+    },
+    {
+      "path": "replay/AIDS-DHFR-17-B32-summary.json",
+      "sha256": "176cab78800e3dbb7323a313ace9e4dd3b8db127c91e4a7950dffbd67673ab84"
+    },
+    {
+      "path": "replay/AIDS-DHFR-17-B32-scores.csv.gz",
+      "sha256": "bf247b203121dbd7623dff69d7f9322a9efab365995edcdc680caac41bc6ead5"
+    },
+    {
+      "path": "score-parity/AIDS-DHFR-41.json",
+      "sha256": "c3ed55a3399c5cf6d9e61360da95ff2a860f0665358988a18b0fc8efaf3c50ea"
+    },
+    {
+      "path": "exports/AIDS-DHFR-41.npz",
+      "sha256": "c3f1ac479eaf9d66203a4b5d375c5a1b5036228ad7d57c3ff67614268ac1b65b"
+    },
+    {
+      "path": "replay/AIDS-DHFR-41-B8-summary.json",
+      "sha256": "5296d20ee9a6860b44a81c36882b0c484a889d9a6543824e7bb527cdfc85e0e1"
+    },
+    {
+      "path": "replay/AIDS-DHFR-41-B8-scores.csv.gz",
+      "sha256": "8cc25564f28090f2ce4001abcfe71cb986a00351383d925f53143d8fa28e2d95"
+    },
+    {
+      "path": "replay/AIDS-DHFR-41-B16-summary.json",
+      "sha256": "5ecd5474f8f45cb8856e71e5b0ccf1748a326e678ad9051f90aa1dc2ab95c1ee"
+    },
+    {
+      "path": "replay/AIDS-DHFR-41-B16-scores.csv.gz",
+      "sha256": "976241926fda690f20490f393780683b43a7cba191df483de02574a26f3303c1"
+    },
+    {
+      "path": "replay/AIDS-DHFR-41-B32-summary.json",
+      "sha256": "6fc4d1c9c4d6fc917ac76a2c0ee5b5aa9f9bdc8b57ef8f9f8ade269f6eb4d6fe"
+    },
+    {
+      "path": "replay/AIDS-DHFR-41-B32-scores.csv.gz",
+      "sha256": "38268c0f2389020ce94a268848e1bf7ef064ad3faa20f26387cc84c202a4ec4a"
+    },
+    {
+      "path": "score-parity/AIDS-DHFR-73.json",
+      "sha256": "8288d415a8a5538f6bb4f6e184acf4ba793537ac736972dc27a9ad3c27bf9a86"
+    },
+    {
+      "path": "exports/AIDS-DHFR-73.npz",
+      "sha256": "8eab9ec1231d6139f75bc81bf9c3250729c79750c0b4a9e7e1d5ddf9bdeb15e1"
+    },
+    {
+      "path": "replay/AIDS-DHFR-73-B8-summary.json",
+      "sha256": "490530217cf3ce013637a247eec996834e86cfead4d0fb088d8344f505ea1138"
+    },
+    {
+      "path": "replay/AIDS-DHFR-73-B8-scores.csv.gz",
+      "sha256": "5abfdd01891aab37fa36aed388ed6567a0424079b4bf810dbeccac681899c25e"
+    },
+    {
+      "path": "replay/AIDS-DHFR-73-B16-summary.json",
+      "sha256": "20c1d0a569010801aeb59a3e15d93acd8afbbd1ea57b25ac57d5fa4f7899e539"
+    },
+    {
+      "path": "replay/AIDS-DHFR-73-B16-scores.csv.gz",
+      "sha256": "ae0b0bc0e8cb5f13e1ad781847d9e0ebdf75045a694b95f92015c70a797fa3ae"
+    },
+    {
+      "path": "replay/AIDS-DHFR-73-B32-summary.json",
+      "sha256": "4e4b2c8c73c13ad5c9fbede903d663ef0cdf126fbeca56d8ab1bc8552cd90b0a"
+    },
+    {
+      "path": "replay/AIDS-DHFR-73-B32-scores.csv.gz",
+      "sha256": "498305021eeef769f0355054e6dc9cdc8a244daeb07146e6e0fc6c52ef30be41"
+    },
+    {
+      "path": "score-parity/BZR-COX2-17.json",
+      "sha256": "ecd3e7e59ca216abf9e33f67d1e403fa1a25bdc41756059f7ce12b4868fa5524"
+    },
+    {
+      "path": "exports/BZR-COX2-17.npz",
+      "sha256": "0fb34781549d9707dd3c17ce14c280732445fb7023b4f599255deab54f5c48f9"
+    },
+    {
+      "path": "replay/BZR-COX2-17-B8-summary.json",
+      "sha256": "b6fe1e6e8f088f902d1f9b8a35555ef152d9d2b5afd282cd6e09121afab40fb7"
+    },
+    {
+      "path": "replay/BZR-COX2-17-B8-scores.csv.gz",
+      "sha256": "2c585ec012fba9ee93145d120905040b30517fdd99ffe5cfae0a1b3838c3faaf"
+    },
+    {
+      "path": "replay/BZR-COX2-17-B16-summary.json",
+      "sha256": "376151a13cf177cb3390ae3697d1083f4fa47403810da19bb0a84f87b16cd0c2"
+    },
+    {
+      "path": "replay/BZR-COX2-17-B16-scores.csv.gz",
+      "sha256": "0b8e59132ad8d20cf307f096507adf3b1c5b937dc1348b1b09255c3c8e749005"
+    },
+    {
+      "path": "replay/BZR-COX2-17-B32-summary.json",
+      "sha256": "c000a299401f4cee5d2592fc0af2f9d1714d97652b841df50205c8f33c67fd95"
+    },
+    {
+      "path": "replay/BZR-COX2-17-B32-scores.csv.gz",
+      "sha256": "43cbfcb7447ab3fcca79f9b4b3ef6b038c154a0f2af9d1286fce82f5fecfb5ee"
+    },
+    {
+      "path": "score-parity/BZR-COX2-41.json",
+      "sha256": "32ac2d2240eecf12ca911f9399a77629f728c240dcffb09b7d114271e4503d57"
+    },
+    {
+      "path": "exports/BZR-COX2-41.npz",
+      "sha256": "a622b1c26d96b8ca29eea34b667af63640c028ce8229e6f1eceebed110e40be4"
+    },
+    {
+      "path": "replay/BZR-COX2-41-B8-summary.json",
+      "sha256": "311bd92f621a5d465df299bd4b4ffa1ba1c2c3bd05812cf34e9caf91298badab"
+    },
+    {
+      "path": "replay/BZR-COX2-41-B8-scores.csv.gz",
+      "sha256": "4c1ce5bb3a177f34ff1cf82fb9e67e105f16456326c61b20d99679480b98d2c4"
+    },
+    {
+      "path": "replay/BZR-COX2-41-B16-summary.json",
+      "sha256": "198d2046b70ccbb5b234c780666f44b377a3bb6668572672b93589045a5caf9d"
+    },
+    {
+      "path": "replay/BZR-COX2-41-B16-scores.csv.gz",
+      "sha256": "a737b8c01649d6716a5368528ab996c6b2948988916923f771230eb8220717b7"
+    },
+    {
+      "path": "replay/BZR-COX2-41-B32-summary.json",
+      "sha256": "4c44cfbe1c2ad4da11f13e491a56ef0095e4dc7c438e6c72b098067a940cf0e6"
+    },
+    {
+      "path": "replay/BZR-COX2-41-B32-scores.csv.gz",
+      "sha256": "a0d31b62661629132035256cc5db831a6c4524bc71134586ecf999987afb04d1"
+    },
+    {
+      "path": "score-parity/BZR-COX2-73.json",
+      "sha256": "f7c2570051320745bec56e182438b46e52906bc56b3769f3d93a657ff88ea80d"
+    },
+    {
+      "path": "exports/BZR-COX2-73.npz",
+      "sha256": "2145cbf00b327c42d60cc414544b868846c1ffc94b8930cdd33e4b5e3333a557"
+    },
+    {
+      "path": "replay/BZR-COX2-73-B8-summary.json",
+      "sha256": "6a9f8a9391db5d69acd87d5a788d5da28d5ce83b167cc2a22ac3ef77af8bf12e"
+    },
+    {
+      "path": "replay/BZR-COX2-73-B8-scores.csv.gz",
+      "sha256": "17e869aa6c096b4185fbaf9c63f13b0c806a0d245bbf50106b0dd9f1ee4962c8"
+    },
+    {
+      "path": "replay/BZR-COX2-73-B16-summary.json",
+      "sha256": "20823bacea9ab4437bf17a858156843d7849fd6f9faf3ba101ccd662264ffc7a"
+    },
+    {
+      "path": "replay/BZR-COX2-73-B16-scores.csv.gz",
+      "sha256": "dc8f128e4416b4ab13fd2d90acbd7e0f8a7656373abaae0a926f1e3741cace5a"
+    },
+    {
+      "path": "replay/BZR-COX2-73-B32-summary.json",
+      "sha256": "107c0318f7ec4a7c1890c535e62281e1b10abc6081260e2f85e603aa5a13b301"
+    },
+    {
+      "path": "replay/BZR-COX2-73-B32-scores.csv.gz",
+      "sha256": "2977582152083ecd4e178bfe1648f7d8b4ab49234b06d78cf3e769e6baebe7a6"
+    },
+    {
+      "path": "score-parity/ENZYMES-PROTEINS-17.json",
+      "sha256": "4d99d05a59c86bd8bd50427c9f32c9a460802a9bc3fb46c264f98af58ff87b2c"
+    },
+    {
+      "path": "exports/ENZYMES-PROTEINS-17.npz",
+      "sha256": "12c8866b2dbc322e852a36e9c3b384af5a28ca93eaac4b2cf584f8549a26b683"
+    },
+    {
+      "path": "replay/ENZYMES-PROTEINS-17-B8-summary.json",
+      "sha256": "577507a4e8e083cbd7d7ed429646e19dd8d41ce35062018b6c4fd5a05c60a646"
+    },
+    {
+      "path": "replay/ENZYMES-PROTEINS-17-B8-scores.csv.gz",
+      "sha256": "3710dbcb548c4ccb50a614f85dec92441e6e775c98354c8e4734c72dfb6312d7"
+    },
+    {
+      "path": "replay/ENZYMES-PROTEINS-17-B16-summary.json",
+      "sha256": "bad6351cb3d4fd7e23c5da08fa94e9910d8c4a69ce6daa4c7e318dfdc6573e96"
+    },
+    {
+      "path": "replay/ENZYMES-PROTEINS-17-B16-scores.csv.gz",
+      "sha256": "9fd0803e99162e9a2c6ef47bbe914cd5b90cc5e6c2e0c1b69c03cda895cae114"
+    },
+    {
+      "path": "replay/ENZYMES-PROTEINS-17-B32-summary.json",
+      "sha256": "99cd6468250a8bdd27f29ea316fc4e033da4c9573075dec6ac415b545e32b256"
+    },
+    {
+      "path": "replay/ENZYMES-PROTEINS-17-B32-scores.csv.gz",
+      "sha256": "ff6eb2d955c61a0459c8bcfd19b366e41f219733b4a54f1c310d59bc0b4f0931"
+    },
+    {
+      "path": "score-parity/ENZYMES-PROTEINS-41.json",
+      "sha256": "d0714ee7dee1e8464f07324e8faf49f53982582b6ade27ec3a54b7f3d87cb0d4"
+    },
+    {
+      "path": "exports/ENZYMES-PROTEINS-41.npz",
+      "sha256": "398ee28098f0f87aee04d91637ade111badf0af7a2bba37ebcbd738d3d3757b7"
+    },
+    {
+      "path": "replay/ENZYMES-PROTEINS-41-B8-summary.json",
+      "sha256": "2870203c91a1d848e98b69606fd321b9b6014b666c44095ac7e3f40192a7652b"
+    },
+    {
+      "path": "replay/ENZYMES-PROTEINS-41-B8-scores.csv.gz",
+      "sha256": "09a038ce814484381fd6191cf0dbe28e604a5eef923417964a2c869d23fc8f01"
+    },
+    {
+      "path": "replay/ENZYMES-PROTEINS-41-B16-summary.json",
+      "sha256": "3bd11b17462b21375bcfc8a2851c4957e42d1337f43800486aca76601ab10102"
+    },
+    {
+      "path": "replay/ENZYMES-PROTEINS-41-B16-scores.csv.gz",
+      "sha256": "126bd3144e5b9d72f1d5db85142ec277d1d36ca12251ccc7cb31d97c03e552db"
+    },
+    {
+      "path": "replay/ENZYMES-PROTEINS-41-B32-summary.json",
+      "sha256": "077487fbed32604ad02904d045619709c9686e7ed4e32c35e965199cc4304b1c"
+    },
+    {
+      "path": "replay/ENZYMES-PROTEINS-41-B32-scores.csv.gz",
+      "sha256": "3cae6317f0bb24981acdf2489ea1ba27cd75403938c91316fd2cf5e87795f96f"
+    },
+    {
+      "path": "score-parity/ENZYMES-PROTEINS-73.json",
+      "sha256": "7e4f1a0d9820d05d48b089a067c2e1e814253b2ae5fef6e59e7db34c373c1c2c"
+    },
+    {
+      "path": "exports/ENZYMES-PROTEINS-73.npz",
+      "sha256": "ba19398f72e7af5b77877fc1e5ca10f659159ba728c6b6678425975efd192c4d"
+    },
+    {
+      "path": "replay/ENZYMES-PROTEINS-73-B8-summary.json",
+      "sha256": "68b1a8ba783e405cdebfaf81ddd526d48a208fd970e8123664c2d241bf32f7e7"
+    },
+    {
+      "path": "replay/ENZYMES-PROTEINS-73-B8-scores.csv.gz",
+      "sha256": "ff7739e0c51f89e3c82bf110835aa4cb972224e0cd50646b4b2ccd109c3eebc8"
+    },
+    {
+      "path": "replay/ENZYMES-PROTEINS-73-B16-summary.json",
+      "sha256": "cba39a5e9c3bdcefa2fa2dd8c0cd984ddc38e07ca9b5b4236355ce44d1c856e5"
+    },
+    {
+      "path": "replay/ENZYMES-PROTEINS-73-B16-scores.csv.gz",
+      "sha256": "8660295072879b6eafb4910d13ce3b1b801707d41e2375720a65b1edfc6b33a3"
+    },
+    {
+      "path": "replay/ENZYMES-PROTEINS-73-B32-summary.json",
+      "sha256": "32175e8f81f4dd753c80b9e16922fe7ca0c0c9ec1f41573cf7e638a63e9ed486"
+    },
+    {
+      "path": "replay/ENZYMES-PROTEINS-73-B32-scores.csv.gz",
+      "sha256": "daa28920a59046f52a057ed41e362506dc22b30576bb2c4c2e9f2626f745e2bf"
+    }
+  ]
+}

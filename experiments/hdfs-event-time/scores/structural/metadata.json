@@ -1,0 +1,29 @@
+{
+  "model": "structural",
+  "calibration_count": 37184,
+  "calibration_interval": [
+    1226332623,
+    1226358755
+  ],
+  "calibration_excluded_tail": 12,
+  "nominal_fpr": 0.05,
+  "empirical_calibration_fpr": 0.04999462134251291,
+  "cutoff": 3.1017890707863494,
+  "test_count": 288992,
+  "test_excluded_tail": 6,
+  "test_interval": [
+    1226370703,
+    1226401481
+  ],
+  "static_control": {
+    "cutoff": 3.0783613663984988,
+    "fp": 0,
+    "fn": 6728,
+    "across_order_mismatches": 0
+  },
+  "n_unique_test_graphs": 766,
+  "elapsed_seconds": 22.86138619999838,
+  "time_bins_15min": 35,
+  "time_bins_60min": 10,
+  "numpy": "2.5.5"
+}

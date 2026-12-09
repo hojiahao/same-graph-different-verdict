@@ -1,0 +1,39 @@
+{
+  "pair": "BZR-COX2",
+  "seed": 17,
+  "epochs": 400,
+  "clusters": 2,
+  "alpha": 0.0,
+  "training_seconds": 29.45056691998616,
+  "audit_seconds": 2.604507526848465,
+  "gpu": "NVIDIA H200 NVL",
+  "goodd_cutoff": 180.18462407344717,
+  "control_cutoff": 15.278769668651174,
+  "goodd": {
+    "pairs": 1512,
+    "source_flips": 190,
+    "redraw_flips": 75,
+    "corrections": 119,
+    "introductions": 71,
+    "auc_base": 0.5508524397413286,
+    "auc_ood": 0.7281851012009741,
+    "max_source_abs_diff": 13.978393225319337,
+    "max_redraw_abs_diff": 9.491081774678008
+  },
+  "control": {
+    "pairs": 1512,
+    "source_flips": 0,
+    "redraw_flips": 0,
+    "corrections": 0,
+    "introductions": 0,
+    "auc_base": 0.5309901738473168,
+    "auc_ood": 0.5309901738473168,
+    "max_source_abs_diff": 0.0,
+    "max_redraw_abs_diff": 0.0
+  },
+  "literal_checks": 24,
+  "literal_disagreements": 0,
+  "literal_max_abs_error": 2.493498374178671e-05,
+  "checkpoint_sha256": "7a4b138e105423924461c0f2ead4e322c706842873d6a3c278ca46dee2fe632b",
+  "split_sha256": "68994f9cbe558b00b587fb94bac534ebb7146f10ba2aff8b70b22f6e7f89c088"
+}

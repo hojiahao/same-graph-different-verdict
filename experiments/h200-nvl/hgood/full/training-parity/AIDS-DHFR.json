@@ -1,0 +1,107 @@
+{
+  "pair": "AIDS-DHFR",
+  "seed": 41,
+  "device": "cuda",
+  "graphs": [
+    "AIDS:822",
+    "AIDS:769",
+    "AIDS:1018",
+    "AIDS:6",
+    "AIDS:1643",
+    "AIDS:1005",
+    "AIDS:1037",
+    "AIDS:299",
+    "AIDS:467",
+    "AIDS:330",
+    "AIDS:260",
+    "AIDS:538",
+    "AIDS:1200",
+    "AIDS:1256",
+    "AIDS:304",
+    "AIDS:497",
+    "AIDS:453",
+    "AIDS:905",
+    "AIDS:166",
+    "AIDS:562",
+    "AIDS:1790",
+    "AIDS:1521",
+    "AIDS:703",
+    "AIDS:1934",
+    "AIDS:1703",
+    "AIDS:1264",
+    "AIDS:1815",
+    "AIDS:332",
+    "AIDS:856",
+    "AIDS:945",
+    "AIDS:1159",
+    "AIDS:193"
+  ],
+  "fixed_reference_prototypes": true,
+  "output_errors": {
+    "b": {
+      "max_absolute": 1.52587890625e-05,
+      "relative_l2": 1.385899912267594e-07
+    },
+    "hyper_b": {
+      "max_absolute": 0.0166015625,
+      "relative_l2": 1.0458545580875158e-06
+    },
+    "gf": {
+      "max_absolute": 2.6702880859375e-05,
+      "relative_l2": 1.321595718966441e-07
+    },
+    "gs": {
+      "max_absolute": 7.62939453125e-06,
+      "relative_l2": 1.7630037063011795e-07
+    },
+    "nf": {
+      "max_absolute": 1.1920928955078125e-06,
+      "relative_l2": 7.576355001709724e-08
+    },
+    "ns": {
+      "max_absolute": 7.152557373046875e-07,
+      "relative_l2": 1.241314385507572e-07
+    },
+    "ghf": {
+      "max_absolute": 0.015625,
+      "relative_l2": 9.433553035896135e-07
+    },
+    "ghs": {
+      "max_absolute": 4.57763671875e-05,
+      "relative_l2": 1.7253158392698507e-07
+    },
+    "nhf": {
+      "max_absolute": 0.0003662109375,
+      "relative_l2": 9.743968316682003e-07
+    },
+    "nhs": {
+      "max_absolute": 1.9073486328125e-06,
+      "relative_l2": 2.2833786723584381e-07
+    }
+  },
+  "loss_errors": {
+    "b": {
+      "max_absolute": 8.344650268554688e-07,
+      "relative_l2": 1.4863802862700868e-07
+    },
+    "g": {
+      "max_absolute": 4.76837158203125e-07,
+      "relative_l2": 5.860305359376726e-08
+    },
+    "n": {
+      "max_absolute": 2.384185791015625e-07,
+      "relative_l2": 2.679873744013476e-08
+    },
+    "cross": {
+      "max_absolute": 9.5367431640625e-07,
+      "relative_l2": 5.4929514482586586e-08
+    }
+  },
+  "gradient_error": {
+    "max_absolute": 1.4901161193847656e-07,
+    "relative_l2": 3.5056050224881593e-07
+  },
+  "max_layer_gradient_relative_l2": 2.302958392252664e-06,
+  "gradient_tensors": 110,
+  "passed": true
+}

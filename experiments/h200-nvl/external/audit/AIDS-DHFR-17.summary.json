@@ -1,0 +1,39 @@
+{
+  "pair": "AIDS-DHFR",
+  "seed": 17,
+  "epochs": 400,
+  "clusters": 10,
+  "alpha": 0.2,
+  "training_seconds": 134.52082243794575,
+  "audit_seconds": 14.363821824081242,
+  "gpu": "NVIDIA H200 NVL",
+  "goodd_cutoff": -1.4800703302904692,
+  "control_cutoff": 13.883101547570925,
+  "goodd": {
+    "pairs": 7200,
+    "source_flips": 3762,
+    "redraw_flips": 913,
+    "corrections": 3346,
+    "introductions": 416,
+    "auc_base": 0.697062962962963,
+    "auc_ood": 0.9942777777777777,
+    "max_source_abs_diff": 18.36452949367329,
+    "max_redraw_abs_diff": 9.707347816206951
+  },
+  "control": {
+    "pairs": 7200,
+    "source_flips": 0,
+    "redraw_flips": 0,
+    "corrections": 0,
+    "introductions": 0,
+    "auc_base": 0.8478222222222221,
+    "auc_ood": 0.8478222222222221,
+    "max_source_abs_diff": 0.0,
+    "max_redraw_abs_diff": 0.0
+  },
+  "literal_checks": 24,
+  "literal_disagreements": 0,
+  "literal_max_abs_error": 2.4296275674018375e-05,
+  "checkpoint_sha256": "a65c85899a234dc4cb59f301b546401e1460016048bd81b835bc943b80ec7029",
+  "split_sha256": "68994f9cbe558b00b587fb94bac534ebb7146f10ba2aff8b70b22f6e7f89c088"
+}

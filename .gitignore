@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.vendor/
+vendor/
+experiments/h200-nvl/external/upstream/
+data/*.zip
+experiments/hdfs-event-time/raw/HDFS_v1.zip
+experiments/hdfs-event-time/raw/.zenodo-ranges/
+*.aux
+*.blg
+*.log
+*.synctex.gz

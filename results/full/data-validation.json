@@ -1,0 +1,65 @@
+{
+  "packages": {
+    "torch": "2.10.0+cu128",
+    "torch-geometric": "2.8.1",
+    "scipy": "1.17.1",
+    "numpy": "1.26.4",
+    "ogb": "1.3.6"
+  },
+  "data_sha256": {
+    "AIDS.zip": "ef65a8095846588ffd6e17f95c1968a247d8ada7295a61209c401bda23d19ab9",
+    "BZR.zip": "584cb76f63cf5d0459cabfa254603b4e89823de0c03c96d60ab338f2d71a8b55",
+    "COX2.zip": "aad0f932851a9ee308b3b65bb23d9eb94d4072de9593e988090ae837fa17c430",
+    "DHFR.zip": "c88ed128a632d2e9b04838b9c752537caddb3c4dd8f9fadc8fa898c5c3f08dc4",
+    "ENZYMES.zip": "13d832eb6ffa084192daf6e5750250028a18437ee692c38d29a10cd60e18aaf4",
+    "PROTEINS.zip": "2da8de15284b88edabca2888ce5444d62f364ed41159260977088c4e53d4d848"
+  },
+  "split_sha256": "68994f9cbe558b00b587fb94bac534ebb7146f10ba2aff8b70b22f6e7f89c088",
+  "feature_pipeline": "PyG TUDataset, Constant(1, cat=False), vendor HGOOD.init_structural_encoding(rw_dim=16, dg_dim=16)",
+  "checks": [
+    "Every graph ID checked against raw one-based TU indicator and edge set",
+    "Every feature column equals one, and every graph label matches its domain",
+    "All 32 structural coordinates finite on every node",
+    "Degree one-hot coordinates match truncated raw-graph degree on every node",
+    "All 16 random-walk features equal zero on every isolated node",
+    "Dense FP64 random-walk matrix-power diagonals match all 16 coordinates on named graphs",
+    "Every training ID, position, edge_index, x, and x_s agrees with the train-only reader"
+  ],
+  "cases": {
+    "AIDS-DHFR": {
+      "seed": 17,
+      "train_graphs": 1000,
+      "unique_graphs": 2500,
+      "graphs_with_isolates": 163,
+      "isolated_nodes": 210,
+      "dense_random_walk_max_absolute_errors": {
+        "AIDS:449": 5.555741572349504e-08,
+        "DHFR:598": 1.1076556924449754e-07,
+        "AIDS:1722": 8.837052772880938e-08
+      }
+    },
+    "BZR-COX2": {
+      "seed": 17,
+      "train_graphs": 202,
+      "unique_graphs": 508,
+      "graphs_with_isolates": 0,
+      "isolated_nodes": 0,
+      "dense_random_walk_max_absolute_errors": {
+        "BZR:125": 1.256834864238332e-07,
+        "COX2:231": 9.374667575556828e-08
+      }
+    },
+    "ENZYMES-PROTEINS": {
+      "seed": 17,
+      "train_graphs": 300,
+      "unique_graphs": 750,
+      "graphs_with_isolates": 8,
+      "isolated_nodes": 106,
+      "dense_random_walk_max_absolute_errors": {
+        "ENZYMES:129": 5.6090078665027576e-08,
+        "PROTEINS:1053": 5.979376793696645e-08,
+        "ENZYMES:297": 7.316237510268664e-08
+      }
+    }
+  }
+}

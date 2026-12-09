@@ -1,0 +1,104 @@
+{
+  "recount": {
+    "test_blocks": 288992,
+    "replications_checked": 200,
+    "summary_entries_checked": 4
+  },
+  "near_threshold": {
+    "verdicts_checked": 240,
+    "max_absolute_error": 3.3044820497707406e-05,
+    "total_mismatches": 1,
+    "batches": [
+      {
+        "mode": "natural",
+        "minimum_margin": 2.123192274439134e-06,
+        "max_absolute_error": 2.7140397349967316e-05,
+        "alarm_mismatches": 1
+      },
+      {
+        "mode": "natural",
+        "minimum_margin": 3.9951229751977735e-05,
+        "max_absolute_error": 1.7505587635469055e-05,
+        "alarm_mismatches": 0
+      },
+      {
+        "mode": "natural",
+        "minimum_margin": 5.547077168444048e-05,
+        "max_absolute_error": 3.0873598149128156e-05,
+        "alarm_mismatches": 0
+      },
+      {
+        "mode": "natural",
+        "minimum_margin": 0.00020225378651161918,
+        "max_absolute_error": 3.0176763942790785e-05,
+        "alarm_mismatches": 0
+      },
+      {
+        "mode": "natural",
+        "minimum_margin": 0.00043138542585552386,
+        "max_absolute_error": 1.707282947904787e-05,
+        "alarm_mismatches": 0
+      },
+      {
+        "mode": "global_rep0",
+        "minimum_margin": 0.0002791682717031563,
+        "max_absolute_error": 3.1858006281026974e-05,
+        "alarm_mismatches": 0
+      },
+      {
+        "mode": "global_rep0",
+        "minimum_margin": 0.0003601316225854134,
+        "max_absolute_error": 1.6708091152395355e-05,
+        "alarm_mismatches": 0
+      },
+      {
+        "mode": "global_rep0",
+        "minimum_margin": 0.000430940373064459,
+        "max_absolute_error": 1.6195277709130096e-05,
+        "alarm_mismatches": 0
+      },
+      {
+        "mode": "global_rep0",
+        "minimum_margin": 0.0005318280621224858,
+        "max_absolute_error": 1.435272596950199e-05,
+        "alarm_mismatches": 0
+      },
+      {
+        "mode": "global_rep0",
+        "minimum_margin": 0.0006319218938699578,
+        "max_absolute_error": 2.1652290314477796e-05,
+        "alarm_mismatches": 0
+      },
+      {
+        "mode": "within_hour_rep0",
+        "minimum_margin": 0.00023937815629437864,
+        "max_absolute_error": 1.910807864646813e-05,
+        "alarm_mismatches": 0
+      },
+      {
+        "mode": "within_hour_rep0",
+        "minimum_margin": 0.00044318210655092116,
+        "max_absolute_error": 1.2207887010617924e-05,
+        "alarm_mismatches": 0
+      },
+      {
+        "mode": "within_hour_rep0",
+        "minimum_margin": 0.0005952185566115986,
+        "max_absolute_error": 1.1999548831909124e-05,
+        "alarm_mismatches": 0
+      },
+      {
+        "mode": "within_hour_rep0",
+        "minimum_margin": 0.0007316417857907709,
+        "max_absolute_error": 2.4296035860515985e-05,
+        "alarm_mismatches": 0
+      },
+      {
+        "mode": "within_hour_rep0",
+        "minimum_margin": 0.0007358557575685154,
+        "max_absolute_error": 3.3044820497707406e-05,
+        "alarm_mismatches": 0
+      }
+    ]
+  }
+}
