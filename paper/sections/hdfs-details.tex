@@ -1,0 +1,25 @@
+\section{HDFS Replay Protocol and Sensitivity to Training}\label{sec:hdfsdetails}
+\paragraph{When a graph and its label become available.}
+We used the raw \href{https://zenodo.org/records/8196385}{Loghub HDFS\_v1 archive}. For a block first seen at time \symdef{first-time}$u$, the graph contains records in $[\symref{first-time}{u},\symref{first-time}{u}+60\,\mathrm{s}]$, with ties in file order. We built the event vocabulary on training-period normal blocks and assigned unseen event types to an unknown category. Node features encode event type and log-transformed count. Each successive event pair contributes an edge, retaining loops and multiplicity. Scoring waits until sixteen graphs are available. The source records each block's final label. Its time of annotation and the onset of an anomaly are unknown.
+
+\paragraph{Eligibility and calibration.}
+The block's first event and complete observation window had to fall in the same period. For historical normal labels, we also required that the last recorded event fell in that period. This admitted 105,518 training normals and 37,196 of 71,239 calibration-period normals (52.21\%). Median lifetimes were 2,036 seconds for the eligible calibration normals and 22,225 for those that crossed into testing. We sampled 1,024 training blocks once and used the first 37,184 eligible calibration normals in complete event-time batches. The test cohort required only the full early window. Dropping its common tail of six blocks left 18,062 batches. These eligibility differences limit the interpretation of the nominal 5\% false-alarm level.
+
+\begin{table}[ht]
+\caption{Errors per 1,000 normal blocks (false alarms) or per 1,000 anomalous blocks (misses). Each pair gives event-time and mean global-shuffle rates. Differences use unrounded rates. Paired 95\% intervals resample the 35 nonempty 15-minute time bins 2,000 times, conditional on the workload and fit.}
+\label{tab:hdfs}\centering\small\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Fit & False alarms & Difference [interval] & Misses & Difference [interval]\\\midrule
+HGOOD 41 (prespecified) & 25.36 / 25.42 & $-0.06$ [$-0.39$, 0.24] & 939.51 / 939.20 & $+0.31$ [$-0.66$, 1.44]\\
+HGOOD 17 (follow-up) & 68.62 / 68.32 & $+0.31$ [$-9.08$, 11.81] & 937.28 / 927.38 & $+9.89$ [2.36, 18.23]\\
+HGOOD 73 (follow-up) & 29.33 / 26.94 & $+2.39$ [1.09, 4.03] & 709.57 / 719.07 & $-9.49$ [$-20.15$, 0.01]\\
+Structural score & 36.24 / 30.53 & $+5.70$ [1.66, 11.01] & 943.82 / 951.81 & $-8.00$ [$-18.87$, 0.32]\\
+\bottomrule\end{tabular}
+\end{table}
+
+\paragraph{Replays and numerical checks.}
+We reran HGOOD with seeds 17 and 73 after inspecting seed 41, keeping its training blocks fixed and recalibrating each fit (\objectref{Table}{tab:hdfs}). The structural comparison combines a training-frequency score with a batch contrast between event-type and transition-destination histograms. A separate target-only score produced identical alerts in all replays. Reordering only within clock hours gave seed 41 differences of $-0.09$ false alarms and $+0.35$ misses per 1,000. Changing only the same-second tie seed changed 534 or 551 individual alerts for fit 41. We checked 240 decisions per fit in batches nearest the cutoff against single-precision forward passes. All agreed for seeds 41 and 17. For seed 73 one differed from the reported double-precision replay on frozen embeddings. Perturbing each score margin by at most $10^{-4}$ could change this fit's global differences by at most 0.011 false alarms and 0.170 misses per 1,000.
+
+For the descriptive redraw comparison, a block alerted in \symdef{alert-count}$k$ of the 100 global permutations contributes $\symref{alert-count}{k}(100-\symref{alert-count}{k})$ disagreeing pairs among the 4,950 unordered pairs. The pairs reuse permutations and are dependent.
+
+The 288,992 test blocks had 766 distinct early graph signatures. In a post hoc stratification, signatures absent from the 1,024 training blocks accounted for 13,885 of 282,264 normal test blocks and 6,040 of 7,158 event-time false alarms for the prespecified fit.

@@ -1,0 +1,34 @@
+\documentclass[tikz,border=1pt]{standalone}
+\usepackage{times,pgfplots}
+\pgfplotsset{compat=1.18}
+\definecolor{navy}{HTML}{175B7C}
+\definecolor{rust}{HTML}{A44613}
+\definecolor{charcoal}{HTML}{353535}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[
+ scale only axis,width=192pt,height=89pt,xmin=0,xmax=30,ymin=0,ymax=52,
+ xtick={0,5,10,15,20,25,30},ytick={0,10,20,30,40,50},
+ xlabel={Graphs admitted to memory},ylabel={Decisions differing (\%)},
+ axis x line*=bottom,axis y line*=left,axis line style={black!70,line width=.6pt},
+ ymajorgrids,grid style={black!18,line width=.6pt},tick style={black!70,line width=.6pt},tick align=outside,
+ tick label style={font=\fontsize{9.5}{11}\selectfont},
+ label style={font=\fontsize{9.5}{11}\selectfont},
+ legend columns=3,legend style={at={(.5,1.21)},anchor=south,draw=none,inner sep=0pt,
+ font=\fontsize{9.5}{11}\selectfont,column sep=3pt},clip=false,
+ every axis plot/.append style={line width=1pt,no marks}]
+\draw[black!65,densely dashed,line width=.65pt] (axis cs:15,0)--(axis cs:15,52);
+\node[anchor=south,font=\fontsize{9.5}{11}\selectfont] at (axis cs:7.5,52) {ID vs.\ OOD arrivals};
+\node[anchor=south,font=\fontsize{9.5}{11}\selectfont] at (axis cs:22.5,52) {Shared ID arrivals};
+\addplot[navy,solid] table[col sep=comma,x=step,y=AIDS-DHFR]{history-trajectory.csv};
+\addlegendentry{AIDS}
+\addplot[rust,dash pattern=on 4pt off 1.5pt] table[col sep=comma,x=step,y=BZR-COX2]{history-trajectory.csv};
+\addlegendentry{BZR}
+\addplot[charcoal,dash pattern=on 1pt off 1.1pt] table[col sep=comma,x=step,y=ENZYMES-PROTEINS]{history-trajectory.csv};
+\addlegendentry{ENZYMES}
+\addplot[forget plot,only marks,mark=*,mark size=1.3pt,black,
+ error bars/.cd,y dir=both,y explicit,error bar style={line width=.7pt},error mark options={rotate=90,mark size=2.3pt,line width=.6pt}]
+ table[col sep=comma,x=step,y=pct,y error minus=minus,y error plus=plus]{history-burst-intervals.csv};
+\end{axis}
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,26 @@
+\begin{figure}[t]
+\centering
+{\phantomsubcaption\label{panel:direct}\phantomsubcaption\label{panel:seeds}}%
+\includegraphics[width=\columnwidth]{figures/graph-peer-flips-by-seed.pdf}
+\caption{HGOOD on the A100, with fifteen companions. (\subref*{panel:direct}) Direct scores for the first BZR target in manifest order to flip on draw one of seed 41. The dotted mark is the fixed cutoff. (\subref*{panel:seeds}) For each ID dataset and seed, both flip rates use the same targets, initial ID companions and cutoff.}
+\label{fig:seeds}
+\end{figure}
+
+\input{sections/full-table}
+
+On BZR/COX2, switching the source of all fifteen companions flipped 874 of 4,536 decisions. Redrawing from BZR flipped 448. The excess was 9.39 percentage points (\objectref{Table}{tab:flips}). All three fitted models showed an excess, with differences of 7.34, 3.90 and 16.93 points for seeds 17, 41 and 73. Seed 73 contributed 558 of the 874 source-switch flips (\objectref{Figure}{fig:seeds}).
+
+The direction of a flip matters in a paired binary decision \citep{mcnemar}. Under the dataset-of-origin labels, switching from BZR to COX2 companions corrected 645 decisions and introduced 229 errors. Of 2,268 OOD-target decisions, the number flagged increased from 457 to 890. Among 2,268 ID-target decisions, false alarms rose from 216 to 233. A companion source that recovered more OOD targets could also create false alarms for ID targets.
+
+For AIDS/DHFR, source switching flipped 10,115 of 21,600 decisions (46.83\%), and redrawing AIDS companions flipped 3,386 (15.68\%). The switch corrected 8,913 decisions and introduced 1,202 errors. With DHFR companions, the detector flagged 10,788 of 10,800 OOD-target trials, up from 2,069. ID false alarms increased from 421 to 1,429 of 10,800. The excess over redraws persisted at batch sizes eight and thirty-two on both pairs (\objectref{Table}{tab:flips}).
+
+We also drew fresh panels of fifteen ID companions, held fourteen fixed and replaced the fifteenth with one new ID or OOD graph. On BZR/COX2, the source switch flipped 2.73\% of decisions and an ID replacement flipped 2.91\%, a difference of $-0.18$ points (95\% interval $-0.66$ to 0.31). On AIDS/DHFR, even one replacement gave 17.09\% versus 2.68\%, a difference of 14.42 points (13.64 to 15.18).
+
+\hypertarget{checks.forward}{}We checked the cached scores against direct forward passes on the very same targets and companions. All 323 checks across six checkpoints agreed on the decision, as did seven additional cases within the observed numerical tolerance of the cutoff. The largest absolute difference in total score among the 323 checks was $7.46\times10^{-5}$. \objectref{Figure}{panel:direct} shows a BZR graph whose false alarm cleared when its companions came from COX2.
+
+\subsection{Which One-graph Replacements Can Flip a Decision?}\label{sec:swaps}
+For each target and starting panel, we enumerated every choice of a removed companion and an eligible replacement from each source. ID replacements had to be outside the starting panel. In either direction of HGOOD's graph contrast, a kernel sum \symdef{kernel-sum}$R$ becomes $\symref{kernel-sum}{R}-\symref{removed}{r_i}+\symref{added}{r_j}$ when a graph contributing \symdef{removed}$r_i$ is replaced by one contributing \symdef{added}$r_j$. Applying this identity in both directions gave 129,162,600 floating-point score comparisons across the archived pools. Independently summing all fifteen terms for 81,000 swaps reproduced every checked decision.
+
+On AIDS/DHFR, at least one ID replacement could flip the decision for 33.49\% of starting target--panel pairs. Allowing a DHFR replacement gave a similar share, 34.53\%. Yet only 2.51\% of all eligible ID swaps flipped the decision, compared with 17.03\% of DHFR swaps. The source therefore affected how often an eligible swap crossed the cutoff even though the fractions of susceptible panels were similar. On BZR/COX2, both measures agreed more closely across sources. The susceptible shares were 14.35\% and 14.31\%, and the fractions of swaps that flipped a decision were 2.96\% and 2.93\%, respectively.
+
+The extrema of the kernel contributions give a cheaper check. For each directional sum, we subtracted the largest old contribution and added the smallest eligible new one for a lower bound. Reversing the extrema gives an upper bound. The complete score increases in both sums, so these bounds enclose all eligible scores, even when the extrema in the two directions correspond to different peers. These bounds apply to the fixed embeddings, a positive training standard deviation and the specified candidate pool. After widening the resulting score interval by $10^{-10}$ on either side, we certified a panel as stable if the whole interval preserved its decision. With OOD replacements, this certified 83.60\% of all BZR/COX2 panels and 63.59\% of AIDS/DHFR panels. Every certified panel was stable under exhaustive evaluation in double precision on the cached embeddings. The numerical padding is an implementation allowance. The \hyperlink{checks.forward}{direct forward-pass checks above} assess agreement with single-precision inference.

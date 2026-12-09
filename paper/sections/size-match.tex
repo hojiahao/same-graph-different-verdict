@@ -1,0 +1,19 @@
+\section{Switching Companions at Fixed Graph Sizes}\label{sec:sizes}
+Companions from different collections may have different numbers of nodes. To hold this feature fixed, we drew a common histogram of node counts for each target and repeat. For a given node count \symdef{size}$v$, the template pool contained $\min(\symref{id-count}{I_v},\symref{ood-count}{O_v})$ slots, where \symdef{id-count}$I_{\symref{size}{v}}$ and \symdef{ood-count}$O_{\symref{size}{v}}$ count the eligible ID and OOD companions of that size. We sampled seven slots without replacement for a batch of eight. For each template, we drew two sets of ID companions and two sets of OOD companions independently, without replacement within each set. We kept the original threshold for each seed and batch size. The collections could still differ in topology and in the identities of available peers at a given size.
+
+Restricting draws to shared sizes also changes which graphs can appear. To distinguish this restriction from matching the histograms within a trial, we re-paired the same scored companion sets across repeats of each target. The two ID sets and the two OOD sets now came from four distinct repeats. Each arm retained exactly the same observed scores as under matching. Only the correspondence between arms changed. As a separate check on repeated graph identities, we constructed matched ID redraws with no shared companions wherever the pools contained enough distinct graphs.
+
+\begin{table}[t]
+\caption{Flip rates (\%) with seven companions. Re-pairing uses the same companion sets as matching, but pairs different repeat draws for the same target. Excess is the difference in percentage points, with a 95\% target-cluster interval.}
+\label{tab:size}
+\centering\small\setlength{\tabcolsep}{2pt}
+\input{tables/size-rows.tex}
+\end{table}
+
+With the same size histogram, switching sources flipped 21.58\% of BZR/COX2 decisions and 21.67\% of AIDS/DHFR decisions (\objectref{Table}{tab:size}). Re-pairing left source-switch rates near those levels but raised the ID-redraw rate from 4.54\% to 6.92\% on BZR/COX2 and from 9.18\% to 15.95\% on AIDS/DHFR. Even with fifteen size-matched companions, the excess was 11.51 points for AIDS/DHFR and 11.01 for BZR/COX2. The latter estimate covers seeds 17 and 41 only, because seed 73 had just thirteen shared slots.
+
+Scarce sizes can force ID redraws to reuse the same graph. Across seeds at batch size eight, ID redraws shared 72--85\% of their companions on BZR/COX2 and 64--82\% on AIDS/DHFR. Only AIDS seeds 41 and 73 supported two disjoint sets of seven size-matched ID graphs. In those splits, the disjoint design yielded 2,001 source-switch flips and 1,828 ID-redraw flips in 14,400 trials, an excess of 1.20 points (95\% interval $-0.13$ to 2.54).
+
+Requiring disjoint sets changed the eligible sizes and their sampling probabilities. In a post hoc check, we kept the strict design's size templates, first ID sets and OOD sets, and independently redrew the second ID sets while allowing graph reuse. This yielded 1,386 ID-redraw flips, compared with 1,828 when every graph identity changed. Requiring distinct identities raised the redraw rate by 3.07 points (2.47 to 3.70). The excess over ID redraws at fixed companion sizes therefore depends in part on whether those redraws can reuse the same graphs.
+
+In the H200 replication with seven size-matched companions and disjoint ID redraws, the pooled excess was 0.06 points on the two eligible AIDS splits (95\% interval $-1.05$ to 1.24) and 0.08 on all three ENZYMES splits ($-0.61$ to 0.79). No BZR split had enough distinct graphs of the required sizes. These estimates describe the part of the companion pools with common size support.

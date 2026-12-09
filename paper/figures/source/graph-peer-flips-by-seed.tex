@@ -1,0 +1,51 @@
+\documentclass[tikz,border=2pt]{standalone}
+\usepackage{times,pgfplots}
+\pgfplotsset{compat=1.18}
+\definecolor{navy}{HTML}{175B7C}
+\definecolor{orange}{HTML}{B24E14}
+\input{paired-case-values}
+\newcommand{\scorevalue}[1]{\pgfmathprintnumber[fixed,precision=3,fixed zerofill]{#1}}
+\begin{document}
+\begin{tikzpicture}[x=1pt,y=1pt,
+  header/.style={anchor=west,inner sep=0pt,font=\bfseries\fontsize{9.2}{11}\selectfont},
+  annotation/.style={inner sep=1pt,font=\fontsize{8.5}{10}\selectfont}]
+\node[header] at (0,0) {a\quad One ID graph (BZR 99, seed 41)};
+% Both markers represent the same target's direct HGOOD score on a linear scale.
+\begin{scope}[shift={(20pt,-21pt)},x=80pt,y=1pt]
+  \draw[black!48,line width=.6pt] (0,0) -- (2.22,0);
+  \coordinate (cutoff) at ({\caseCutoff-137},0);
+  \coordinate (cox) at ({\caseCoxScore-137},0);
+  \coordinate (bzr) at ({\caseBzrScore-137},0);
+  \draw[black!85,dotted,line cap=round,line width=.9pt] ([yshift=-6pt]cutoff)--([yshift=6pt]cutoff);
+  \node[annotation,anchor=south east] at ([xshift=-2pt,yshift=3pt]cutoff) {Cutoff \scorevalue{\caseCutoff}};
+  \foreach \point in {cox,bzr}{
+    \fill[black!85] (\point) circle[radius=2.1pt];
+  }
+  \node[annotation,align=center,anchor=north] at ([yshift=-4pt]cox)
+    {COX2 peers\\\scorevalue{\caseCoxScore} (\caseCoxVerdict)};
+  \node[annotation,align=center,anchor=north] at ([yshift=-4pt]bzr)
+    {BZR peers\\\scorevalue{\caseBzrScore} (\caseBzrVerdict)};
+\end{scope}
+\node[header] at (0,-57) {b\quad Flip rates across six fitted models};
+\begin{axis}[at={(38pt,-162pt)},anchor=south west,scale only axis,width=168pt,height=82pt,
+ xmin=0,xmax=62,xtick={0,10,20,30,40,50,60},
+ ymin=-.5,ymax=5.5,y dir=reverse,ytick={0,1,2,3,4,5},
+ yticklabels={BZR 17,BZR 41,BZR 73,AIDS 17,AIDS 41,AIDS 73},
+ xlabel={Decisions flipped (\%)},axis x line*=bottom,axis y line*=left,
+ axis line style={black!70,line width=.6pt},tick style={black!70,line width=.6pt},
+ xmajorgrids=true,grid style={black!18,line width=.6pt},tick label style={font=\fontsize{9}{10}\selectfont},
+ label style={font=\fontsize{9}{10}\selectfont},legend columns=2,legend cell align=left,
+ legend style={at={(.5,1.02)},anchor=south,draw=none,font=\fontsize{8.5}{10}\selectfont,
+   /tikz/every even column/.append style={column sep=3pt}}]
+ \addplot[forget plot,no marks,draw=none,error bars/.cd,x dir=plus,x explicit,
+   error bar style={draw=black!55,line width=1pt},error mark=none]
+ table[col sep=comma,x=redraw,y=row,x error expr=\thisrow{switch}-\thisrow{redraw}]{batch-flips.csv};
+ \addplot[only marks,mark=square*,mark size=2.25pt,color=navy,line width=.6pt]
+ table[col sep=comma,x=redraw,y=row]{batch-flips.csv};
+ \addlegendentry{ID redraw}
+ \addplot[only marks,mark=*,mark size=2.5pt,color=orange,line width=.6pt]
+ table[col sep=comma,x=switch,y=row]{batch-flips.csv};
+ \addlegendentry{Switch source}
+\end{axis}
+\end{tikzpicture}
+\end{document}

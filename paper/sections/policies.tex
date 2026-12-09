@@ -1,0 +1,19 @@
+\section{Can a Training Reference Limit New Errors?}\label{sec:policy}
+For each of the six fitted HGOOD models, let \symdef{live}$L$ be the complete score with fifteen arriving companions and \symdef{fixed}$F$ the score of the same target with fifteen fixed ID training graphs. Alongside these two scores, we evaluated an equal-weight average $(\symref{fixed}{F}+\symref{live}{L})/2$ and a clipped score $\symref{fixed}{F}+\max(-\symref{cap}{c},\min(\symref{cap}{c},\symref{live}{L}-\symref{fixed}{F}))$. For a fixed target, clipping bounds the difference between scores under any two batches by $2\symref{cap}{c}$. Even a small difference can change a decision near the cutoff.
+
+We used the first third of each seed's shuffled ID calibration targets to set the cap \symdef{cap}$c$ to the 90th percentile of $|\symref{live}{L}-\symref{fixed}{F}|$. For each of the four rules, we used the remaining ID calibration targets to choose a threshold under ID companions. For BZR this gave 20 targets for the cap and 40 for the cutoff. For AIDS it gave 100 and 200. The cutoff was the $\lceil0.95(\symref{calibration-count}{n}+1)\rceil$th smallest of the \symdef{calibration-count}$n$ cutoff scores. Each rule kept its threshold when the companion source changed. The live baseline in this comparison therefore uses fewer calibration targets than the live baseline in \objectref{Table}{tab:flips}.
+
+We specified a practical criterion before running this follow-up on the archived test draws. Within each dataset pair, a rule had to introduce fewer errors on switching companions than the live rule, and its OOD recall could fall by at most two percentage points under either companion source. A new error is a target decision that was correct under ID companions and incorrect under OOD companions. We also counted the reverse changes, which correct an error. We used the target-cluster bootstrap from \objectref{Section}{sec:design} for paired differences between rules, conditional on the six fits and their calibration data.
+
+\begin{table}[t]
+\caption{Errors introduced and corrected by switching all fifteen companions, and OOD-target recall (\%) under each companion source. Each row pools the same 4,536 BZR/COX2 or 21,600 AIDS/DHFR paired decisions across three seeds.}
+\label{tab:policy}
+\centering\small\setlength{\tabcolsep}{3pt}
+\input{tables/policy-rows.tex}
+\end{table}
+
+On BZR/COX2, clipping prevented 45 of 273 live-rule new errors and retained 608 of its 663 corrections (\objectref{Table}{tab:policy}). The new-error rate fell by 0.99 percentage points (95\% interval 0.39 to 1.70). Recall with COX2 companions fell by 1.85 points (0.55 to 3.43), while recall with BZR companions rose by 0.04 points. The pooled result met the two-point criterion, although the interval includes larger recall losses.
+
+On AIDS/DHFR, clipping reduced new errors from 1,177 to 850, a decline of 1.51 points (1.01 to 2.07). Of the 8,732 trials corrected by the live rule, clipping still corrected 5,930. Its total of 5,964 corrections in \objectref{Table}{tab:policy} includes 34 additional trials. Recall under DHFR companions fell by 25.33 points (22.45 to 28.27). Averaging the scores and using the fixed reference alone also exceeded the recall-loss limit on both pairs. All three alternatives reduced the number of new errors, but none met the recall criterion across both pairs.
+
+The ranking comparison gave a different view of the recall loss. At 80\% recall, clipping reduced mean false positives among ID targets with COX2 companions from 55.82\% to 50.26\%. With DHFR companions, clipping raised that rate from 2.08\% to 9.31\%. These rates use retrospectively chosen ROC operating points. \objectref{Table}{tab:policy} instead uses the cutoffs selected on ID calibration targets.

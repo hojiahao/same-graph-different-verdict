@@ -1,0 +1,53 @@
+\section{Introduction}\label{sec:intro}
+Consider a molecular graph that an anomaly detector accepts when it arrives with fifteen graphs from one collection. Would the detector still accept it if the other fifteen came from a different collection? HGOOD compares each graph with the others in its test batch \citep{fan2026hgood}. A new set of companions can therefore change the score of a target whose representation has stayed fixed. Whether that change crosses an anomaly threshold also depends on the other three terms of the detector.
+
+A source switch can affect both kinds of detection error. A previously accepted in-distribution (ID) graph can trigger a false alarm. A previously missed out-of-distribution (OOD) graph can also be detected. An evaluation based on mean accuracy or the number of changed decisions alone cannot distinguish these outcomes. We pair every source switch with a redraw from the original collection, keeping the target, fitted detector and cutoff fixed. We locate \hyperref[sec:stability]{which component changes}, bound \hyperref[sec:swaps]{the effect of replacing a single companion}, and measure \hyperref[sec:policy]{how many false alarms and true detections a fixed reference removes}. A \hyperref[sec:external]{replication on three collection pairs} tests transfer to a second detector. We also test how long a constructed burst affects a \hyperref[sec:history]{sliding reference}. In a separate \hyperref[sec:hdfs]{system-log replay}, we use recorded event times to ask whether the same blocks trigger early alerts after their batches are shuffled. We provide \studycode{} for the matched redraws.
+
+\input{sections/related}
+
+\section{Changing a Graph's Companions}\label{sec:design}
+For target graph \symdef{target}$g$ and companion set \symdef{peers}$C$, let \symdef{score}$s(\symref{target}{g},\symref{peers}{C})$ denote the anomaly score. At frozen threshold \symdef{threshold}$t$, the decision is \symdef{decision}$d(\symref{target}{g},\symref{peers}{C})=\mathbf{1}\{\symref{score}{s}(\symref{target}{g},\symref{peers}{C})>\symref{threshold}{t}\}$. From sources \symdef{source-a}$a$ and \symdef{source-b}$b$, independently draw companion sets \symdef{draw-a}$\symref{peers}{C}_{\symref{source-a}{a}}$ and \symdef{draw-b}$\symref{peers}{C}_{\symref{source-b}{b}}$. The flip rate is
+\begin{equation}
+ F_{\symref{source-a}{a},\symref{source-b}{b}}=\Pr\!\left[\symref{decision}{d}(\symref{target}{g},\symref{draw-a}{C_a})\ne \symref{decision}{d}(\symref{target}{g},\symref{draw-b}{C_b})\right].
+ \label{eq:flip}
+\end{equation}
+Both $\hyperref[eq:flip]{F_{\mathrm{ID},\mathrm{OOD}}}$ and $\hyperref[eq:flip]{F_{\mathrm{ID},\mathrm{ID}}}$ use the same targets and first ID draw. Their paired difference estimates the excess flips associated with switching from ID to OOD companions. The within-ID redraw is the reference for this directional comparison.
+
+\paragraph{Graphs and splits.}
+For the controlled source switches we draw graphs from TUDataset \citep{morris2020tudataset}. In the first experiment, BZR supplies the ID graphs and COX2 the OOD graphs. We specified AIDS/DHFR as a second pair to run if the BZR experiment yielded any decision flips. The datasets have distinct provenance. Their names alone do not identify a physical mechanism of distribution shift. GOOD distinguishes covariate from concept shifts \citep{graphbench}, the Open Graph Benchmark specifies application-specific splits \citep{ogb}, and WILDS uses naturally occurring domain shifts \citep{wilds}.
+
+We divide the ID collection by graph identifier. Half is used to train the model, 15\% to calibrate its threshold, and separate pools of 10\% each supply calibration and test companions, up to integer rounding. The remaining ID graphs and an equal number of OOD graphs form the targets. OOD companions come from a disjoint pool. Within a split, BZR contributes 202 training graphs, 60 calibration targets and 63 held-out ID targets. The corresponding AIDS counts are 1,000, 300 and 300. We use seeds 17, 41 and 73. Each changes the split, model initialization, training batches and companion draws.
+
+\paragraph{Four-term detector.}
+The feature view uses the release's constant node feature. The structural view uses 16 random-walk return probabilities and a 16-coordinate degree encoding. Each view passes through a five-layer graph isomorphism network \citep{gin} and a five-layer hypergraph encoder. The four inference terms score a graph against training prototypes, its two graph embeddings against the other graphs in the batch, its node embeddings within the graph, and each modality against the other modality's training prototypes. After fitting we can write
+\begin{equation}
+ \symref{score}{s}(\symref{target}{g},\symref{peers}{C})=\symref{fixed-terms}{a}(\symref{target}{g})+\frac{\symref{contrast}{\ell_g}(\symref{target}{g},\symref{peers}{C})-\symref{contrast-mean}{\mu_g}}{\symref{contrast-sd}{\sigma_g}},
+ \label{eq:full}
+\end{equation}
+where \symdef{fixed-terms}$a(\symref{target}{g})$ sums the standardized prototype, node and cross-modal terms. Only the symmetric graph contrast \symdef{contrast}$\ell_g$ reads the current companions. Its training mean and standard deviation are \symdef{contrast-mean}$\mu_g$ and \symdef{contrast-sd}$\sigma_g$. At temperature 0.2 it compares agreement between a target's two views with their agreement with the opposite views of its companions.
+
+We use the authors' \href{https://github.com/Catfromuibe/HGOOD/tree/609ec1f5ca12a42f8e81e12b8400e9db19f2cfbc}{development release} at commit \texttt{609ec1f}. We fix training at 400 epochs, use 16 hidden units per layer and run Adam with learning rate $10^{-4}$ and batch size 128. The release specifies two prototypes and training weight parameter \symdef{alpha}$\alpha=0$ for BZR, ten and $\symref{alpha}{\alpha}=0.2$ for AIDS. Its adaptive rule gives the cross-modal training loss zero weight after epoch one for BZR. All four terms enter HGOOD inference. The original A100 estimates report the two molecular pairs, and the H200 replication reports all three pairs separately. We register the release's lazy projections before constructing the optimizer, repair its class-name reference and run FAISS clustering on CPU. After the last update we freeze both prototype banks from ID training graphs and retain the means and standard deviations of the final epoch's training losses. The released entry point selects an epoch using test AUROC. Our fixed-epoch estimates describe the models trained here.
+
+\paragraph{Calibration and pairing.}
+For each model and batch size, we calibrate $\symref{threshold}{t}$ on held-out ID targets scored with ID companions, at a nominal 5\% false-alarm level. We use the held-out order statistic familiar from split conformal calibration \citep{splitconf}. Calibration and test graphs draw companions from different pools. A coverage guarantee would require exchangeability of the complete scored examples, including companions. We therefore report the observed false-alarm rates under each source. The primary batch contains one target and fifteen companions. We repeat the comparison twelve times per target and consider seven and thirty-one companions as sensitivity checks. For the 95\% bootstrap intervals \citep{bootstrap}, we resample target identifiers separately within the two target sources, retaining all repeats and seed appearances of a sampled target \citep{cluster}. The 5,000 resamples condition on the fitted models, thresholds and companion pools.
+
+\section{How Often Does the Verdict Change?}\label{sec:results}
+\input{sections/full-results}
+\input{sections/external}
+
+\section{Which Part of the Detector Matters?}\label{sec:stability}
+\input{sections/full-ablation}
+
+\paragraph{Comparison with a structural encoder.}
+A separate pilot isolates $\symref{contrast}{\ell_g}$ using regularized canonical correlation analysis (CCA) \citep{hotelling}. Its two views represent degree and local topology, including neighborhoods and triangles. Graphlet kernels count local motifs \citep{graphlets}, and Weisfeiler--Lehman kernels count iteratively refined node labels \citep{wl}. We fit six coordinates per view using only ID training graphs. At batch size 16, the pilot's switch and redraw rates were 6.26\% and 3.46\% for BZR/COX2, 3.00\% and 1.40\% for AIDS/DHFR, and 0.97\% and 0.79\% for ENZYMES/PROTEINS. The independently trained ENZYMES/PROTEINS models appear in \objectref{Section}{sec:external}.
+
+\input{sections/policies}
+\input{sections/h200-risk}
+\input{sections/size-match}
+\input{sections/history}
+\input{sections/hdfs}
+
+\section{Discussion}\label{sec:discussion}
+For these checkpoints, the choice of a reference affected both the stability of a verdict and the ability to detect graphs from a second collection. The AIDS/DHFR result illustrates the tension. With DHFR companions the live detector flagged nearly every DHFR target. Clipping reduced the number of errors introduced by a switch, but it also removed many of the corrections. A detector evaluated only on its flip rate would receive credit for suppressing both kinds of change.
+
+The original A100 experiment used six fits on two molecular pairs. The H200 replication adds the protein collections and GOOD-D. Both learned detectors share the same batch contrast. The target-only control yields identical paired scores by construction and serves as a check on the replay. Matching node counts and requiring disjoint redraws left little excess on the eligible subsets (\objectref{Section}{sec:sizes}). The full-pool contrasts therefore include differences in graph size and in which companions can be drawn. Deployment may yield different companion mixtures, target prevalences and model fits. Precision depends on prevalence \citep{pr}, and the controlled source switches weight the two target sources equally. The HDFS replay retains the workload's observed class counts. Its early windows may precede the first visible fault, which limits the interpretation of recall against whole-block labels. The error differences varied across fits on this single workload. Their magnitude in prospective deployments remains open.
