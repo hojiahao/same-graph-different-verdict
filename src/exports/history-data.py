@@ -6,7 +6,8 @@ from pathlib import Path
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('history', type=Path, help='H200 hgood/history results directory')
 base = parser.parse_args().history
-dest = Path(__file__).resolve().parent
+dest = Path("exports")
+dest.mkdir(exist_ok=True)
 pairs = ('AIDS-DHFR', 'BZR-COX2', 'ENZYMES-PROTEINS')
 with (base / 'trajectory.csv').open() as f:
     rows = {(r['pair'], int(r['step'])):r for r in csv.DictReader(f) if r['seed'] == 'pooled'}

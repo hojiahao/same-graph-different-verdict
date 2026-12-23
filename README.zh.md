@@ -2,11 +2,11 @@
 
 **Hadoop 基准作业日志的事件时间重放。** 使用同一组 288,992 个数据块，比较按事件时间和按随机顺序组批。预先指定的 HGOOD 模型在两种顺序下每千正常块分别产生 25.36 和 25.42 次误报，每轮平均有 981 个块改变告警判决。按事件时间组批时，该模型在首 60 秒内检出 6.05% 的最终异常块。两个追加训练种子得到不同的误报与漏报差值。[实验、数据与复现入口](experiments/hdfs-event-time/README.zh.md)
 
-**最新完整检测器实验。** 三组 H200 HGOOD 拟合的来源切换相对同源重抽多出的翻判率分别为 AIDS/DHFR 35.18、BZR/COX2 8.02、ENZYMES/PROTEINS 0.73 个百分点。GOOD-D 在相同划分上分别为 35.34、7.45、1.27。九组 HGOOD 的误报/召回和 15 张图记忆窗口的历史实验均可从同一工程复算。[数据及代码入口](experiments/h200-nvl/README.zh.md) · [研究稿](paper/ICML2027-Graph-Batch-Effects.tex)
+**最新完整检测器实验。** 三组 H200 HGOOD 拟合的来源切换相对同源重抽多出的翻判率分别为 AIDS/DHFR 35.18、BZR/COX2 8.02、ENZYMES/PROTEINS 0.73 个百分点。GOOD-D 在相同划分上分别为 35.34、7.45、1.27。九组 HGOOD 的误报/召回和 15 张图记忆窗口的历史实验均可从同一工程复算。[数据及代码入口](experiments/h200-nvl/README.zh.md)
 
-### 初始 CPU 试验
+## 初始 CPU 试验
 
-在六个公开 TUDataset 图集上，我们固定待测图、编码器和判决阈值，只替换同批的其他图。实验使用在 ID 图上拟合的双视图典型相关分析（CCA）编码器和 HGOOD 的图级对比评分公式。BZR→COX2 在 4,536 次配对中翻判 284 次，分种子结果从 0.73% 到 14.42%。ENZYMES→PROTEINS 的差异小得多。代码、原始图、划分、模型权重及逐图结果都在本目录。两组数据上的完整 HGOOD 复验及后续同伴干预见[整机实验](results/full/REPORT.zh.md)和[后续实验](results/followup/README.zh.md)。[TU 数据集目录](https://chrsmrrs.github.io/datasets/docs/datasets/) · [HGOOD 论文](https://ijcai.org/proceedings/2026/285) · [公开评分实现](https://github.com/Catfromuibe/HGOOD/blob/609ec1f5ca12a42f8e81e12b8400e9db19f2cfbc/model.py#L195-L207)
+在六个公开 TUDataset 图集上，我们固定待测图、编码器和判决阈值，只替换同批的其他图。实验使用在 ID 图上拟合的双视图典型相关分析（CCA）编码器和 HGOOD 的图级对比评分公式。BZR→COX2 在 4,536 次配对中翻判 284 次，分种子结果从 0.73% 到 14.42%。ENZYMES→PROTEINS 的差异小得多。仓库包含代码、划分、模型权重及逐图结果，原始图可按[下载说明](README.md#reproduce-the-cpu-experiments)获取。两组数据上的完整 HGOOD 复验及后续同伴干预见[整机实验](results/full/REPORT.zh.md)和[后续实验](results/followup/README.zh.md)。[TU 数据集目录](https://chrsmrrs.github.io/datasets/docs/datasets/) · [HGOOD 论文](https://ijcai.org/proceedings/2026/285) · [公开评分实现](https://github.com/Catfromuibe/HGOOD/blob/609ec1f5ca12a42f8e81e12b8400e9db19f2cfbc/model.py#L195-L207)
 
 ## 初始 CCA 试验结果
 
@@ -51,7 +51,7 @@ AIDS→DHFR 的 AUROC 上升了 57.62 个百分点，固定阈值下仍几乎检
 
 ## 本地复算
 
-Python 3.10 以上，依赖 NumPy。归档实验使用 Python 3.12.13、NumPy 2.2.6、单线程 BLAS。六个官方 zip 已随附，可离线计算。为保留原始结果，可输出至其他目录。
+Python 3.10 以上，依赖 NumPy。归档实验使用 Python 3.12.13、NumPy 2.2.6、单线程 BLAS。先按[下载说明](README.md#reproduce-the-cpu-experiments)获取六个数据压缩包并校验，再离线计算。为保留原始结果，可输出至其他目录。
 
 ```bash
 python3 -m pip install numpy==2.2.6

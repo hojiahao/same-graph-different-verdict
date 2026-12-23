@@ -1,11 +1,17 @@
 """Export the paired flip rates and target-cluster intervals at batch size 16."""
-from pathlib import Path
+import argparse
 import csv
+from pathlib import Path
 
 project = Path(__file__).resolve().parents[1]
-with (project / "results/intervals.csv").open() as stream:
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("intervals", type=Path, nargs="?", default=project / "results/intervals.csv")
+args = parser.parse_args()
+with args.intervals.open() as stream:
     rows = list(csv.DictReader(stream))
-with (project / "paper/sections/pilot-table.tex").open("w") as table:
+output = Path("exports/pilot-table.tex")
+output.parent.mkdir(exist_ok=True)
+with output.open("w") as table:
     table.write(r"""\begin{table}[t]
 \caption{Decision flips at batch size 16 after switching the source (ID/OOD) or drawing ID companions again (ID/ID). Excess is the paired difference in percentage points, with a 95\% target-cluster bootstrap interval. Pairs match Figure~\ref{fig:seeds}.}
 \label{tab:flips}

@@ -1,4 +1,4 @@
-"""Prepare figure coordinates and paired policy-table rows from H200 experiments."""
+"""Export paired changes in alarm rates and H200 risk estimates."""
 import argparse
 import csv
 from pathlib import Path
@@ -6,26 +6,39 @@ from pathlib import Path
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("results", type=Path, help="experiments/h200-nvl directory")
 base = parser.parse_args().results
-here = Path(__file__).resolve().parent
+output = Path("exports")
+output.mkdir(exist_ok=True)
 pairs = ["BZR-COX2", "AIDS-DHFR", "ENZYMES-PROTEINS"]
 def rows(path):
     with path.open(newline="") as infile:
         return list(csv.DictReader(infile))
 
-points = []
-for model, path, offset in (("HGOOD", "hgood/decision-summary.csv", .14),
-                             ("GOOD-D", "external/decision-summary.csv", -.14)):
-    data = rows(base/path)
-    for i, pair in enumerate(pairs):
+# One row per collection pair keeps the plotted estimates and error bars together.
+# The CPU audit reuses the H200 companion manifests and lives alongside that directory.
+figure_order = ["AIDS-DHFR", "BZR-COX2", "ENZYMES-PROTEINS"]
+points = {pair: {"pair": pair, "y": 2 - i} for i, pair in enumerate(figure_order)}
+inputs = {
+    "hgood": base / "hgood/decision-summary.csv",
+    "goodd": base / "external/decision-summary.csv",
+}
+lof_summary = base.parent / "structural-lof/results/decision-summary.csv"
+if lof_summary.is_file():
+    inputs["lof"] = lof_summary
+for model, path in inputs.items():
+    data = rows(path)
+    for pair in figure_order:
         row, = [r for r in data if r["pair"] == pair and r["seed"] == "pooled"
-                and r["batch"] == "16" and r.get("method","goodd") == "goodd"]
-        x = float(row["excess_pp"])
-        points.append(dict(model=model,pair=pair,y=2-i+offset,x=x,
-                           minus=x-float(row["excess_lo"]),plus=float(row["excess_hi"])-x))
-with (here/"h200-paired-excess.csv").open("w",newline="") as f:
-    writer = csv.DictWriter(f, fieldnames=points[0]); writer.writeheader(); writer.writerows(points)
+                and r["batch"] == "16" and r.get("method", model) == model]
+        excess = float(row["excess_pp"])
+        points[pair][model] = excess
+        points[pair][model + "_minus"] = excess - float(row["excess_lo"])
+        points[pair][model + "_plus"] = float(row["excess_hi"]) - excess
+with (output / "h200-paired-excess.csv").open("w", newline="") as f:
+    writer = csv.DictWriter(f, fieldnames=points[figure_order[0]])
+    writer.writeheader()
+    writer.writerows(points.values())
 data = rows(base/"hgood/followup/false-alarms-and-recall.csv")
-with (here.parent.parent/"tables/h200-risk-rows.tex").open("w") as out:
+with (output / "h200-risk-rows.tex").open("w") as out:
     out.write('\\begin{tabular}{@{}llrrrr@{}}\\toprule\n & & \\multicolumn{2}{c}{False alarms} & \\multicolumn{2}{c}{Recall} \\\\\n\\cmidrule(lr){3-4}\\cmidrule(l){5-6}\nID set & Peers & Live & Clip & Live & Clip \\\\ \\midrule\n')
     for pair in pairs:
         for source in ("id","ood"):

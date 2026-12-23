@@ -11,3 +11,10 @@ experiments/hdfs-event-time/raw/.zenodo-ranges/
 *.blg
 *.log
 *.synctex.gz
+/paper/
+/papers/
+/manuscript/
+/manuscripts/
+/KDD2027-Graph-Batch-Effects/
+/exports/
+/rerun/

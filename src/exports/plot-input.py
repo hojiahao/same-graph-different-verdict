@@ -1,4 +1,4 @@
-"""Extract the A100 peer-switch rates and the archived paired example for Figure 1."""
+"""Extract the A100 peer-switch rates and the archived paired example."""
 import argparse
 import csv
 import json
@@ -9,7 +9,8 @@ parser.add_argument("decision_summary", type=Path)
 args = parser.parse_args()
 with args.decision_summary.open(newline="") as stream:
     rows = {(r["pair"], r["seed"]): r for r in csv.DictReader(stream) if r["batch"] == "16"}
-dest = Path(__file__).resolve().with_name("batch-flips.csv")
+dest = Path("exports/batch-flips.csv")
+dest.parent.mkdir(exist_ok=True)
 with dest.open("w", newline="") as output:
     writer = csv.writer(output)
     writer.writerow(["row", "switch", "redraw"])

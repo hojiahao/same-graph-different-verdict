@@ -1,41 +1,98 @@
-# Same Graph, Different Verdict? Batch Effects in Graph Out-of-Distribution Detection
+# Same Graph, Different Verdict?
 
-Can the other graphs in a batch change the alarm on a graph already scored by a frozen detector? This repository contains our paired tests of HGOOD and GOOD-D, with frozen splits, trained weights, per-target scores, calibration records and an event-time replay of the Hadoop HDFS benchmark.
+Measure how a graph out-of-distribution (OOD) detector responds when the other
+graphs in a batch change. Each paired test holds the target graph, model weights
+and decision threshold fixed. A same-source redraw measures how often the
+decision changes through sampling alone.
 
-## Reproduce the two redraw comparisons
+This repository includes HGOOD and GOOD-D training adapters, frozen graph
+splits, scores and replay scripts. A separate HDFS replay compares event-time
+batches with shuffled batches of the same data blocks. [中文说明](README.zh.md)
 
-The following commands run on a CPU with Python 3 using only its standard library. The first reads the scores for all nine batch-16 HGOOD fits. It compares changing the companion source with drawing new companions from the same source. The second reads per-block alarm counts and compares event-time order with repeated shuffles of the same blocks.
+## Quick start
+
+Run the following commands from the repository root with Python 3.11 or later
+and Git. The two checks use the Python standard library and archived scores on
+a CPU.
 
 ```sh
-python3 experiments/h200-nvl/hgood/source-redraw-audit/redraw.py > /tmp/hgood-redraw.csv
-diff -u experiments/h200-nvl/hgood/source-redraw-audit/summary.csv /tmp/hgood-redraw.csv
+audit=experiments/h200-nvl/hgood/source-redraw-audit
+python3 "$audit/redraw.py" | diff -u "$audit/summary.csv" -
+```
+
+A successful check produces no diff. The script verifies nine HGOOD fits at
+batch size 16. Each target has 15 companions. Independent draws from the same
+pool can share companions. In the pooled AIDS–DHFR row, switching sources flips
+10,129 of 21,600 decisions, compared with 2,530 for a same-source redraw.
+The difference is 35.18 percentage points (`primary_excess_pp`).
+
+The HDFS check regenerates the tracked summary of event-time and shuffled
+decisions. Start with a clean copy of that CSV.
+
+```sh
 python3 experiments/hdfs-event-time/src/redraw_control.py
 git diff --exit-code -- experiments/hdfs-event-time/scores/redraw-control.csv
 ```
 
-## Find the evidence
+## Reproduce the CPU experiments
 
-| Question | Data and code |
-|---|---|
-| How often does the verdict flip? | [Frozen graph splits](results/splits.csv), [HGOOD per-target scores](experiments/h200-nvl/hgood/full/replay), [GOOD-D audit](experiments/h200-nvl/external/audit) |
-| How does stability relate to recall? | [False alarms and recall](experiments/h200-nvl/hgood/followup), [threshold sensitivity](experiments/h200-nvl/hgood/threshold-sensitivity) |
-| Does recent history affect the decision? | [Stream protocols, scripts and results](experiments/h200-nvl/hgood/history) |
-| Does time order matter on recorded events? | [HDFS protocol and outcomes](experiments/hdfs-event-time/README.zh.md), [change relative to shuffle control](experiments/hdfs-event-time/scores/redraw-control.csv) |
-| How do I run the original training and replay? | [Training adapter and replay guide](HGOOD-replay.md), [GOOD-D](experiments/h200-nvl/external/README.md), [A100 experiments](results/full), [H200 experiments](experiments/h200-nvl/README.zh.md) |
-
-The [paper](paper/preprint.pdf) and its [LaTeX source](paper/) report graph-source switches separately from same-source redraws. The [Chinese project notes](README.zh.md) provide the split definitions and the earlier CPU experiments.
-
-## Training inputs
-
-For TU graphs, run the commands below from the repository root. The two upstream checkouts supply the exact model definitions imported by the adapters. The stored scores suffice for the redraw commands above.
+Download the six TU graph archives and verify them against the recorded
+checksums. The commands use curl and GNU sha256sum. [TU datasets](https://chrsmrrs.github.io/datasets/) · [Checksums](data/SHA256SUMS)
 
 ```sh
-(cd data && while read -r digest name; do curl --fail --location --retry 3 "https://www.chrsmrrs.com/graphkerneldatasets/$name" -o "$name" || exit 1; done < SHA256SUMS && sha256sum -c SHA256SUMS)
-mkdir -p vendor
+(
+  cd data || exit 1
+  while read -r digest name
+  do
+    curl -fL --retry 3 "https://www.chrsmrrs.com/graphkerneldatasets/$name" -o "$name" || exit 1
+  done < SHA256SUMS
+  sha256sum -c SHA256SUMS
+)
+```
+
+The CPU baseline fits a two-view canonical correlation analysis encoder and
+uses HGOOD's graph-level score. The recorded run used Python 3.12 and NumPy
+2.2.6. Use a separate output directory to keep the archived results intact.
+
+```sh
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install numpy==2.2.6
+export OPENBLAS_NUM_THREADS=1
+python src/run.py --output rerun
+python src/sensitivity.py --output rerun
+```
+
+Inspect `rerun/metrics.csv` for flip rates and `rerun/intervals.csv` for
+bootstrap intervals. To export the batch-16 interval table to `exports/`, run
+`python src/paper_table.py rerun/intervals.csv`.
+
+## Train the full detectors
+
+The GPU adapters use the original model definitions at the revisions below.
+Use the TU archives above and a CUDA environment with PyTorch, PyTorch
+Geometric and FAISS. See the [recorded environment](experiments/h200-nvl/environment/python.txt)
+and the detector-specific guides for the remaining dependencies and run commands.
+
+```sh
 git clone https://github.com/Catfromuibe/HGOOD.git vendor/HGOOD
 git -C vendor/HGOOD checkout --detach 609ec1f5ca12a42f8e81e12b8400e9db19f2cfbc
 git clone https://github.com/yixinliu233/G-OOD-D.git experiments/h200-nvl/external/upstream
 git -C experiments/h200-nvl/external/upstream checkout --detach 89d00d0784014571ec8ef40e2e5ae64293037984
 ```
 
-For the HDFS raw input, run `python3 experiments/hdfs-event-time/scripts/download.py` with Python 3.11 or newer. It verifies the original Loghub archive. The [recorded scoring environment](experiments/hdfs-event-time/scores/requirements.txt) and study protocols accompany the published data. The original run manifests also enumerate machine-local logs and upstream inputs. [TU dataset catalogue](https://chrsmrrs.github.io/datasets/) · [Loghub data](https://zenodo.org/records/8196385)
+| Task | Entry point |
+| --- | --- |
+| Train HGOOD and verify replay against direct scoring | [Training and export guide](HGOOD-replay.md) |
+| Reproduce GOOD-D and its graph-wise control | [Adaptation and training](experiments/h200-nvl/external/README.md) |
+| Compare threshold and companion policies | [Threshold sensitivity](experiments/h200-nvl/hgood/threshold-sensitivity) · [Policy analysis](experiments/h200-nvl/hgood/followup) |
+| Inspect the effect of recent batch history | [History replay](experiments/h200-nvl/hgood/history) |
+| Export paired estimates and plot data | [Export scripts](src/exports) |
+
+## Replay HDFS logs
+
+To rebuild the inputs from the original Loghub archive, run
+`python3 experiments/hdfs-event-time/scripts/download.py` with curl installed.
+The downloader checks the archive before publishing it locally.
+Follow the replay guide for graph construction and scoring.
+[Loghub data](https://zenodo.org/records/8196385) · [Replay guide](experiments/hdfs-event-time/README.zh.md) · [Scoring environment](experiments/hdfs-event-time/scores/requirements.txt)

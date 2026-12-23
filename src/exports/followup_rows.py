@@ -5,7 +5,7 @@ from pathlib import Path
 
 
 PAIRS = ("BZR-COX2", "AIDS-DHFR")
-TABLES = Path(__file__).resolve().parent
+TABLES = Path("exports")
 
 
 def read_pooled(path):
@@ -70,5 +70,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("followup", type=Path, help="experiment results/followup directory")
     args = parser.parse_args()
+    TABLES.mkdir(exist_ok=True)
     make_policy_table(args.followup / "policy/summary.csv")
     make_size_table(args.followup / "size-match/summary.csv")
