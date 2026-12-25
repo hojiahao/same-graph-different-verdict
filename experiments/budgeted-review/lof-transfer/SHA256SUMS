@@ -1,0 +1,14 @@
+575019108d61fb995d71c4b8dacdda07ab70630227aa8fb6994c6cde50b45753  experiments/budgeted-review/lof-transfer/PROTOCOL.md
+ca8c1f0521a0ce7f5ce623787c0f3480303b5d6f3317f5b1b6a71fa5dd91fd11  experiments/budgeted-review/lof-transfer/run.py
+3826d2ad1005729dc4a99c17c75a86ed13607a2e8471f13735072df9ecdeed88  experiments/budgeted-review/replay.py
+4db7ce3c37d914f0f6b6b6e276352d9d839384b23109b409a785738f848009ee  experiments/structural-lof/results/raw/AIDS-DHFR-17-B16-scores.csv.gz
+b98ae6e10546ca4479733e697abc769237d26cb4784bb158c1b493a0e4fa7ec7  experiments/structural-lof/results/raw/AIDS-DHFR-41-B16-scores.csv.gz
+51c0958c7864319f6c01cda53aecbd9b80da413b4382fe2d26fbb38801c17e97  experiments/structural-lof/results/raw/AIDS-DHFR-73-B16-scores.csv.gz
+8a885ed73ca981b481f15951b0711ca73c98621df0cee292fc7389de1cdc55e6  experiments/structural-lof/results/raw/BZR-COX2-17-B16-scores.csv.gz
+2f73108fcf90af347c8441650248e3f242ebce4ee1544693353e49ac47d35ac0  experiments/structural-lof/results/raw/BZR-COX2-41-B16-scores.csv.gz
+44764c46b6b2db2cbad427536284d57381c7bff4fec4ce4f6536d3973240200b  experiments/structural-lof/results/raw/BZR-COX2-73-B16-scores.csv.gz
+6f4abe019bd3dde1c8bd7efa8cb26a3cf24804a942cc5e337fbc38bc9a9f254f  experiments/structural-lof/results/raw/ENZYMES-PROTEINS-17-B16-scores.csv.gz
+55210da07d8dce405fb1f6ced5154e48ef90decd73640ba95171e1e179fcc131  experiments/structural-lof/results/raw/ENZYMES-PROTEINS-41-B16-scores.csv.gz
+d1723c4ca7334a44ac3e25646a6876878f47cf687a3dfd1ec184a3d677c0ca24  experiments/structural-lof/results/raw/ENZYMES-PROTEINS-73-B16-scores.csv.gz
+cf50051a90c17cebb837380c776bceb87f5c2f4c3fab05407c22cfb5832d25cc  experiments/budgeted-review/lof-transfer/results/selected.csv
+8a53f92894ec78ac12d4163163faf922f1c7ea1f1fdc60214c4fee785bb41a8c  experiments/budgeted-review/lof-transfer/results/summary.csv

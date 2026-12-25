@@ -34,9 +34,34 @@ python3 experiments/hdfs-event-time/src/redraw_control.py
 git diff --exit-code -- experiments/hdfs-event-time/scores/redraw-control.csv
 ```
 
+## Check the archived detector comparisons
+
+The [ranking and bank results](results/ranking-banks/) cover the three H200
+HGOOD pairs, GOOD-D, the A100 validation experiment and HDFS. The
+[A100 horizon study](results/horizon/) varies the fitting protocol. It cannot
+isolate a hardware effect. The [one-class GIN study](results/one-class-gin/)
+holds weights fixed and changes the graph normalization statistics on three
+TU pairs and IMDB-BINARY / REDDIT-BINARY. Each pair has three fits.
+
+Use NumPy and scikit-learn to recover the four comparisons from the 12 saved
+GIN fits on CPU. The command writes to a separate output directory.
+
+```sh
+sha256sum --quiet -c EXPERIMENT-SHA256SUMS
+OPENBLAS_NUM_THREADS=1 python3 -B src/one_class_gin.py --output rerun/gin
+```
+
+Compare `rerun/gin/summary.csv` against [the recorded rows](results/one-class-gin/summary.csv).
+The pooled social-network row has 10,800 trials, with AUROC 0.948 using
+training statistics and 0.907, 0.615 and 0.446 using batch statistics with
+0, 7 and 15 OOD companions. The [manifest](results/one-class-gin/manifest.json)
+records versions and input hashes. To retrain, download all eight archives
+as below and use `python3 -B src/one_class_gin.py --train --output rerun/gin-trained`
+with CUDA PyTorch.
+
 ## Reproduce the CPU experiments
 
-Download the six TU graph archives and verify them against the recorded
+Download the eight TU graph archives and verify them against the recorded
 checksums. The commands use curl and GNU sha256sum. [TU datasets](https://chrsmrrs.github.io/datasets/) · [Checksums](data/SHA256SUMS)
 
 ```sh

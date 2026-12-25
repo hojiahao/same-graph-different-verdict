@@ -1,0 +1,10 @@
+seed,policy,initial_alerts,reviews,before_tp,cleared_fp,lost_tp
+41,finite_bound,7565,17,407,8,1
+41,closest_same_k,7565,17,407,10,1
+41,uniform_same_k,7565,17,407,3,0
+17,finite_bound,19792,50,422,43,1
+17,closest_same_k,19792,50,422,47,0
+17,uniform_same_k,19792,50,422,42,1
+73,finite_bound,10233,24,1954,3,0
+73,closest_same_k,10233,24,1954,18,0
+73,uniform_same_k,10233,24,1954,3,0

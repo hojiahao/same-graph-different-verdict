@@ -1,0 +1,14 @@
+2280544f9fb86763ac80ebc9d236f972eb0fff07180bf28cc16ee52e9bfa1104  experiments/budgeted-review/PROTOCOL.md
+3826d2ad1005729dc4a99c17c75a86ed13607a2e8471f13735072df9ecdeed88  experiments/budgeted-review/replay.py
+699b176c08a6cd420c036a71ff9b7e6a7d908e14e84560f5766c6c37b1f22396  experiments/h200-nvl/hgood/followup/results/policy/parameters.csv
+b6d8d84a6d59683cb0c94ea875f7077cc6d85fd3a64c1ef9b59c5add76724240  experiments/h200-nvl/hgood/followup/results/policy/scores/AIDS-DHFR-17-B16.csv.gz
+506f94be27a9967bfe52374ca98253196d6cbdba3b9ff3cba4720e55701a30f6  experiments/h200-nvl/hgood/followup/results/policy/scores/AIDS-DHFR-41-B16.csv.gz
+007ca450538fbec97f62fbea5a122c19dbd526edd9d924f4b5cfb912baf4043c  experiments/h200-nvl/hgood/followup/results/policy/scores/AIDS-DHFR-73-B16.csv.gz
+be59806eddae90988c27edf98eb7a35bd7e344b3cf2ce3cab79e76256a2a4f41  experiments/h200-nvl/hgood/followup/results/policy/scores/BZR-COX2-17-B16.csv.gz
+138b6c8f37f18f78853786918460205f361ac0e84b22df024aac1268d0acb1ab  experiments/h200-nvl/hgood/followup/results/policy/scores/BZR-COX2-41-B16.csv.gz
+3e201855fcb93f3b3c9d849c47256f88228e1e7a60dc6d37aa4ae77942c9dc75  experiments/h200-nvl/hgood/followup/results/policy/scores/BZR-COX2-73-B16.csv.gz
+8a5742b4466fbea49faba0415a4ebdedb28382d74a2c85f1e53600c5d90e4053  experiments/h200-nvl/hgood/followup/results/policy/scores/ENZYMES-PROTEINS-17-B16.csv.gz
+9ef701b2221089a9f6e4c849e9e9ae860171b57e601cfa03c5bfe864f1bfa6cb  experiments/h200-nvl/hgood/followup/results/policy/scores/ENZYMES-PROTEINS-41-B16.csv.gz
+6b1ab441d1752fd8d3aad567d65195394970c87cd8278cec88db23d931527912  experiments/h200-nvl/hgood/followup/results/policy/scores/ENZYMES-PROTEINS-73-B16.csv.gz
+b656f9064d8a2f3664743a765a6d85ac64dd9e5d1508d2237bdf2d7abff356d5  experiments/budgeted-review/results/decisions.csv.gz
+c17e6564acb2318ec7cafba54b87e8dad69238684d7b46fb1e7d33c372fbee08  experiments/budgeted-review/results/summary.csv

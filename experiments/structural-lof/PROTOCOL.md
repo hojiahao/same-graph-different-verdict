@@ -1,0 +1,13 @@
+# Structural local outlier factor on the matched graph redraws
+
+This follow-up was specified after reviewing HGOOD and GOOD-D, before computing structural LOF scores. It tests one alternative mechanism and one operating point. The known source pairs and test sets are reused. This is a mechanism check on those panels.
+
+## Score and intervention
+
+Use the 11 frozen input features from the existing degree view: log(1 + node count), log(1 + edge count), log(1 + maximum degree), degree standard deviation, and seven degree frequencies (0, 1, 2, 3, 4, 5, 6 or more). Use unlabelled undirected simple graphs. Center and divide by feature standard deviations in ID training graphs only, using a divisor of one for coordinates with SD <= 1e-9. Use Euclidean distance.
+
+Within each set of one target and 15 companions, compute standard transductive local outlier factor (LOF) with five nearest neighbors. Include all distance ties at the fifth neighbor, omit the point itself, and add 1e-10 only to each mean reachability distance before taking its reciprocal to keep duplicate-descriptor densities finite. Apply precisely the same score to the target combined with a fixed 15-graph training reference as a control. This control is conditioned on the target and bank, including the target in the transductive LOF computation. Confirm permutation invariance to floating-point tolerance with no threshold crossings. The original score is defined in [Breunig et al., SIGMOD 2000](https://doi.org/10.1145/335191.335388).
+
+## Sampling and reporting
+
+Reuse the three source pairs, the original disjoint graph splits, split seeds 17, 41, and 73, and all twelve redraws at batch size 16. Regenerate the original RNG stream, including the original mixed and second OOD draws, to preserve all memberships. Compare replayed HGOOD graph-component scores against the archive on the same graphs as a membership check. Align split roles and check raw archive checksums. Calibrate one live threshold per split using the existing held-out ID order statistic at nominal 5% and ID-only calibration companion pools. Separately calibrate the fixed reference and use strict greater-than for every verdict. Report switched-source and ID-redraw flip rates, their paired difference, and 95% target-identifier bootstrap intervals (5,000 replicates, stratified by target collection, all repeats and split appearances kept together). Report FPR and recall under each environment, fixed reference and AUROC. These intervals condition on selected graphs, companion pools, and split fits. The effect is a property of a score allowed to see incoming companions. Performance under an independently trained graph-specific model is a separate question.

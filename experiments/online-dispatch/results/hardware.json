@@ -1,0 +1,20 @@
+{
+  "python": "3.10.12",
+  "numpy": "2.2.6",
+  "torch": "2.6.0+cu124",
+  "cuda": "12.4",
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "speed": 2000,
+  "clock": "clock_gettime(CLOCK_MONOTONIC)",
+  "seeds": [
+    41,
+    17,
+    73
+  ],
+  "source_seconds": 30778,
+  "cutoffs": [
+    69.03319497929677,
+    165.77739500177267,
+    234.17421783087238
+  ]
+}
