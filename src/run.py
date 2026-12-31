@@ -41,8 +41,14 @@ def graph_views(data_path, name):
                     a, b = u - starts[g], v - starts[g]
                     adjacent[g][a].add(b)
                     adjacent[g][b].add(a)
-    a_view, b_view = [], []
+    return adjacency_views(adjacent)
+
+
+def adjacency_views(adjacent):
+    """Two structural views of a stream of undirected simple adjacency lists."""
+    a_view, b_view, sizes = [], [], []
     for adj in adjacent:
+        sizes.append(len(adj))
         degree = np.array([len(row) for row in adj])
         counts = np.bincount(np.minimum(degree, 6), minlength=7)
         a_view.append([np.log1p(len(adj)), np.log1p(degree.sum() / 2),
@@ -60,7 +66,7 @@ def graph_views(data_path, name):
             b_features.extend(np.log1p([np.sum(x), np.mean(x), np.std(x), np.max(x),
                                        *np.quantile(x, [.25, .5, .75])]))
         b_view.append(b_features)
-    return np.asarray(a_view), np.asarray(b_view), n
+    return np.asarray(a_view), np.asarray(b_view), np.asarray(sizes, dtype=int)
 
 
 def whitener(x):

@@ -28,7 +28,10 @@ def external_fit(name):
         indices = np.concatenate(groups)
         if min(indices) < 0 or max(indices) >= len(z["a"]) or len(np.unique(indices)) != len(indices):
             raise ValueError("Invalid graph roles")
-        a, b, _ = fit_cca(z["a"], z["b"], groups[0])
+        # The log archive includes unused windows. Build kernels only on assigned rows.
+        kept = np.unique(indices)
+        groups = [np.searchsorted(kept, g) for g in groups]
+        a, b, _ = fit_cca(z["a"][kept], z["b"][kept], groups[0])
     return (a, b), np.zeros(len(a)), 0., 1., groups, digest(path)
 
 
