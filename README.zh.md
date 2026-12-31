@@ -27,6 +27,7 @@ AIDS/DHFR 上，使用 ID 或 OOD 同伴时，HGOOD 的平均 AUROC 分别为 0.
 * [共享批次实验](results/shared-batch-rank/)每次跨批交换两张图，重算 32 个目标。固定每次拟合的一个初始分组，枚举 1,899,520 次交换。AIDS、BZR 和 ENZYMES 分别有 0/10、2/10 和 2/10 次拟合允许排名反转。同一目标会参与多次交换。
 * 已知候选池时，[预先固定复核名单](results/anchored-review/)的概率法相对普通余量法在 30 组对比中均减少了翻判，换源后的召回率也都下降。与同样知道候选池的有向余量法比较，所有翻判率差值区间都包含零。[逐队列复核](results/budget-review-multiseed/)只使用当前队列，各策略单独校准。
 * [条件预测](results/source-forecast/PROTOCOL.md)利用冻结评分函数、初始判定和候选池。GOOD-ZINC、Deezer/Twitch 和 BGL 都先记录 CCA 数值预测，再计算替换后的判定。三组实测额外翻判均低于一个百分点。社交图未达到[早期定性预测](results/external-shift/forecast-checks.csv)的五个百分点。BGL 检验的是日志图上的受控换源。[冻结 GIN 迁移](results/transfer-gin/)属于看过结构模型结果后的补充分析。
+* [新分子图来源](results/molecular-forecast/)包括四种换源方向与三个检测器。概率预测的平均绝对误差为 0.154 个百分点，直接对平均核和应用阈值为 0.789 个百分点。两种方法均识别出三个强效应，全部来自 NCI1 与 Mutagenicity 这一对数据集。NCI1 内部按尺寸划分的压力测试单独报告。
 
 在仓库根目录按下文的 CPU 环境复算。预测阶段使用新的输出目录，程序会拒绝覆盖已有预测。结果写入 `rerun/`，原始导出与对照表位于 `results/`。
 
