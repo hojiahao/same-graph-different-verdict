@@ -1,0 +1,11 @@
+collection,detector,forecast,correct
+zinc,cca,abs_excess_below_5pp,1
+zinc,cca,abs_bank_auc_change_below_0.05,1
+zinc,lof,abs_excess_below_5pp,1
+zinc,lof,abs_bank_auc_change_below_0.05,1
+social,cca,abs_excess_at_least_5pp,0
+social,cca,abs_excess_larger_than_zinc,1
+social,cca,bank_auc_lower,1
+social,lof,abs_excess_at_least_5pp,0
+social,lof,abs_excess_larger_than_zinc,0
+social,lof,bank_auc_higher,1

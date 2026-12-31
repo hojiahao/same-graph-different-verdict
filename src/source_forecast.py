@@ -156,8 +156,14 @@ def evaluate(model, name, index, seed, fit, reveal):
                                    np.where(decision, ~must, can).astype(int)))
                 lower, upper = ranges[1][0]-ranges[0][1], ranges[1][1]-ranges[0][0]
                 assert np.all((lower <= excess) & (excess <= upper))
+                agree = (lower == 0) & (upper == 0)
+                forced = (ranges[0][0] == 1) & (ranges[1][0] == 1)
+                assert np.all(~forced | (redraw & switch & agree))
                 row.update(switch=switch.mean(), redraw=redraw.mean(), excess=excess.mean(),
                            uncertified=(~both).mean(), lower=lower.mean(), upper=upper.mean(),
+                           final_agreement_certified=agree.mean(),
+                           extra_agreement_certified=(agree & ~both).mean(),
+                           both_forced_flip=forced.mean(),
                            plus=np.mean(excess == 1), minus=np.mean(excess == -1),
                            margin_q10=np.quantile(np.abs(live-cutoff), .1),
                            margin_q50=np.median(np.abs(live-cutoff)),

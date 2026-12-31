@@ -1,0 +1,12 @@
+# Frozen one-class GIN transfer
+
+This is a post hoc extension planned after inspecting CCA and LOF results on both external splits. It is excluded from all blind forecast scores. No new detector training, sign selection, model selection or architecture search is involved.
+
+Use every archived one-class GIN fit (seeds 17, 41 and 73) trained on AIDS for GOOD-ZINC scaffold shift and on IMDB-BINARY for Deezer versus Twitch. Keep the original head, center and weights. Use degree features only, with the original cap at 15. Verify the NumPy/SciPy encoder against the archived PyTorch projections on every graph of the training source, and check reconstructed live and fixed scores and decisions on all original ID targets with ID peers. Report numerical differences. Stop if relative pooled Frobenius error exceeds 1e-4 or if more than 0.1% of original ID decisions change in either mode.
+
+Preserve the two external role assignments, peer panels and independent, disjoint, null and exact-size controls in external-shift. Check graph identities and sizes against the saved external views. The only target-domain adaptation is threshold calibration on 512 held-out ID graphs per mode using the same 5% order statistic and strict inequality as the original audit. Live normalization takes the target and its 15 companions. Fixed normalization takes all original source training embeddings, identical across all arms. The target-domain training partition is unused.
+
+For each fit report flip probabilities versus the same ID base under disjoint ID redraw and OOD switch, their paired difference, null and matched differences, and ID false positive rate, OOD recall and AUROC for live base, disjoint, switched and fixed scores. Fixed scores never depend on peer draws. Give equally weighted fit means and ranges. Bootstrap the paired excess over targets within class (5,000 replicates) after averaging the 12 panels and three fits for each target, conditional on pools, calibration and fits. These are transfer checks of source effects under one graph-level normalization operation. No cross-domain detector quality guarantee follows.
+
+For offline replay use python src/transfer_gin.py --output rerun/transfer-gin.
+To rebuild from raw graphs add --data PATH_TO_EXTERNAL_ARCHIVES --tu PATH_TO_TU_ARCHIVES. The external archive format is documented in src/external_shift_data.py. Source TU files are AIDS.zip and IMDB-BINARY.zip. See the saved source parity table for the raw graph check.

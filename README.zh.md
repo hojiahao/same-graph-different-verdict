@@ -21,6 +21,33 @@
 
 AIDS/DHFR 上，使用 ID 或 OOD 同伴时，HGOOD 的平均 AUROC 分别为 0.700 和 0.988。移除图级对比项后为 0.905。虽然十个划分中有三个出现两模型排名互换，GOOD-D 在两种同伴来源下的平均 AUROC 都较高。ENZYMES/PROTEINS 上，两模型的超额翻判率区间都包含零。[排序结果](results/multiseed/ranks/) · [HGOOD 消融](results/swap-fallback-multiseed/policies.csv)
 
+## 改变组批会影响哪些结论？
+
+* 若每轮最多改动 1% 的目标图、各换一张同伴图，[评分界](results/rank-certification/)可在 60 个拟合与候选池组合中认证 54 个 AUROC 排名，按受影响图对数量计算仅能认证 38 个。若允许改动全部目标，两种界均无法确定排名。
+* [共享批次实验](results/shared-batch-rank/)每次跨批交换两张图，重算 32 个目标。固定每次拟合的一个初始分组，枚举 1,899,520 次交换。AIDS、BZR 和 ENZYMES 分别有 0/10、2/10 和 2/10 次拟合允许排名反转。同一目标会参与多次交换。
+* 已知候选池时，[预先固定复核名单](results/anchored-review/)的概率法相对普通余量法在 30 组对比中均减少了翻判，换源后的召回率也都下降。与同样知道候选池的有向余量法比较，所有翻判率差值区间都包含零。[逐队列复核](results/budget-review-multiseed/)只使用当前队列，各策略单独校准。
+* [条件预测](results/source-forecast/PROTOCOL.md)利用冻结评分函数、初始判定和候选池。GOOD-ZINC、Deezer/Twitch 和 BGL 都先记录 CCA 数值预测，再计算替换后的判定。三组实测额外翻判均低于一个百分点。社交图未达到[早期定性预测](results/external-shift/forecast-checks.csv)的五个百分点。BGL 检验的是日志图上的受控换源。[冻结 GIN 迁移](results/transfer-gin/)属于看过结构模型结果后的补充分析。
+
+在仓库根目录按下文的 CPU 环境复算。预测阶段使用新的输出目录，程序会拒绝覆盖已有预测。结果写入 `rerun/`，原始导出与对照表位于 `results/`。
+
+~~~sh
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+python3 -B src/source_forecast.py archive
+for cohort in zinc social bgl
+do
+  python3 -B src/source_forecast.py forecast --cohort "$cohort" || exit 1
+  python3 -B src/source_forecast.py evaluate --cohort "$cohort" || exit 1
+done
+python3 -B src/rank_certification.py
+python3 -B src/shared_batch_rank.py
+python3 -B src/anchored_review.py
+python3 -B src/budget_review.py
+python3 -B src/external_shift.py
+python3 -B src/transfer_gin.py
+~~~
+
+从上游数据重建结构特征可运行 `python3 -B src/external_shift_data.py --data data --output rerun/external-views` 和 `python3 -B src/bgl_views.py --archive data/BGL.zip --output rerun/bgl-views.npz`。[数据协议](results/external-shift/PROTOCOL.md)记录了来源和划分。上述离线复算直接读取保存的特征。
+
 ## 核验归档
 
 以下命令均从项目根目录在 Linux 下执行。根清单核验本次发布的 `data/`、`experiments/`、`results/` 文件，第二份清单核验主实验的训练导出。旧 H200 和 HDFS 实验子目录的校验值记录当时的运行快照，其中包括本次未分发的外部依赖和旧版驱动脚本。本次归档请使用下面两份清单。

@@ -21,6 +21,33 @@ We refit both detectors on the same ten splits of each TU pair on A100, for 60 f
 
 On AIDS/DHFR, HGOOD's mean AUROC was 0.700 with ID companions and 0.988 with OOD companions. Removing the graph contrast gave 0.905. GOOD-D had the higher mean AUROC in both conditions, although the two detectors switched order in three of ten fits. On ENZYMES/PROTEINS the intervals for the excess reversal rate include zero for both detectors. [Rankings](results/multiseed/ranks/) · [HGOOD ablations](results/swap-fallback-multiseed/policies.csv)
 
+## How much rebatching can change a comparison?
+
+* The [score bounds](results/rank-certification/) certify the AUROC order in 54 of 60 fit–pool cases when at most 1% of target panels each change one companion per draw. Counting affected pairs alone certifies 38. If every panel can change, both bounds leave every order unresolved.
+* In a [shared partition](results/shared-batch-rank/), exchanging two graphs changes the companions of 32 targets. Among 1,899,520 exchanges from one partition per fit, a reversal was possible in 0/10 AIDS, 2/10 BZR and 2/10 ENZYMES fits. The exchanges reuse targets.
+* [Fixed-list review](results/anchored-review/) uses the prospective replacement pool. Against ordinary margin review it reduced flips and lowered recall after the switch in all 30 comparisons. Against directed margin with the same information, all intervals for the flip difference included zero. [Queue review](results/budget-review-multiseed/) reselects targets without that pool and recalibrates each policy.
+* [Conditional forecasts](results/source-forecast/PROTOCOL.md) use a frozen score, the initial decision and the candidate pools. We recorded structural CCA forecasts before scoring replacement outcomes on GOOD-ZINC, Deezer/Twitch and BGL. The observed excesses were all below one percentage point, including the social pair where the [initial qualitative prediction](results/external-shift/forecast-checks.csv) anticipated at least five. BGL uses controlled substitutions on log graphs. [Frozen GIN transfer](results/transfer-gin/) followed inspection of the structural results.
+
+Run the CPU replay from the repository root with the dependencies below. Use a fresh output folder for forecasts. The script refuses to overwrite an existing forecast. Results go to `rerun/`; the input snapshots and comparison tables live under `results/`.
+
+~~~sh
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+python3 -B src/source_forecast.py archive
+for cohort in zinc social bgl
+do
+  python3 -B src/source_forecast.py forecast --cohort "$cohort" || exit 1
+  python3 -B src/source_forecast.py evaluate --cohort "$cohort" || exit 1
+done
+python3 -B src/rank_certification.py
+python3 -B src/shared_batch_rank.py
+python3 -B src/anchored_review.py
+python3 -B src/budget_review.py
+python3 -B src/external_shift.py
+python3 -B src/transfer_gin.py
+~~~
+
+To rebuild structural views from upstream data, use `python3 -B src/external_shift_data.py --data data --output rerun/external-views` and `python3 -B src/bgl_views.py --archive data/BGL.zip --output rerun/bgl-views.npz`. The [source protocol](results/external-shift/PROTOCOL.md) specifies the original archives. The replay above uses the saved views.
+
 ## Verify the archive
 
 Run the shell commands from the repository root on Linux. The root manifest covers the current files under `data/`, `experiments/` and `results/`. The second manifest covers the training exports under `results/multiseed/`. Nested H200 and HDFS manifests preserve the original runs, including external dependencies and earlier drivers. Use the two manifests below to check this distribution.

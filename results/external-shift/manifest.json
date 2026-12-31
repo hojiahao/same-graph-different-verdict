@@ -1,0 +1,18 @@
+{
+  "seed": 17027,
+  "index": {
+    "zinc": 11,
+    "social": 12
+  },
+  "numpy": "2.5.5",
+  "sha256": {
+    "external_shift.py": "a65bef33c69846a3fbf8d0955c4b42d61e719081ef9a97dfa4bc09df615f727c",
+    "external_shift_data.py": "9eccb366ceefb5f2f235da2e471690ff3f2bd1ea2b19a10410962649f1264f95",
+    "run.py": "7636a40ab7d0692a633a0c177bf09985525f3b597700c15a5b8c5925456a99df",
+    "normalization_audit.py": "ad0b43012a58d57046922b158bd7c5d8d2ee12596e6c24f0e71e93176f7d99ad",
+    "replay.py": "d1131951b1562fc7bc17908298662b2009aebc1fb9a53503bdef761ace54a692",
+    "PROTOCOL.md": "ff6848e418ca850f764ecf70471704184a0a67541974778576bf1288cd4facaf",
+    "zinc-views.npz": "bcef3196db6101d75e9060b14c5263acbc2306d24b5350d67b62a7ec47a912c8",
+    "social-views.npz": "ecd4076897c24b6f237ba0243b0a4d916cbd7efdefd44db7bed0e600c453cc19"
+  }
+}
