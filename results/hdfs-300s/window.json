@@ -1,0 +1,15 @@
+{
+  "window_seconds": 300,
+  "baseline_seconds": 60,
+  "archive_md5": "76a24b4d9a6164d543fb275f89773260",
+  "eligible_blocks": {
+    "train": 111713,
+    "cal": 38587,
+    "test": 288998
+  },
+  "baseline_test_blocks": 288998,
+  "paired_test_blocks": 288992,
+  "paired_anomalies": 6728,
+  "unique_graphs": 1498,
+  "batch_size": 16
+}

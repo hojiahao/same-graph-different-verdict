@@ -1,0 +1,11 @@
+{
+  "method": "OCGTL",
+  "pair": "BZR-COX2",
+  "seed": 17,
+  "epochs": 500,
+  "device": "cuda",
+  "repeats": 12,
+  "torch": "2.10.0+cu128",
+  "numpy": "1.26.4",
+  "pyg": "2.7.0"
+}

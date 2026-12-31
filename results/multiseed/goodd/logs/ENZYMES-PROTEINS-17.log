@@ -1,0 +1,20 @@
+/root/graph-study/vendor/HGOOD/data_loader.py:43: SyntaxWarning: invalid escape sequence '\s'
+  line = line.strip("\s\n")
+/root/graph-study/vendor/HGOOD/data_loader.py:44: SyntaxWarning: invalid escape sequence '\s'
+  attrs = [float(attr) for attr in re.split("[,\s]+", line) if not attr == '']
+/root/.local/lib/python3.12/site-packages/outdated/__init__.py:36: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import parse_version
+{"torch": "2.10.0+cu128", "pyg": "2.7.0", "faiss": "1.13.2", "numpy": "1.26.4", "python": "3.12.13", "cuda": "12.8", "device": "NVIDIA A100-SXM4-80GB"}
+Processing...
+Done!
+ENZYMES-PROTEINS-17 1 0.6449477919377387 10.60421976129214
+ENZYMES-PROTEINS-17 25 5.7421225919388235 9.55232378882413
+ENZYMES-PROTEINS-17 50 11.654137850739062 8.492230985314853
+ENZYMES-PROTEINS-17 75 17.54626510478556 7.8212010545496975
+ENZYMES-PROTEINS-17 100 23.434415047988296 7.344385386726887
+ENZYMES-PROTEINS-17 125 29.314542358741164 7.044107258397482
+ENZYMES-PROTEINS-17 150 35.188351874705404 6.714235954420444
+Processing...
+Done!
+Processing...
+Done!

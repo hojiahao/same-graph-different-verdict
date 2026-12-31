@@ -1,0 +1,14 @@
+{
+  "pair": "BZR-COX2",
+  "seed": 157,
+  "batch": 16,
+  "targets": 126,
+  "paired_trials": 1512,
+  "flip": 0.054894179894179905,
+  "id_same": 0.015873015873015872,
+  "id_auc": 0.7964642647182328,
+  "ood_auc": 0.8250188964474677,
+  "frozen_auc": 0.8029730410682788,
+  "dynamic_threshold": 140.3564057775167,
+  "export_sha256": "248f1d00c371a536d97bc700f8216041cab1bad39f3ec11b441d46eff6fc8e45"
+}

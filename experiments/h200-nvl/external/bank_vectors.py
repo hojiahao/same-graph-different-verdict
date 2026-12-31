@@ -6,10 +6,10 @@ from goodd_train import HERE, HCL, PackedGraphs, load_split, node_loss, setup
 
 
 @torch.no_grad()
-def export(path, dest):
+def export(path, dest, splits_path=HERE.parents[2] / "results/splits.csv"):
     ck = torch.load(path, map_location="cpu", weights_only=True)
     setup(ck['seed'])
-    roles, graphs = load_split(ck['pair'], ck['seed'])
+    roles, graphs = load_split(ck['pair'], ck['seed'], splits_path=splits_path)
     assert roles['train'] == ck['train_ids']
     ds = PackedGraphs(list(graphs.values()), 'cpu')
     net = HCL(16, 5, ck['feat_dim'], 32).eval()

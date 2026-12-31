@@ -1,0 +1,19 @@
+{
+  "model": "hgood",
+  "pair": "BZR-COX2",
+  "seed": 239,
+  "reused": false,
+  "smoke": false,
+  "split_sha256": "3ea59822a73a35481345df061a1b827d781b6e6bf8b965b55902ddd71089bd92",
+  "environment": {
+    "torch": "2.10.0+cu128",
+    "pyg": "2.7.0",
+    "faiss": "1.13.2",
+    "numpy": "1.26.4",
+    "python": "3.12.13",
+    "cuda": "12.8",
+    "device": "NVIDIA A100-SXM4-80GB"
+  },
+  "export_sha256": "828e78ef15a844c0dfc7e840512a7b1f3b09f737a5a5f10168676038903278e5",
+  "checkpoint_sha256": "6b7b8db91414d6b416ca7a476be98414520b526232fb4a0b6b47151611444250"
+}

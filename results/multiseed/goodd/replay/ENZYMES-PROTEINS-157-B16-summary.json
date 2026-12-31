@@ -1,0 +1,14 @@
+{
+  "pair": "ENZYMES-PROTEINS",
+  "seed": 157,
+  "batch": 16,
+  "targets": 180,
+  "paired_trials": 2160,
+  "flip": 0.04953703703703704,
+  "id_same": 0.036111111111111115,
+  "id_auc": 0.5317489711934156,
+  "ood_auc": 0.5552057613168725,
+  "frozen_auc": 0.5333950617283951,
+  "dynamic_threshold": -3.633020346065284,
+  "export_sha256": "fd4261ebcf7950d79d95da783425c1d1cf9ad5dea0fbb3ae9264a337d34ffb72"
+}

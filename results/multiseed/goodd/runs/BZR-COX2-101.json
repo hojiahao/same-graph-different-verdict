@@ -1,0 +1,19 @@
+{
+  "model": "goodd",
+  "pair": "BZR-COX2",
+  "seed": 101,
+  "reused": false,
+  "smoke": false,
+  "split_sha256": "3ea59822a73a35481345df061a1b827d781b6e6bf8b965b55902ddd71089bd92",
+  "environment": {
+    "torch": "2.10.0+cu128",
+    "pyg": "2.7.0",
+    "faiss": "1.13.2",
+    "numpy": "1.26.4",
+    "python": "3.12.13",
+    "cuda": "12.8",
+    "device": "NVIDIA A100-SXM4-80GB"
+  },
+  "export_sha256": "4acffcbac37e466024126f7ce1bcdc5081248c79782a810d494c1f6350290bfe",
+  "checkpoint_sha256": "78ea78efb687ede1b2b55339ed6d4fd773eacd8c4e2b92611e1d7971574235df"
+}

@@ -1,0 +1,28 @@
+/root/graph-study/vendor/HGOOD/data_loader.py:43: SyntaxWarning: invalid escape sequence '\s'
+  line = line.strip("\s\n")
+/root/graph-study/vendor/HGOOD/data_loader.py:44: SyntaxWarning: invalid escape sequence '\s'
+  attrs = [float(attr) for attr in re.split("[,\s]+", line) if not attr == '']
+/root/.local/lib/python3.12/site-packages/outdated/__init__.py:36: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import parse_version
+BACE-BBBP {'BACE': Counter({'rows': 1513, 'unique': 1483, 'selected': 1483, 'duplicate': 30, 'overlap': 0}), 'BBBP': Counter({'rows': 2050, 'unique': 1848, 'selected': 1848, 'fragments': 105, 'duplicate': 85, 'invalid': 11, 'size': 1, 'overlap': 0})}
+{"config": {"pair": "BACE-BBBP", "seed": 17, "epochs": 40, "threads": 1, "clusters": 10, "alpha": 0.2, "layers": 5, "hidden_dim": 16, "lr": 0.0001, "batch_size": 128, "rw_dim": 16, "dg_dim": 16, "feat_dim": 16}, "train_graphs": 741, "device": "cpu"}
+{"epoch": 1, "loss": 14.83853643207576, "seconds": 0.882498525083065}
+{"epoch": 10, "loss": 13.383945311570164, "seconds": 8.214786147233099}
+{"epoch": 20, "loss": 12.229391742023086, "seconds": 16.324785533826798}
+{"epoch": 30, "loss": 10.537301568779965, "seconds": 24.377341854851693}
+{"epoch": 40, "loss": 9.08522466497777, "seconds": 32.63528799591586}
+BACE-BBBP 17 exported vectors-17.npz
+{"config": {"pair": "BACE-BBBP", "seed": 41, "epochs": 40, "threads": 1, "clusters": 10, "alpha": 0.2, "layers": 5, "hidden_dim": 16, "lr": 0.0001, "batch_size": 128, "rw_dim": 16, "dg_dim": 16, "feat_dim": 16}, "train_graphs": 741, "device": "cpu"}
+{"epoch": 1, "loss": 14.803840939976103, "seconds": 0.8249523472040892}
+{"epoch": 10, "loss": 13.462825443871314, "seconds": 8.254003314301372}
+{"epoch": 20, "loss": 12.145652789099218, "seconds": 16.71876120613888}
+{"epoch": 30, "loss": 10.491046791036263, "seconds": 25.09189091809094}
+{"epoch": 40, "loss": 9.366827954143197, "seconds": 33.37557780230418}
+BACE-BBBP 41 exported vectors-41.npz
+{"config": {"pair": "BACE-BBBP", "seed": 73, "epochs": 40, "threads": 1, "clusters": 10, "alpha": 0.2, "layers": 5, "hidden_dim": 16, "lr": 0.0001, "batch_size": 128, "rw_dim": 16, "dg_dim": 16, "feat_dim": 16}, "train_graphs": 741, "device": "cpu"}
+{"epoch": 1, "loss": 14.724317647345796, "seconds": 0.8414468029513955}
+{"epoch": 10, "loss": 13.14954080464282, "seconds": 8.333048684056848}
+{"epoch": 20, "loss": 12.50371737935476, "seconds": 16.61920154094696}
+{"epoch": 30, "loss": 10.713526304399469, "seconds": 24.9205732611008}
+{"epoch": 40, "loss": 9.790289553900934, "seconds": 33.23628593003377}
+BACE-BBBP 73 exported vectors-73.npz

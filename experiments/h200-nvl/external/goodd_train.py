@@ -73,20 +73,24 @@ def cluster_model(net, dataset, clusters):
     return kmeans(torch.cat(chunks), clusters)
 
 
-def main():
+def main(argv=None, *, prepared_split=None, settings=SETTINGS):
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("pair", choices=SETTINGS)
+    p.add_argument("pair", choices=settings)
     p.add_argument("seed", type=int)
     p.add_argument("--device", default="cuda")
     p.add_argument("--epochs", type=int)
     p.add_argument("--out", type=Path, default=HERE / "runs")
-    args = p.parse_args()
+    p.add_argument("--splits", type=Path, default=ROOT / "results/splits.csv")
+    args = p.parse_args(argv)
     setup(args.seed)
-    epochs, clusters, alpha = SETTINGS[args.pair]
+    epochs, clusters, alpha = settings[args.pair]
     epochs = args.epochs or epochs
     args.out.mkdir(exist_ok=True, parents=True)
     tag = f"{args.pair}-{args.seed}"
-    roles, graphs = load_split(args.pair, args.seed, train_only=True)
+    if prepared_split is None:
+        roles, graphs = load_split(args.pair, args.seed, train_only=True, splits_path=args.splits)
+    else:
+        roles, graphs = prepared_split
     train_ids = roles["train"]
     ds = PackedGraphs([graphs[g] for g in train_ids], args.device)
     net = HCL(16, 5, ds.x.shape[1], 32).to(args.device)

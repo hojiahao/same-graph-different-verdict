@@ -1,0 +1,7 @@
+pair,metric,fits,hgood_to_goodd,goodd_to_hgood,tie_either,mean_reversal,omissions_reversing
+AIDS-DHFR,auroc,10,3,0,0,0,0
+AIDS-DHFR,ap,10,3,1,0,0,0
+BZR-COX2,auroc,10,1,0,0,0,1
+BZR-COX2,ap,10,0,0,0,0,0
+ENZYMES-PROTEINS,auroc,10,3,0,0,1,8
+ENZYMES-PROTEINS,ap,10,0,0,0,0,0

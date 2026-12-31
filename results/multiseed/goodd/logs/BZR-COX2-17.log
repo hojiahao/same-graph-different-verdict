@@ -1,0 +1,30 @@
+/root/graph-study/vendor/HGOOD/data_loader.py:43: SyntaxWarning: invalid escape sequence '\s'
+  line = line.strip("\s\n")
+/root/graph-study/vendor/HGOOD/data_loader.py:44: SyntaxWarning: invalid escape sequence '\s'
+  attrs = [float(attr) for attr in re.split("[,\s]+", line) if not attr == '']
+/root/.local/lib/python3.12/site-packages/outdated/__init__.py:36: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import parse_version
+{"torch": "2.10.0+cu128", "pyg": "2.7.0", "faiss": "1.13.2", "numpy": "1.26.4", "python": "3.12.13", "cuda": "12.8", "device": "NVIDIA A100-SXM4-80GB"}
+Processing...
+Done!
+BZR-COX2-17 1 0.6613745898939669 8.150476765256412
+BZR-COX2-17 25 3.2353883162140846 8.108101404834501
+BZR-COX2-17 50 7.157326411921531 6.903124424877881
+BZR-COX2-17 75 11.106843268033117 1.3102191254349043
+BZR-COX2-17 100 15.091593061108142 -0.13699383428781298
+BZR-COX2-17 125 19.06389323202893 -0.6633408299767143
+BZR-COX2-17 150 23.025409194175154 -1.0813482096879794
+BZR-COX2-17 175 27.00147609785199 -1.2842859484181546
+BZR-COX2-17 200 30.96040664613247 -1.396871409203747
+BZR-COX2-17 225 34.96481706015766 -1.609550000122278
+BZR-COX2-17 250 38.44828456500545 -1.7336798903375572
+BZR-COX2-17 275 41.823680088855326 -1.7865149482051925
+BZR-COX2-17 300 45.685968208126724 -1.8575873360185338
+BZR-COX2-17 325 49.66143525484949 -1.9047462689404442
+BZR-COX2-17 350 53.59282574709505 -2.056721921604459
+BZR-COX2-17 375 57.58418312622234 -2.127797704817045
+BZR-COX2-17 400 61.52163576008752 -2.1646108822067185
+Processing...
+Done!
+Processing...
+Done!

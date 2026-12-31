@@ -1,0 +1,28 @@
+/root/graph-study/vendor/HGOOD/data_loader.py:43: SyntaxWarning: invalid escape sequence '\s'
+  line = line.strip("\s\n")
+/root/graph-study/vendor/HGOOD/data_loader.py:44: SyntaxWarning: invalid escape sequence '\s'
+  attrs = [float(attr) for attr in re.split("[,\s]+", line) if not attr == '']
+/root/.local/lib/python3.12/site-packages/outdated/__init__.py:36: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import parse_version
+Tox21-HIV {'Tox21': Counter({'rows': 7831, 'unique': 7442, 'selected': 4096, 'overlap': 535, 'fragments': 244, 'duplicate': 120, 'size': 17, 'invalid': 8}), 'HIV': Counter({'rows': 41127, 'unique': 38004, 'selected': 4096, 'fragments': 3079, 'overlap': 535, 'size': 37, 'invalid': 7})}
+{"config": {"pair": "Tox21-HIV", "seed": 17, "epochs": 40, "threads": 1, "clusters": 10, "alpha": 0.2, "layers": 5, "hidden_dim": 16, "lr": 0.0001, "batch_size": 128, "rw_dim": 16, "dg_dim": 16, "feat_dim": 16}, "train_graphs": 2048, "device": "cpu"}
+{"epoch": 1, "loss": 13.901038230542326, "seconds": 2.0941905956715345}
+{"epoch": 10, "loss": 9.987540177708732, "seconds": 20.060708103701472}
+{"epoch": 20, "loss": 7.6651387094941725, "seconds": 40.25899645406753}
+{"epoch": 30, "loss": 6.825987529177027, "seconds": 60.03599372506142}
+{"epoch": 40, "loss": 5.981306411058644, "seconds": 79.97038008179516}
+Tox21-HIV 17 exported vectors-17.npz
+{"config": {"pair": "Tox21-HIV", "seed": 41, "epochs": 40, "threads": 1, "clusters": 10, "alpha": 0.2, "layers": 5, "hidden_dim": 16, "lr": 0.0001, "batch_size": 128, "rw_dim": 16, "dg_dim": 16, "feat_dim": 16}, "train_graphs": 2048, "device": "cpu"}
+{"epoch": 1, "loss": 13.929159719176823, "seconds": 2.065189437009394}
+{"epoch": 10, "loss": 10.37041647740504, "seconds": 20.482031371910125}
+{"epoch": 20, "loss": 8.06124226479294, "seconds": 41.12060143519193}
+{"epoch": 30, "loss": 6.8889275535813175, "seconds": 61.55553835211322}
+{"epoch": 40, "loss": 6.132540896331034, "seconds": 82.4061937960796}
+Tox21-HIV 41 exported vectors-41.npz
+{"config": {"pair": "Tox21-HIV", "seed": 73, "epochs": 40, "threads": 1, "clusters": 10, "alpha": 0.2, "layers": 5, "hidden_dim": 16, "lr": 0.0001, "batch_size": 128, "rw_dim": 16, "dg_dim": 16, "feat_dim": 16}, "train_graphs": 2048, "device": "cpu"}
+{"epoch": 1, "loss": 14.179830259119626, "seconds": 2.097029808908701}
+{"epoch": 10, "loss": 10.189886468021243, "seconds": 20.88432630384341}
+{"epoch": 20, "loss": 7.800778780120269, "seconds": 41.83595100278035}
+{"epoch": 30, "loss": 6.387900922694534, "seconds": 62.604479908011854}
+{"epoch": 40, "loss": 6.137399046520952, "seconds": 83.48591868113726}
+Tox21-HIV 73 exported vectors-73.npz

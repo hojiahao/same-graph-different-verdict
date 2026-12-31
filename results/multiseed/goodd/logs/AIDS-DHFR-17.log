@@ -1,0 +1,30 @@
+/root/graph-study/vendor/HGOOD/data_loader.py:43: SyntaxWarning: invalid escape sequence '\s'
+  line = line.strip("\s\n")
+/root/graph-study/vendor/HGOOD/data_loader.py:44: SyntaxWarning: invalid escape sequence '\s'
+  attrs = [float(attr) for attr in re.split("[,\s]+", line) if not attr == '']
+/root/.local/lib/python3.12/site-packages/outdated/__init__.py:36: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import parse_version
+{"torch": "2.10.0+cu128", "pyg": "2.7.0", "faiss": "1.13.2", "numpy": "1.26.4", "python": "3.12.13", "cuda": "12.8", "device": "NVIDIA A100-SXM4-80GB"}
+Processing...
+Done!
+AIDS-DHFR-17 1 1.0716946157626808 9.323022280216218
+AIDS-DHFR-17 25 16.210713461972773 5.30804085930305
+AIDS-DHFR-17 50 32.01983778970316 4.161845291840741
+AIDS-DHFR-17 75 46.51472253492102 3.1101730614655745
+AIDS-DHFR-17 100 61.611181494779885 2.2685395187885224
+AIDS-DHFR-17 125 77.00231365161017 1.897586045864323
+AIDS-DHFR-17 150 93.01808401569724 2.065840332657201
+AIDS-DHFR-17 175 109.0145948738791 1.743484470487955
+AIDS-DHFR-17 200 125.05890408391133 1.4052766866518724
+AIDS-DHFR-17 225 140.55484502296895 1.4095978949170116
+AIDS-DHFR-17 250 156.11144278664142 1.4447011179982514
+AIDS-DHFR-17 275 171.69225346064195 1.2059006302275848
+AIDS-DHFR-17 300 187.53967539593577 1.2479817360797167
+AIDS-DHFR-17 325 203.52491264184937 0.26028341378050884
+AIDS-DHFR-17 350 218.68394362786785 -0.01689060152490357
+AIDS-DHFR-17 375 234.22861799085513 0.3204950498406599
+AIDS-DHFR-17 400 249.69034914998338 0.37704969281189504
+Processing...
+Done!
+Processing...
+Done!

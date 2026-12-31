@@ -1,0 +1,9 @@
+project,test_id,test_ood,batch_size_test_default,loader_argument,example_batch_size,shuffle,drop_last,num_batches,last_size,peer_term
+HGOOD,200,200,9999,batch_size_test,invalid,True,False,,,calc_loss_g
+GOOD-D,200,200,9999,batch_size_test,128,True,False,4,16,calc_loss_g
+GOODAT,200,200,9999,batch_size_test,9999,True,False,1,400,adaptation_unresolved
+HGOE,200,200,9999,batch_size_test,128,True,False,4,16,calc_loss_g
+SEGO,200,200,9999,batch_size_test,128,True,False,4,16,calc_loss_g
+RedOUT,200,200,9999,batch_size_test,128,True,False,4,16,calc_loss_tree
+D2GO,1000,756,9999,batch_size,128,True,False,14,92,calc_loss_g
+UB-GOLD (GOOD-D),200,200,9999,batch_size_test,128,True,False,4,16,calc_loss_g

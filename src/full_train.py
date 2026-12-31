@@ -135,7 +135,7 @@ def cluster_training_set(model, dataloader, config, device):
     return kmeans(graph_bank, config['clusters']), kmeans(hyper_bank, config['clusters'])
 
 
-def train(config, device, output, optimized=True, prepared_split=None):
+def train(config, device, output, optimized=True, prepared_split=None, splits_path=ROOT / 'results/splits.csv'):
 
     seed = config['seed']
     torch_geometric.seed_everything(seed)
@@ -149,7 +149,7 @@ def train(config, device, output, optimized=True, prepared_split=None):
     if prepared_split is None:
         from full_data import load_split
         roles, graphs = load_split(config['pair'], seed, rw_dim=config['rw_dim'],
-                                   dg_dim=config['dg_dim'], train_only=True)
+                                   dg_dim=config['dg_dim'], train_only=True, splits_path=splits_path)
     else:
         roles, graphs = prepared_split
     train_ids = roles['train']
@@ -237,10 +237,11 @@ def train(config, device, output, optimized=True, prepared_split=None):
     return checkpoint
 
 
-def main():
+def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--pair', choices=list(PAIR_SETTINGS), required=True)
     parser.add_argument('--seed', type=int, required=True)
+    parser.add_argument('--splits', type=Path, default=ROOT / 'results/splits.csv')
     parser.add_argument('--device', default='cuda' if torch.cuda.is_available() else 'cpu')
     parser.add_argument('--out', type=Path, help='Destination checkpoint filename')
     parser.add_argument('--epochs', type=int, default=400)
@@ -248,7 +249,7 @@ def main():
     parser.add_argument('--alpha', type=float)
     parser.add_argument('--threads', type=int, default=1)
     parser.add_argument('--literal', action='store_true', help='Use release per-graph reference loops')
-    args = parser.parse_args()
+    args = parser.parse_args(argv)
     clusters, alpha = PAIR_SETTINGS[args.pair]
     config = dict(pair=args.pair, seed=args.seed, epochs=args.epochs, threads=args.threads,
                   clusters=clusters if args.clusters is None else args.clusters,
@@ -257,7 +258,7 @@ def main():
     if config['epochs'] < 1 or config['clusters'] < 2:
         parser.error('At least one epoch and two clusters are required')
     path = args.out or ROOT / 'results' / 'full' / 'checkpoints' / f'{args.pair}-{args.seed}.pt'
-    train(config, torch.device(args.device), path, optimized=not args.literal)
+    train(config, torch.device(args.device), path, optimized=not args.literal, splits_path=args.splits)
 
 
 if __name__ == '__main__':

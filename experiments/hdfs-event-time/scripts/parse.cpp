@@ -66,7 +66,19 @@ string signature(const string& line) {
 }
 
 int main(int argc, char** argv) {
-    if (argc != 3) { cerr<<"Usage: parse LABELS.csv OUTPUT_DIRECTORY < HDFS.log\n"; return 1; }
+    if (argc != 3 && argc != 4) {
+        cerr << "Usage: parse LABELS.csv OUTPUT_DIRECTORY [WINDOW_SECONDS] < HDFS.log\n";
+        return 1;
+    }
+    int window = 60;
+    if (argc == 4) {
+        const string_view arg = argv[3];
+        const auto result = from_chars(arg.data(), arg.data()+arg.size(), window);
+        if (result.ec != errc() || result.ptr != arg.data()+arg.size() || window <= 0) {
+            cerr << "WINDOW_SECONDS must be a positive integer\n";
+            return 1;
+        }
+    }
     ios_base::sync_with_stdio(false);
     cin.tie(nullptr);
     const string dir = argv[2];
@@ -124,6 +136,8 @@ int main(int argc, char** argv) {
         }
     }
     if (cin.bad() || !rows || !relations) throw runtime_error("Failed reading HDFS.log");
+    if (window > numeric_limits<int>::max() - max_time)
+        throw runtime_error("Window end would overflow the timestamp");
     // Half-open time segments. The end is one second past the final observed timestamp.
     int end=max_time+1, c50=min_time+(end-min_time)/2, c70=min_time+(end-min_time)*7LL/10;
     map<pair<string,bool>,long long> inside_ties;
@@ -134,7 +148,7 @@ int main(int argc, char** argv) {
     for (auto& b:blocks) {
         if (b.events.empty()) {audit<<"blk_"<<b.id<<','<<b.anomaly<<",,,0,0,label_without_events\n";continue;}
         stable_sort(b.events.begin(),b.events.end(),[](auto a, auto c){return a.time<c.time;});
-        const int start=b.events.front().time, last=b.events.back().time, ready=start+60;
+        const int start=b.events.front().time, last=b.events.back().time, ready=start+window;
         const auto until=upper_bound(b.events.begin(),b.events.end(),ready,[](int x,auto e){return x<e.time;});
         const auto count=until-b.events.begin();
         string segment=start<c50?"train":(start<c70?"cal":"test");
@@ -175,7 +189,7 @@ int main(int argc, char** argv) {
     });
     cout<<"block_id,split,label,ready_ts,events\n";
     for (const auto b:eligible) {
-        cout<<"blk_"<<b->id<<','<<b->split<<','<<b->anomaly<<','<<b->events.front().time+60<<',';
+        cout<<"blk_"<<b->id<<','<<b->split<<','<<b->anomaly<<','<<b->events.front().time+window<<',';
         for (unsigned i=0;i<b->events.size();++i) {
             if (i) cout<<' ';
             cout<<types[b->events[i].type].output_id;

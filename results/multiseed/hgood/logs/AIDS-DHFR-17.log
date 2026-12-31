@@ -1,0 +1,57 @@
+/root/graph-study/vendor/HGOOD/data_loader.py:43: SyntaxWarning: invalid escape sequence '\s'
+  line = line.strip("\s\n")
+/root/graph-study/vendor/HGOOD/data_loader.py:44: SyntaxWarning: invalid escape sequence '\s'
+  attrs = [float(attr) for attr in re.split("[,\s]+", line) if not attr == '']
+/root/.local/lib/python3.12/site-packages/outdated/__init__.py:36: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import parse_version
+{"torch": "2.10.0+cu128", "pyg": "2.7.0", "faiss": "1.13.2", "numpy": "1.26.4", "python": "3.12.13", "cuda": "12.8", "device": "NVIDIA A100-SXM4-80GB"}
+Processing...
+Done!
+{"config": {"pair": "AIDS-DHFR", "seed": 17, "epochs": 400, "threads": 1, "clusters": 10, "alpha": 0.2, "layers": 5, "hidden_dim": 16, "lr": 0.0001, "batch_size": 128, "rw_dim": 16, "dg_dim": 16, "feat_dim": 1}, "train_graphs": 1000, "device": "cuda"}
+{"epoch": 1, "loss": 13.71257290959358, "seconds": 1.8565793642774224}
+{"epoch": 10, "loss": 11.078640652330582, "seconds": 14.3694286942482}
+{"epoch": 20, "loss": 9.523370746575631, "seconds": 28.277332832105458}
+{"epoch": 30, "loss": 8.450622611306445, "seconds": 40.941037650220096}
+{"epoch": 40, "loss": 7.1325673718154015, "seconds": 54.729863160289824}
+{"epoch": 50, "loss": 6.59260230877617, "seconds": 67.67047882219777}
+{"epoch": 60, "loss": 6.10917627384851, "seconds": 81.77629176527262}
+{"epoch": 70, "loss": 5.535353127473545, "seconds": 95.84565467527136}
+{"epoch": 80, "loss": 5.4753170653605165, "seconds": 109.91977700591087}
+{"epoch": 90, "loss": 5.309585247471404, "seconds": 124.02248025126755}
+{"epoch": 100, "loss": 4.117166558070557, "seconds": 137.7832422121428}
+{"epoch": 110, "loss": 3.8807817629085477, "seconds": 151.6344590508379}
+{"epoch": 120, "loss": 4.403231448087222, "seconds": 165.38547651702538}
+{"epoch": 130, "loss": 3.9356896947553413, "seconds": 179.11812270106748}
+{"epoch": 140, "loss": 3.5718301980973814, "seconds": 193.23248948622495}
+{"epoch": 150, "loss": 3.022986339924013, "seconds": 207.11209632316604}
+{"epoch": 160, "loss": 3.3497451517825207, "seconds": 220.58429244812578}
+{"epoch": 170, "loss": 3.1402461823835233, "seconds": 234.24727671500295}
+{"epoch": 180, "loss": 3.0590098510561634, "seconds": 247.9965929291211}
+{"epoch": 190, "loss": 2.988755496381082, "seconds": 259.78321106685326}
+{"epoch": 200, "loss": 2.8757407780281197, "seconds": 273.6457520551048}
+{"epoch": 210, "loss": 3.3361910777727983, "seconds": 287.5830680350773}
+{"epoch": 220, "loss": 3.384865597879406, "seconds": 301.53963649692014}
+{"epoch": 230, "loss": 3.053833895930024, "seconds": 314.90775068011135}
+{"epoch": 240, "loss": 2.609160782103234, "seconds": 325.4695793851279}
+{"epoch": 250, "loss": 2.159431042360965, "seconds": 338.4852188639343}
+{"epoch": 260, "loss": 2.339794870483748, "seconds": 351.49179022107273}
+{"epoch": 270, "loss": 1.695030140596342, "seconds": 364.6129431212321}
+{"epoch": 280, "loss": 1.8575410021766146, "seconds": 378.5134668392129}
+{"epoch": 290, "loss": 3.3936700168295815, "seconds": 392.3615036541596}
+{"epoch": 300, "loss": 3.214451363881939, "seconds": 406.19245867198333}
+{"epoch": 310, "loss": 3.2094464976019537, "seconds": 420.0211609499529}
+{"epoch": 320, "loss": 2.489105407827724, "seconds": 434.4387661749497}
+{"epoch": 330, "loss": 2.2104006773520304, "seconds": 452.1538147260435}
+{"epoch": 340, "loss": 2.3780872051381525, "seconds": 469.95692715095356}
+{"epoch": 350, "loss": 2.0518252296628354, "seconds": 486.8935396671295}
+{"epoch": 360, "loss": 1.8249330596030533, "seconds": 504.15219238586724}
+{"epoch": 370, "loss": 1.702026841733104, "seconds": 521.121291548945}
+{"epoch": 380, "loss": 1.34292785022706, "seconds": 537.901338333264}
+{"epoch": 390, "loss": 1.2123100545300447, "seconds": 554.8717978638597}
+{"epoch": 400, "loss": 2.2922523561628587, "seconds": 572.1493291952647}
+Processing...
+Done!
+Processing...
+Done!
+{"checks": 18, "rtol": 2e-05, "atol": 0.0002, "score_mismatches": 0, "decision_mismatches": 0, "max_abs_errors": {"b": 1.043081283569336e-07, "n": 6.556510925292969e-07, "cross": 7.152557373046875e-07, "g": 6.88799953874053e-06, "full": 1.8715588709028452e-05}, "pair": "AIDS-DHFR", "seed": 17, "checkpoint_sha256": "42a54bba05074e6c2087b9dfa1101eb140f995dd169fa5d248f0d93954573f71", "export_sha256": "3f224827fb95606f8bb19c26181ed3d5571e6480a61ef8fabab3e50dac8cf4fc"}
+{"radius": 1.8715588709028452e-05, "checks": 0, "decision_mismatches": 0}

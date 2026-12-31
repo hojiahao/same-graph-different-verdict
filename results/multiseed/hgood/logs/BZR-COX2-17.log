@@ -1,0 +1,57 @@
+/root/graph-study/vendor/HGOOD/data_loader.py:43: SyntaxWarning: invalid escape sequence '\s'
+  line = line.strip("\s\n")
+/root/graph-study/vendor/HGOOD/data_loader.py:44: SyntaxWarning: invalid escape sequence '\s'
+  attrs = [float(attr) for attr in re.split("[,\s]+", line) if not attr == '']
+/root/.local/lib/python3.12/site-packages/outdated/__init__.py:36: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import parse_version
+{"torch": "2.10.0+cu128", "pyg": "2.7.0", "faiss": "1.13.2", "numpy": "1.26.4", "python": "3.12.13", "cuda": "12.8", "device": "NVIDIA A100-SXM4-80GB"}
+Processing...
+Done!
+{"config": {"pair": "BZR-COX2", "seed": 17, "epochs": 400, "threads": 1, "clusters": 2, "alpha": 0.0, "layers": 5, "hidden_dim": 16, "lr": 0.0001, "batch_size": 128, "rw_dim": 16, "dg_dim": 16, "feat_dim": 1}, "train_graphs": 202, "device": "cuda"}
+{"epoch": 1, "loss": 7.908716023429343, "seconds": 0.7988282269798219}
+{"epoch": 10, "loss": 10.478857286692453, "seconds": 2.900240913964808}
+{"epoch": 20, "loss": 10.497745292808355, "seconds": 6.296149073168635}
+{"epoch": 30, "loss": 10.463636615685504, "seconds": 9.741976289078593}
+{"epoch": 40, "loss": 10.358651736388504, "seconds": 13.173504137899727}
+{"epoch": 50, "loss": 9.880980526770253, "seconds": 16.614247820340097}
+{"epoch": 60, "loss": 9.067747827852914, "seconds": 20.028532973024994}
+{"epoch": 70, "loss": 5.067156809588076, "seconds": 23.439270824193954}
+{"epoch": 80, "loss": 1.7146119150784946, "seconds": 26.84122110204771}
+{"epoch": 90, "loss": 0.6915083372160146, "seconds": 30.247594841290265}
+{"epoch": 100, "loss": 0.34925648796283, "seconds": 33.6858778311871}
+{"epoch": 110, "loss": 0.12694137954082552, "seconds": 36.88056800607592}
+{"epoch": 120, "loss": 0.0041149166157541835, "seconds": 39.74681851314381}
+{"epoch": 130, "loss": -0.1403708591712977, "seconds": 42.62606696924195}
+{"epoch": 140, "loss": -0.2475740177796618, "seconds": 45.98900823527947}
+{"epoch": 150, "loss": -0.3180410358378598, "seconds": 49.35952583514154}
+{"epoch": 160, "loss": -0.40922039491508677, "seconds": 52.71475640125573}
+{"epoch": 170, "loss": -0.499089226077493, "seconds": 56.09374603629112}
+{"epoch": 180, "loss": -0.5833848781711589, "seconds": 59.483449175953865}
+{"epoch": 190, "loss": -0.6578627954615213, "seconds": 62.65062525309622}
+{"epoch": 200, "loss": -0.740779294432586, "seconds": 65.5020425952971}
+{"epoch": 210, "loss": -0.859395365510443, "seconds": 68.68869375623763}
+{"epoch": 220, "loss": -0.9705739477680053, "seconds": 72.14715323224664}
+{"epoch": 230, "loss": -1.119547609448827, "seconds": 75.58283894089982}
+{"epoch": 240, "loss": -1.2638850157016972, "seconds": 79.05246951896697}
+{"epoch": 250, "loss": -1.350746605655934, "seconds": 82.52605122607201}
+{"epoch": 260, "loss": -1.4756746913733654, "seconds": 85.98891473794356}
+{"epoch": 270, "loss": -1.5316031844702478, "seconds": 89.46910740900785}
+{"epoch": 280, "loss": -1.5854362890665274, "seconds": 92.91092878719792}
+{"epoch": 290, "loss": -1.503817424522374, "seconds": 96.44649402005598}
+{"epoch": 300, "loss": -1.6989903937865403, "seconds": 99.86923744995147}
+{"epoch": 310, "loss": -1.6774186151649306, "seconds": 103.31344577018172}
+{"epoch": 320, "loss": -1.8052142012630754, "seconds": 106.7450049361214}
+{"epoch": 330, "loss": -1.8531480457129654, "seconds": 110.19609480025247}
+{"epoch": 340, "loss": -1.8671521306431342, "seconds": 113.60694560408592}
+{"epoch": 350, "loss": -1.8279866967657603, "seconds": 117.07313133403659}
+{"epoch": 360, "loss": -1.9022928039626312, "seconds": 120.49120570393279}
+{"epoch": 370, "loss": -1.9726667435649194, "seconds": 123.9027312612161}
+{"epoch": 380, "loss": -2.0170756948269633, "seconds": 127.36306951614097}
+{"epoch": 390, "loss": -2.0118425258315433, "seconds": 130.77693292405456}
+{"epoch": 400, "loss": -2.060271782450156, "seconds": 134.23293046001345}
+Processing...
+Done!
+Processing...
+Done!
+{"checks": 18, "rtol": 2e-05, "atol": 0.0002, "score_mismatches": 0, "decision_mismatches": 0, "max_abs_errors": {"b": 2.2351741790771484e-07, "n": 8.344650268554688e-07, "cross": 5.960464477539062e-07, "g": 2.487212928947713e-05, "full": 5.688622215416217e-05}, "pair": "BZR-COX2", "seed": 17, "checkpoint_sha256": "c2f11bb9982922ec86aa7860ce0f1abc8577a18c328c7549ff13ea2fd9ac3029", "export_sha256": "9d9e7b5475b41279dbaa1c691e9cd5fe4dd70fa0cc8c216887bfa9d272275a6e"}
+{"radius": 5.688622215416217e-05, "checks": 1, "decision_mismatches": 0}

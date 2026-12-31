@@ -1,0 +1,2 @@
+repeat,n,native_cutoff,panel_cutoff,native_auc,native_order_max_abs,native_order_flips,id_auc,ood_auc,panel_max_abs,panel_flips
+0,600,0.006109786219894886,0.004765630699694157,0.8766999999999999,0.0,0,0.8709444444444445,0.9423888888888888,0.0030041346326470375,144

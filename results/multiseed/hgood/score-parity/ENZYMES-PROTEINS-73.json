@@ -1,0 +1,872 @@
+{
+  "checks": 18,
+  "rtol": 2e-05,
+  "atol": 0.0002,
+  "score_mismatches": 0,
+  "decision_mismatches": 0,
+  "max_abs_errors": {
+    "b": 2.682209014892578e-07,
+    "n": 1.1920928955078125e-06,
+    "cross": 1.1920928955078125e-06,
+    "g": 2.745567972972651e-06,
+    "full": 1.109551959821431e-05
+  },
+  "records": [
+    {
+      "batch": 16,
+      "source": "frozen",
+      "target": "ENZYMES:98",
+      "peers": [
+        "ENZYMES:124",
+        "ENZYMES:495",
+        "ENZYMES:407",
+        "ENZYMES:305",
+        "ENZYMES:167",
+        "ENZYMES:13",
+        "ENZYMES:532",
+        "ENZYMES:121",
+        "ENZYMES:529",
+        "ENZYMES:141",
+        "ENZYMES:569",
+        "ENZYMES:470",
+        "ENZYMES:327",
+        "ENZYMES:389",
+        "ENZYMES:511"
+      ],
+      "cutoff": -11.774875290649948,
+      "direct": {
+        "b": 0.0482276976108551,
+        "n": 1.6631032228469849,
+        "cross": 1.7694499492645264,
+        "g": 0.7828960418701172,
+        "full": -14.217880249023438
+      },
+      "replay": {
+        "b": 0.048227597028017044,
+        "n": 1.6631027460098267,
+        "cross": 1.7694494724273682,
+        "g": 0.782895769551823,
+        "full": -14.217883745248075
+      },
+      "absolute_errors": {
+        "b": 1.0058283805847168e-07,
+        "n": 4.76837158203125e-07,
+        "cross": 4.76837158203125e-07,
+        "g": 2.723182941366531e-07,
+        "full": 3.4962246378000827e-06
+      },
+      "scores_close": true,
+      "direct_decision": false,
+      "replay_decision": false
+    },
+    {
+      "batch": 16,
+      "source": "frozen",
+      "target": "ENZYMES:296",
+      "peers": [
+        "ENZYMES:124",
+        "ENZYMES:495",
+        "ENZYMES:407",
+        "ENZYMES:305",
+        "ENZYMES:167",
+        "ENZYMES:13",
+        "ENZYMES:532",
+        "ENZYMES:121",
+        "ENZYMES:529",
+        "ENZYMES:141",
+        "ENZYMES:569",
+        "ENZYMES:470",
+        "ENZYMES:327",
+        "ENZYMES:389",
+        "ENZYMES:511"
+      ],
+      "cutoff": -11.774875290649948,
+      "direct": {
+        "b": 0.08483078330755234,
+        "n": 4.567366600036621,
+        "cross": 1.6784892082214355,
+        "g": -0.6234033107757568,
+        "full": -11.805994033813477
+      },
+      "replay": {
+        "b": 0.08483078330755234,
+        "n": 4.567366600036621,
+        "cross": 1.6784896850585938,
+        "g": -0.62340124600279,
+        "full": -11.805987729905855
+      },
+      "absolute_errors": {
+        "b": 0.0,
+        "n": 0.0,
+        "cross": 4.76837158203125e-07,
+        "g": 2.064772966825501e-06,
+        "full": 6.303907621685312e-06
+      },
+      "scores_close": true,
+      "direct_decision": false,
+      "replay_decision": false
+    },
+    {
+      "batch": 16,
+      "source": "frozen",
+      "target": "PROTEINS:692",
+      "peers": [
+        "ENZYMES:124",
+        "ENZYMES:495",
+        "ENZYMES:407",
+        "ENZYMES:305",
+        "ENZYMES:167",
+        "ENZYMES:13",
+        "ENZYMES:532",
+        "ENZYMES:121",
+        "ENZYMES:529",
+        "ENZYMES:141",
+        "ENZYMES:569",
+        "ENZYMES:470",
+        "ENZYMES:327",
+        "ENZYMES:389",
+        "ENZYMES:511"
+      ],
+      "cutoff": -11.774875290649948,
+      "direct": {
+        "b": 0.06721815466880798,
+        "n": 1.7807083129882812,
+        "cross": 1.6534162759780884,
+        "g": 0.08156020939350128,
+        "full": -15.839025497436523
+      },
+      "replay": {
+        "b": 0.06721815466880798,
+        "n": 1.7807079553604126,
+        "cross": 1.6534162759780884,
+        "g": 0.08155935360908373,
+        "full": -15.839026362230177
+      },
+      "absolute_errors": {
+        "b": 0.0,
+        "n": 3.5762786865234375e-07,
+        "cross": 0.0,
+        "g": 8.557844175527407e-07,
+        "full": 8.647936535766121e-07
+      },
+      "scores_close": true,
+      "direct_decision": false,
+      "replay_decision": false
+    },
+    {
+      "batch": 16,
+      "source": "id",
+      "target": "ENZYMES:98",
+      "peers": [
+        "ENZYMES:339",
+        "ENZYMES:333",
+        "ENZYMES:122",
+        "ENZYMES:138",
+        "ENZYMES:465",
+        "ENZYMES:19",
+        "ENZYMES:402",
+        "ENZYMES:240",
+        "ENZYMES:486",
+        "ENZYMES:379",
+        "ENZYMES:341",
+        "ENZYMES:23",
+        "ENZYMES:449",
+        "ENZYMES:424",
+        "ENZYMES:48"
+      ],
+      "cutoff": -11.285069537803071,
+      "direct": {
+        "b": 0.04822765663266182,
+        "n": 1.6631033420562744,
+        "cross": 1.7694506645202637,
+        "g": 0.6455740928649902,
+        "full": -14.488146781921387
+      },
+      "replay": {
+        "b": 0.048227597028017044,
+        "n": 1.6631027460098267,
+        "cross": 1.7694494724273682,
+        "g": 0.6455734093813721,
+        "full": -14.488154217798469
+      },
+      "absolute_errors": {
+        "b": 5.960464477539063e-08,
+        "n": 5.960464477539062e-07,
+        "cross": 1.1920928955078125e-06,
+        "g": 6.834836181468518e-07,
+        "full": 7.435877082073716e-06
+      },
+      "scores_close": true,
+      "direct_decision": false,
+      "replay_decision": false
+    },
+    {
+      "batch": 16,
+      "source": "id",
+      "target": "ENZYMES:198",
+      "peers": [
+        "ENZYMES:582",
+        "ENZYMES:5",
+        "ENZYMES:489",
+        "ENZYMES:567",
+        "ENZYMES:261",
+        "ENZYMES:502",
+        "ENZYMES:23",
+        "ENZYMES:424",
+        "ENZYMES:199",
+        "ENZYMES:341",
+        "ENZYMES:19",
+        "ENZYMES:484",
+        "ENZYMES:273",
+        "ENZYMES:223",
+        "ENZYMES:33"
+      ],
+      "cutoff": -11.285069537803071,
+      "direct": {
+        "b": 0.08772344142198563,
+        "n": 3.139580249786377,
+        "cross": 1.673835039138794,
+        "g": 1.0510601997375488,
+        "full": -11.242307662963867
+      },
+      "replay": {
+        "b": 0.08772339671850204,
+        "n": 3.1395790576934814,
+        "cross": 1.6738353967666626,
+        "g": 1.0510611753457253,
+        "full": -11.242306902637347
+      },
+      "absolute_errors": {
+        "b": 4.470348358154297e-08,
+        "n": 1.1920928955078125e-06,
+        "cross": 3.5762786865234375e-07,
+        "g": 9.756081764678015e-07,
+        "full": 7.603265199662701e-07
+      },
+      "scores_close": true,
+      "direct_decision": true,
+      "replay_decision": true
+    },
+    {
+      "batch": 16,
+      "source": "id",
+      "target": "PROTEINS:692",
+      "peers": [
+        "ENZYMES:261",
+        "ENZYMES:498",
+        "ENZYMES:23",
+        "ENZYMES:489",
+        "ENZYMES:122",
+        "ENZYMES:19",
+        "ENZYMES:424",
+        "ENZYMES:256",
+        "ENZYMES:199",
+        "ENZYMES:522",
+        "ENZYMES:48",
+        "ENZYMES:177",
+        "ENZYMES:399",
+        "ENZYMES:28",
+        "ENZYMES:465"
+      ],
+      "cutoff": -11.285069537803071,
+      "direct": {
+        "b": 0.06721813976764679,
+        "n": 1.78070867061615,
+        "cross": 1.6534161567687988,
+        "g": 1.02586829662323,
+        "full": -13.980487823486328
+      },
+      "replay": {
+        "b": 0.06721815466880798,
+        "n": 1.7807079553604126,
+        "cross": 1.6534162759780884,
+        "g": 1.025866359999812,
+        "full": -13.980492176442205
+      },
+      "absolute_errors": {
+        "b": 1.4901161193847656e-08,
+        "n": 7.152557373046875e-07,
+        "cross": 1.1920928955078125e-07,
+        "g": 1.9366234180751007e-06,
+        "full": 4.352955876640863e-06
+      },
+      "scores_close": true,
+      "direct_decision": false,
+      "replay_decision": false
+    },
+    {
+      "batch": 16,
+      "source": "id2",
+      "target": "ENZYMES:98",
+      "peers": [
+        "ENZYMES:256",
+        "ENZYMES:567",
+        "ENZYMES:66",
+        "ENZYMES:23",
+        "ENZYMES:352",
+        "ENZYMES:54",
+        "ENZYMES:51",
+        "ENZYMES:502",
+        "ENZYMES:486",
+        "ENZYMES:110",
+        "ENZYMES:379",
+        "ENZYMES:265",
+        "ENZYMES:399",
+        "ENZYMES:339",
+        "ENZYMES:5"
+      ],
+      "cutoff": -11.285069537803071,
+      "direct": {
+        "b": 0.04822767525911331,
+        "n": 1.663103699684143,
+        "cross": 1.7694498300552368,
+        "g": -0.3654322624206543,
+        "full": -16.47795867919922
+      },
+      "replay": {
+        "b": 0.048227597028017044,
+        "n": 1.6631027460098267,
+        "cross": 1.7694494724273682,
+        "g": -0.36543493085787393,
+        "full": -16.477966376063783
+      },
+      "absolute_errors": {
+        "b": 7.82310962677002e-08,
+        "n": 9.5367431640625e-07,
+        "cross": 3.5762786865234375e-07,
+        "g": 2.6684372196328354e-06,
+        "full": 7.696864564366024e-06
+      },
+      "scores_close": true,
+      "direct_decision": false,
+      "replay_decision": false
+    },
+    {
+      "batch": 16,
+      "source": "id2",
+      "target": "PROTEINS:692",
+      "peers": [
+        "ENZYMES:502",
+        "ENZYMES:186",
+        "ENZYMES:122",
+        "ENZYMES:282",
+        "ENZYMES:484",
+        "ENZYMES:240",
+        "ENZYMES:261",
+        "ENZYMES:113",
+        "ENZYMES:256",
+        "ENZYMES:508",
+        "ENZYMES:512",
+        "ENZYMES:28",
+        "ENZYMES:48",
+        "ENZYMES:449",
+        "ENZYMES:357"
+      ],
+      "cutoff": -11.285069537803071,
+      "direct": {
+        "b": 0.06721816956996918,
+        "n": 1.7807083129882812,
+        "cross": 1.6534161567687988,
+        "g": 1.2226378917694092,
+        "full": -13.593217849731445
+      },
+      "replay": {
+        "b": 0.06721815466880798,
+        "n": 1.7807079553604126,
+        "cross": 1.6534162759780884,
+        "g": 1.2226351462014362,
+        "full": -13.593222450201917
+      },
+      "absolute_errors": {
+        "b": 1.4901161193847656e-08,
+        "n": 3.5762786865234375e-07,
+        "cross": 1.1920928955078125e-07,
+        "g": 2.745567972972651e-06,
+        "full": 4.600470472126972e-06
+      },
+      "scores_close": true,
+      "direct_decision": false,
+      "replay_decision": false
+    },
+    {
+      "batch": 16,
+      "source": "id2",
+      "target": "PROTEINS:656",
+      "peers": [
+        "ENZYMES:51",
+        "ENZYMES:42",
+        "ENZYMES:66",
+        "ENZYMES:512",
+        "ENZYMES:357",
+        "ENZYMES:449",
+        "ENZYMES:424",
+        "ENZYMES:273",
+        "ENZYMES:465",
+        "ENZYMES:341",
+        "ENZYMES:489",
+        "ENZYMES:522",
+        "ENZYMES:33",
+        "ENZYMES:333",
+        "ENZYMES:339"
+      ],
+      "cutoff": -11.285069537803071,
+      "direct": {
+        "b": 0.08065890520811081,
+        "n": 2.6536035537719727,
+        "cross": 2.2238008975982666,
+        "g": 0.35826462507247925,
+        "full": -11.24989128112793
+      },
+      "replay": {
+        "b": 0.08065876364707947,
+        "n": 2.6536033153533936,
+        "cross": 2.2238001823425293,
+        "g": 0.35826188506516754,
+        "full": -11.2499000979264
+      },
+      "absolute_errors": {
+        "b": 1.4156103134155273e-07,
+        "n": 2.384185791015625e-07,
+        "cross": 7.152557373046875e-07,
+        "g": 2.7400073117078705e-06,
+        "full": 8.816798469979403e-06
+      },
+      "scores_close": true,
+      "direct_decision": true,
+      "replay_decision": true
+    },
+    {
+      "batch": 16,
+      "source": "mixed",
+      "target": "ENZYMES:98",
+      "peers": [
+        "ENZYMES:465",
+        "ENZYMES:492",
+        "ENZYMES:502",
+        "ENZYMES:51",
+        "ENZYMES:232",
+        "ENZYMES:550",
+        "ENZYMES:292",
+        "ENZYMES:66",
+        "PROTEINS:693",
+        "PROTEINS:467",
+        "PROTEINS:64",
+        "PROTEINS:560",
+        "PROTEINS:853",
+        "PROTEINS:165",
+        "PROTEINS:395"
+      ],
+      "cutoff": -11.285069537803071,
+      "direct": {
+        "b": 0.0482276976108551,
+        "n": 1.6631035804748535,
+        "cross": 1.7694494724273682,
+        "g": 0.056881994009017944,
+        "full": -15.646783828735352
+      },
+      "replay": {
+        "b": 0.048227597028017044,
+        "n": 1.6631027460098267,
+        "cross": 1.7694494724273682,
+        "g": 0.05688318113952029,
+        "full": -15.646782615790144
+      },
+      "absolute_errors": {
+        "b": 1.0058283805847168e-07,
+        "n": 8.344650268554688e-07,
+        "cross": 0.0,
+        "g": 1.1871305023447576e-06,
+        "full": 1.2129452073850189e-06
+      },
+      "scores_close": true,
+      "direct_decision": false,
+      "replay_decision": false
+    },
+    {
+      "batch": 16,
+      "source": "mixed",
+      "target": "PROTEINS:692",
+      "peers": [
+        "ENZYMES:199",
+        "ENZYMES:5",
+        "ENZYMES:232",
+        "ENZYMES:424",
+        "ENZYMES:379",
+        "ENZYMES:512",
+        "ENZYMES:567",
+        "ENZYMES:508",
+        "PROTEINS:438",
+        "PROTEINS:20",
+        "PROTEINS:1011",
+        "PROTEINS:467",
+        "PROTEINS:1018",
+        "PROTEINS:211",
+        "PROTEINS:64"
+      ],
+      "cutoff": -11.285069537803071,
+      "direct": {
+        "b": 0.06721816956996918,
+        "n": 1.7807083129882812,
+        "cross": 1.6534161567687988,
+        "g": 0.5958660244941711,
+        "full": -14.826796531677246
+      },
+      "replay": {
+        "b": 0.06721815466880798,
+        "n": 1.7807079553604126,
+        "cross": 1.6534162759780884,
+        "g": 0.5958634347470966,
+        "full": -14.82680077222988
+      },
+      "absolute_errors": {
+        "b": 1.4901161193847656e-08,
+        "n": 3.5762786865234375e-07,
+        "cross": 1.1920928955078125e-07,
+        "g": 2.589747074566162e-06,
+        "full": 4.240552634371397e-06
+      },
+      "scores_close": true,
+      "direct_decision": false,
+      "replay_decision": false
+    },
+    {
+      "batch": 16,
+      "source": "mixed",
+      "target": "PROTEINS:207",
+      "peers": [
+        "ENZYMES:110",
+        "ENZYMES:398",
+        "ENZYMES:348",
+        "ENZYMES:489",
+        "ENZYMES:508",
+        "ENZYMES:449",
+        "ENZYMES:582",
+        "ENZYMES:522",
+        "PROTEINS:560",
+        "PROTEINS:786",
+        "PROTEINS:813",
+        "PROTEINS:413",
+        "PROTEINS:467",
+        "PROTEINS:118",
+        "PROTEINS:570"
+      ],
+      "cutoff": -11.285069537803071,
+      "direct": {
+        "b": 0.15459823608398438,
+        "n": 3.314446449279785,
+        "cross": 1.6719965934753418,
+        "g": 0.854036808013916,
+        "full": -11.241716384887695
+      },
+      "replay": {
+        "b": 0.15459850430488586,
+        "n": 3.3144469261169434,
+        "cross": 1.6719970703125,
+        "g": 0.8540368146574435,
+        "full": -11.241712960749918
+      },
+      "absolute_errors": {
+        "b": 2.682209014892578e-07,
+        "n": 4.76837158203125e-07,
+        "cross": 4.76837158203125e-07,
+        "g": 6.643527505900693e-09,
+        "full": 3.4241377768751136e-06
+      },
+      "scores_close": true,
+      "direct_decision": true,
+      "replay_decision": true
+    },
+    {
+      "batch": 16,
+      "source": "ood",
+      "target": "ENZYMES:98",
+      "peers": [
+        "PROTEINS:972",
+        "PROTEINS:413",
+        "PROTEINS:64",
+        "PROTEINS:20",
+        "PROTEINS:506",
+        "PROTEINS:560",
+        "PROTEINS:162",
+        "PROTEINS:948",
+        "PROTEINS:852",
+        "PROTEINS:178",
+        "PROTEINS:993",
+        "PROTEINS:882",
+        "PROTEINS:586",
+        "PROTEINS:379",
+        "PROTEINS:21"
+      ],
+      "cutoff": -11.285069537803071,
+      "direct": {
+        "b": 0.04822768643498421,
+        "n": 1.6631029844284058,
+        "cross": 1.769449234008789,
+        "g": 0.25818976759910583,
+        "full": -15.25058364868164
+      },
+      "replay": {
+        "b": 0.048227597028017044,
+        "n": 1.6631027460098267,
+        "cross": 1.7694494724273682,
+        "g": 0.25818963509817294,
+        "full": -15.25058209628759
+      },
+      "absolute_errors": {
+        "b": 8.940696716308594e-08,
+        "n": 2.384185791015625e-07,
+        "cross": 2.384185791015625e-07,
+        "g": 1.325009328922988e-07,
+        "full": 1.5523940497530475e-06
+      },
+      "scores_close": true,
+      "direct_decision": false,
+      "replay_decision": false
+    },
+    {
+      "batch": 16,
+      "source": "ood",
+      "target": "PROTEINS:692",
+      "peers": [
+        "PROTEINS:344",
+        "PROTEINS:793",
+        "PROTEINS:1011",
+        "PROTEINS:642",
+        "PROTEINS:360",
+        "PROTEINS:107",
+        "PROTEINS:527",
+        "PROTEINS:568",
+        "PROTEINS:993",
+        "PROTEINS:570",
+        "PROTEINS:395",
+        "PROTEINS:750",
+        "PROTEINS:162",
+        "PROTEINS:560",
+        "PROTEINS:1021"
+      ],
+      "cutoff": -11.285069537803071,
+      "direct": {
+        "b": 0.06721816956996918,
+        "n": 1.780708909034729,
+        "cross": 1.6534161567687988,
+        "g": 0.1504637598991394,
+        "full": -15.703411102294922
+      },
+      "replay": {
+        "b": 0.06721815466880798,
+        "n": 1.7807079553604126,
+        "cross": 1.6534162759780884,
+        "g": 0.15046304531866994,
+        "full": -15.703413827638567
+      },
+      "absolute_errors": {
+        "b": 1.4901161193847656e-08,
+        "n": 9.5367431640625e-07,
+        "cross": 1.1920928955078125e-07,
+        "g": 7.145804694630442e-07,
+        "full": 2.7253436449825585e-06
+      },
+      "scores_close": true,
+      "direct_decision": false,
+      "replay_decision": false
+    },
+    {
+      "batch": 16,
+      "source": "ood",
+      "target": "PROTEINS:956",
+      "peers": [
+        "PROTEINS:972",
+        "PROTEINS:793",
+        "PROTEINS:342",
+        "PROTEINS:1058",
+        "PROTEINS:391",
+        "PROTEINS:164",
+        "PROTEINS:1067",
+        "PROTEINS:21",
+        "PROTEINS:506",
+        "PROTEINS:379",
+        "PROTEINS:786",
+        "PROTEINS:64",
+        "PROTEINS:384",
+        "PROTEINS:750",
+        "PROTEINS:107"
+      ],
+      "cutoff": -11.285069537803071,
+      "direct": {
+        "b": 0.12593111395835876,
+        "n": 3.390188694000244,
+        "cross": 1.7199466228485107,
+        "g": 0.6693330407142639,
+        "full": -11.28901481628418
+      },
+      "replay": {
+        "b": 0.125931054353714,
+        "n": 3.390188217163086,
+        "cross": 1.7199465036392212,
+        "g": 0.6693332334269444,
+        "full": -11.289015265023117
+      },
+      "absolute_errors": {
+        "b": 5.960464477539063e-08,
+        "n": 4.76837158203125e-07,
+        "cross": 1.1920928955078125e-07,
+        "g": 1.92712680480156e-07,
+        "full": 4.487389375640305e-07
+      },
+      "scores_close": true,
+      "direct_decision": false,
+      "replay_decision": false
+    },
+    {
+      "batch": 16,
+      "source": "ood2",
+      "target": "ENZYMES:98",
+      "peers": [
+        "PROTEINS:693",
+        "PROTEINS:467",
+        "PROTEINS:1011",
+        "PROTEINS:1021",
+        "PROTEINS:613",
+        "PROTEINS:405",
+        "PROTEINS:527",
+        "PROTEINS:506",
+        "PROTEINS:165",
+        "PROTEINS:1104",
+        "PROTEINS:211",
+        "PROTEINS:573",
+        "PROTEINS:162",
+        "PROTEINS:360",
+        "PROTEINS:1031"
+      ],
+      "cutoff": -11.285069537803071,
+      "direct": {
+        "b": 0.0482276976108551,
+        "n": 1.6631038188934326,
+        "cross": 1.7694506645202637,
+        "g": 1.0164806842803955,
+        "full": -13.758147239685059
+      },
+      "replay": {
+        "b": 0.048227597028017044,
+        "n": 1.6631027460098267,
+        "cross": 1.7694494724273682,
+        "g": 1.0164787345785289,
+        "full": -13.758158335204657
+      },
+      "absolute_errors": {
+        "b": 1.0058283805847168e-07,
+        "n": 1.0728836059570312e-06,
+        "cross": 1.1920928955078125e-06,
+        "g": 1.949701866621467e-06,
+        "full": 1.109551959821431e-05
+      },
+      "scores_close": true,
+      "direct_decision": false,
+      "replay_decision": false
+    },
+    {
+      "batch": 16,
+      "source": "ood2",
+      "target": "PROTEINS:692",
+      "peers": [
+        "PROTEINS:178",
+        "PROTEINS:118",
+        "PROTEINS:1067",
+        "PROTEINS:413",
+        "PROTEINS:976",
+        "PROTEINS:64",
+        "PROTEINS:20",
+        "PROTEINS:570",
+        "PROTEINS:573",
+        "PROTEINS:165",
+        "PROTEINS:438",
+        "PROTEINS:391",
+        "PROTEINS:1093",
+        "PROTEINS:642",
+        "PROTEINS:482"
+      ],
+      "cutoff": -11.285069537803071,
+      "direct": {
+        "b": 0.06721813976764679,
+        "n": 1.7807085514068604,
+        "cross": 1.6534161567687988,
+        "g": 0.6356987953186035,
+        "full": -14.748398780822754
+      },
+      "replay": {
+        "b": 0.06721815466880798,
+        "n": 1.7807079553604126,
+        "cross": 1.6534162759780884,
+        "g": 0.6356976739426408,
+        "full": -14.74840116827826
+      },
+      "absolute_errors": {
+        "b": 1.4901161193847656e-08,
+        "n": 5.960464477539062e-07,
+        "cross": 1.1920928955078125e-07,
+        "g": 1.1213759627537456e-06,
+        "full": 2.3874555061809133e-06
+      },
+      "scores_close": true,
+      "direct_decision": false,
+      "replay_decision": false
+    },
+    {
+      "batch": 16,
+      "source": "ood2",
+      "target": "PROTEINS:656",
+      "peers": [
+        "PROTEINS:871",
+        "PROTEINS:107",
+        "PROTEINS:1021",
+        "PROTEINS:1016",
+        "PROTEINS:813",
+        "PROTEINS:379",
+        "PROTEINS:1065",
+        "PROTEINS:344",
+        "PROTEINS:693",
+        "PROTEINS:570",
+        "PROTEINS:467",
+        "PROTEINS:391",
+        "PROTEINS:993",
+        "PROTEINS:413",
+        "PROTEINS:613"
+      ],
+      "cutoff": -11.285069537803071,
+      "direct": {
+        "b": 0.08065872639417648,
+        "n": 2.6536035537719727,
+        "cross": 2.223801374435425,
+        "g": 0.3425799608230591,
+        "full": -11.280759811401367
+      },
+      "replay": {
+        "b": 0.08065876364707947,
+        "n": 2.6536033153533936,
+        "cross": 2.2238001823425293,
+        "g": 0.34257994758141486,
+        "full": -11.280764442589415
+      },
+      "absolute_errors": {
+        "b": 3.725290298461914e-08,
+        "n": 2.384185791015625e-07,
+        "cross": 1.1920928955078125e-06,
+        "g": 1.3241644225558957e-08,
+        "full": 4.631188048165313e-06
+      },
+      "scores_close": true,
+      "direct_decision": true,
+      "replay_decision": true
+    }
+  ],
+  "pair": "ENZYMES-PROTEINS",
+  "seed": 73,
+  "checkpoint_sha256": "9606f0efac693eb2f47116b7a8b87ab9fec4058b9691d205385c3a3dfb1af91b",
+  "export_sha256": "ae3e52c96521e99b2bb16a7eb231d027123b1f0f66388070d8f944bbf5e7f8dd",
+  "margin_audit": {
+    "radius": 1.109551959821431e-05,
+    "checks": 0,
+    "records": [],
+    "decision_mismatches": 0
+  }
+}

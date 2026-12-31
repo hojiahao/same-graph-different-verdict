@@ -1,0 +1,7 @@
+split,label,blocks_with_internal_event_ties
+cal,0,37196
+cal,1,1364
+test,0,282268
+test,1,6583
+train,0,105518
+train,1,5973

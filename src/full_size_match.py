@@ -21,9 +21,9 @@ def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-def graph_sizes(data, archive_manifest):
+def graph_sizes(data, archive_manifest, names=('AIDS', 'DHFR', 'BZR', 'COX2')):
     sizes = {}
-    for name in ('AIDS', 'DHFR', 'BZR', 'COX2'):
+    for name in names:
         path = data / (name + '.zip')
         if digest(path) != archive_manifest['archives_sha256'][name]:
             raise ValueError(f'TU archive hash mismatch for {name}')

@@ -1,0 +1,19 @@
+{
+  "model": "hgood",
+  "pair": "ENZYMES-PROTEINS",
+  "seed": 239,
+  "reused": false,
+  "smoke": false,
+  "split_sha256": "3ea59822a73a35481345df061a1b827d781b6e6bf8b965b55902ddd71089bd92",
+  "environment": {
+    "torch": "2.10.0+cu128",
+    "pyg": "2.7.0",
+    "faiss": "1.13.2",
+    "numpy": "1.26.4",
+    "python": "3.12.13",
+    "cuda": "12.8",
+    "device": "NVIDIA A100-SXM4-80GB"
+  },
+  "export_sha256": "e5eef2efdfe9438fcde112641672234aa96c92e9a9d681f3c47a60f793d4e0d6",
+  "checkpoint_sha256": "f771f5b73993b84dc38b612a38076918ca4d640c4b706e83e704b6d088e49c6f"
+}

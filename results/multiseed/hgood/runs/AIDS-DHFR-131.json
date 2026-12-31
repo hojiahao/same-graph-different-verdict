@@ -1,0 +1,19 @@
+{
+  "model": "hgood",
+  "pair": "AIDS-DHFR",
+  "seed": 131,
+  "reused": false,
+  "smoke": false,
+  "split_sha256": "3ea59822a73a35481345df061a1b827d781b6e6bf8b965b55902ddd71089bd92",
+  "environment": {
+    "torch": "2.10.0+cu128",
+    "pyg": "2.7.0",
+    "faiss": "1.13.2",
+    "numpy": "1.26.4",
+    "python": "3.12.13",
+    "cuda": "12.8",
+    "device": "NVIDIA A100-SXM4-80GB"
+  },
+  "export_sha256": "cfe6a7c9c0c3e44abdba8187b376ec0e48a3423561f6e101af03e7367a7538e9",
+  "checkpoint_sha256": "05089a9a8e4227c24619df071a5da9904303262ad701e2dc046c6e356fd39661"
+}

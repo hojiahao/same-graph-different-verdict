@@ -1,0 +1,275 @@
+[
+  {
+    "torch": "2.10.0+cpu",
+    "pyg": "2.8.1",
+    "torch_sparse": "0.6.18+pt210cpu",
+    "numpy": "2.5.5",
+    "pair": "AIDS-DHFR",
+    "graphs": 400,
+    "steps": 200,
+    "device": "cpu",
+    "kl": "1.11-compatible",
+    "finite_embeddings": 400,
+    "finite_logits": 400,
+    "negative_target_rows_first_kl": 400,
+    "negative_target_rows_score_kl": 400,
+    "finite_losses": 199,
+    "finite_scores": 400,
+    "nonfinite": {
+      "jointp": 1,
+      "IBLoss": 1
+    },
+    "first_joint_failures": [
+      1
+    ],
+    "last_joint_failures": [
+      1
+    ],
+    "sqrt_invalid_steps": 1,
+    "exp_overflow_steps": 1,
+    "label": "original"
+  },
+  {
+    "torch": "2.10.0+cpu",
+    "pyg": "2.8.1",
+    "torch_sparse": "0.6.18+pt210cpu",
+    "numpy": "2.5.5",
+    "pair": "AIDS-DHFR",
+    "graphs": 385,
+    "steps": 200,
+    "device": "cpu",
+    "kl": "1.11-compatible",
+    "finite_embeddings": 385,
+    "finite_logits": 385,
+    "negative_target_rows_first_kl": 385,
+    "negative_target_rows_score_kl": 385,
+    "finite_losses": 199,
+    "finite_scores": 385,
+    "nonfinite": {
+      "jointp": 1,
+      "IBLoss": 1
+    },
+    "first_joint_failures": [
+      1
+    ],
+    "last_joint_failures": [
+      1
+    ],
+    "sqrt_invalid_steps": 1,
+    "exp_overflow_steps": 1,
+    "label": "ID"
+  },
+  {
+    "torch": "2.10.0+cpu",
+    "pyg": "2.8.1",
+    "torch_sparse": "0.6.18+pt210cpu",
+    "numpy": "2.5.5",
+    "pair": "AIDS-DHFR",
+    "graphs": 385,
+    "steps": 200,
+    "device": "cpu",
+    "kl": "1.11-compatible",
+    "finite_embeddings": 385,
+    "finite_logits": 385,
+    "negative_target_rows_first_kl": 385,
+    "negative_target_rows_score_kl": 385,
+    "finite_losses": 199,
+    "finite_scores": 385,
+    "nonfinite": {
+      "jointp": 1,
+      "IBLoss": 1
+    },
+    "first_joint_failures": [
+      1
+    ],
+    "last_joint_failures": [
+      1
+    ],
+    "sqrt_invalid_steps": 1,
+    "exp_overflow_steps": 1,
+    "label": "OOD"
+  },
+  {
+    "torch": "2.10.0+cpu",
+    "pyg": "2.8.1",
+    "torch_sparse": "0.6.18+pt210cpu",
+    "numpy": "2.5.5",
+    "pair": "BZR-COX2",
+    "graphs": 82,
+    "steps": 450,
+    "device": "cpu",
+    "kl": "1.11-compatible",
+    "finite_embeddings": 82,
+    "finite_logits": 82,
+    "negative_target_rows_first_kl": 82,
+    "negative_target_rows_score_kl": 82,
+    "finite_losses": 450,
+    "finite_scores": 82,
+    "nonfinite": {},
+    "first_joint_failures": [],
+    "last_joint_failures": [],
+    "sqrt_invalid_steps": 0,
+    "exp_overflow_steps": 0,
+    "label": "original"
+  },
+  {
+    "torch": "2.10.0+cpu",
+    "pyg": "2.8.1",
+    "torch_sparse": "0.6.18+pt210cpu",
+    "numpy": "2.5.5",
+    "pair": "BZR-COX2",
+    "graphs": 67,
+    "steps": 450,
+    "device": "cpu",
+    "kl": "1.11-compatible",
+    "finite_embeddings": 67,
+    "finite_logits": 67,
+    "negative_target_rows_first_kl": 67,
+    "negative_target_rows_score_kl": 67,
+    "finite_losses": 450,
+    "finite_scores": 67,
+    "nonfinite": {},
+    "first_joint_failures": [],
+    "last_joint_failures": [],
+    "sqrt_invalid_steps": 0,
+    "exp_overflow_steps": 0,
+    "label": "ID"
+  },
+  {
+    "torch": "2.10.0+cpu",
+    "pyg": "2.8.1",
+    "torch_sparse": "0.6.18+pt210cpu",
+    "numpy": "2.5.5",
+    "pair": "BZR-COX2",
+    "graphs": 67,
+    "steps": 450,
+    "device": "cpu",
+    "kl": "1.11-compatible",
+    "finite_embeddings": 67,
+    "finite_logits": 67,
+    "negative_target_rows_first_kl": 67,
+    "negative_target_rows_score_kl": 67,
+    "finite_losses": 450,
+    "finite_scores": 67,
+    "nonfinite": {},
+    "first_joint_failures": [],
+    "last_joint_failures": [],
+    "sqrt_invalid_steps": 0,
+    "exp_overflow_steps": 0,
+    "label": "OOD"
+  },
+  {
+    "torch": "2.10.0+cpu",
+    "pyg": "2.8.1",
+    "torch_sparse": "0.6.18+pt210cpu",
+    "numpy": "2.5.5",
+    "pair": "ENZYMES-PROTEINS",
+    "graphs": 120,
+    "steps": 450,
+    "device": "cpu",
+    "kl": "1.11-compatible",
+    "finite_embeddings": 120,
+    "finite_logits": 120,
+    "negative_target_rows_first_kl": 120,
+    "negative_target_rows_score_kl": 120,
+    "finite_losses": 221,
+    "finite_scores": 120,
+    "nonfinite": {
+      "jointp": 229,
+      "IBLoss": 229
+    },
+    "first_joint_failures": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "last_joint_failures": [
+      446,
+      447,
+      448,
+      449,
+      450
+    ],
+    "sqrt_invalid_steps": 229,
+    "exp_overflow_steps": 7,
+    "label": "original"
+  },
+  {
+    "torch": "2.10.0+cpu",
+    "pyg": "2.8.1",
+    "torch_sparse": "0.6.18+pt210cpu",
+    "numpy": "2.5.5",
+    "pair": "ENZYMES-PROTEINS",
+    "graphs": 105,
+    "steps": 450,
+    "device": "cpu",
+    "kl": "1.11-compatible",
+    "finite_embeddings": 105,
+    "finite_logits": 105,
+    "negative_target_rows_first_kl": 105,
+    "negative_target_rows_score_kl": 105,
+    "finite_losses": 220,
+    "finite_scores": 105,
+    "nonfinite": {
+      "jointp": 230,
+      "IBLoss": 230
+    },
+    "first_joint_failures": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "last_joint_failures": [
+      446,
+      447,
+      448,
+      449,
+      450
+    ],
+    "sqrt_invalid_steps": 230,
+    "exp_overflow_steps": 3,
+    "label": "ID"
+  },
+  {
+    "torch": "2.10.0+cpu",
+    "pyg": "2.8.1",
+    "torch_sparse": "0.6.18+pt210cpu",
+    "numpy": "2.5.5",
+    "pair": "ENZYMES-PROTEINS",
+    "graphs": 105,
+    "steps": 450,
+    "device": "cpu",
+    "kl": "1.11-compatible",
+    "finite_embeddings": 105,
+    "finite_logits": 105,
+    "negative_target_rows_first_kl": 105,
+    "negative_target_rows_score_kl": 105,
+    "finite_losses": 220,
+    "finite_scores": 105,
+    "nonfinite": {
+      "jointp": 230,
+      "IBLoss": 230
+    },
+    "first_joint_failures": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "last_joint_failures": [
+      446,
+      447,
+      448,
+      449,
+      450
+    ],
+    "sqrt_invalid_steps": 230,
+    "exp_overflow_steps": 7,
+    "label": "OOD"
+  }
+]

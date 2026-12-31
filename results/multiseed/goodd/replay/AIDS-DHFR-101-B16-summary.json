@@ -1,0 +1,14 @@
+{
+  "pair": "AIDS-DHFR",
+  "seed": 101,
+  "batch": 16,
+  "targets": 600,
+  "paired_trials": 7200,
+  "flip": 0.5375,
+  "id_same": 0.05777777777777778,
+  "id_auc": 0.6570055555555555,
+  "ood_auc": 0.9962740740740744,
+  "frozen_auc": 0.9368777777777778,
+  "dynamic_threshold": -0.46252526867933774,
+  "export_sha256": "18ee18f8f07219df3a794be87a3e63f0d5cb7f2f0005a157a72aba02cdc03a42"
+}

@@ -1,0 +1,11 @@
+{
+  "method": "OCGTL",
+  "pair": "AIDS-DHFR",
+  "seed": 41,
+  "epochs": 500,
+  "device": "cpu",
+  "repeats": 1,
+  "torch": "2.10.0+cu128",
+  "numpy": "1.26.4",
+  "pyg": "2.7.0"
+}

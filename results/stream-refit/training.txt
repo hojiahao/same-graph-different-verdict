@@ -1,0 +1,58 @@
+Training blocks 8192 distinct signatures 127
+/root/graph-study/vendor/HGOOD/data_loader.py:43: SyntaxWarning: invalid escape sequence '\s'
+  line = line.strip("\s\n")
+/root/graph-study/vendor/HGOOD/data_loader.py:44: SyntaxWarning: invalid escape sequence '\s'
+  attrs = [float(attr) for attr in re.split("[,\s]+", line) if not attr == '']
+/root/graph-study/vendor/HGOOD/data_loader.py:43: SyntaxWarning: invalid escape sequence '\s'
+  line = line.strip("\s\n")
+/root/graph-study/vendor/HGOOD/data_loader.py:44: SyntaxWarning: invalid escape sequence '\s'
+  attrs = [float(attr) for attr in re.split("[,\s]+", line) if not attr == '']
+/root/.local/lib/python3.12/site-packages/outdated/__init__.py:36: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import parse_version
+/root/.local/lib/python3.12/site-packages/outdated/__init__.py:36: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import parse_version
+{"torch": "2.10.0+cu128", "pyg": "2.7.0", "faiss": "1.13.2", "numpy": "1.26.4", "python": "3.12.13", "cuda": "12.8", "device": "NVIDIA A100-SXM4-80GB"}
+hgood 17 training blocks 8192
+{"torch": "2.10.0+cu128", "pyg": "2.7.0", "faiss": "1.13.2", "numpy": "1.26.4", "python": "3.12.13", "cuda": "12.8", "device": "NVIDIA A100-SXM4-80GB"}
+hgood 41 training blocks 8192
+{"config": {"pair": "HDFS-v1", "seed": 17, "epochs": 40, "threads": 1, "clusters": 2, "alpha": 0.2, "layers": 5, "hidden_dim": 16, "lr": 0.0001, "batch_size": 128, "rw_dim": 16, "dg_dim": 16, "feat_dim": 17}, "train_graphs": 8192, "device": "cuda"}
+{"config": {"pair": "HDFS-v1", "seed": 41, "epochs": 40, "threads": 1, "clusters": 2, "alpha": 0.2, "layers": 5, "hidden_dim": 16, "lr": 0.0001, "batch_size": 128, "rw_dim": 16, "dg_dim": 16, "feat_dim": 17}, "train_graphs": 8192, "device": "cuda"}
+{"epoch": 1, "loss": 5.144744635288049, "seconds": 14.070964528713375}
+{"epoch": 1, "loss": 5.905258061556519, "seconds": 14.088119050953537}
+{"epoch": 10, "loss": -5.551733523541756, "seconds": 131.31302875466645}
+{"epoch": 10, "loss": -6.542363275527415, "seconds": 131.73776670591906}
+{"epoch": 20, "loss": -7.357011646318212, "seconds": 255.40071449568495}
+{"epoch": 20, "loss": -8.379188025687146, "seconds": 256.20299263484776}
+{"epoch": 30, "loss": -10.382413817934367, "seconds": 404.99848251370713}
+{"epoch": 30, "loss": -7.462587166402653, "seconds": 406.58825584780425}
+{"epoch": 40, "loss": -8.8013201347292, "seconds": 597.4455218049698}
+{"epoch": 40, "loss": -9.034833902777754, "seconds": 600.0857582842}
+finished hgood 17 c6e54587a9f56f9121aabf8dae16ec7f4af1686075c9e565f21259e5cfebd839
+{"torch": "2.10.0+cu128", "pyg": "2.7.0", "faiss": "1.13.2", "numpy": "1.26.4", "python": "3.12.13", "cuda": "12.8", "device": "NVIDIA A100-SXM4-80GB"}
+hgood 73 training blocks 8192
+{"config": {"pair": "HDFS-v1", "seed": 73, "epochs": 40, "threads": 1, "clusters": 2, "alpha": 0.2, "layers": 5, "hidden_dim": 16, "lr": 0.0001, "batch_size": 128, "rw_dim": 16, "dg_dim": 16, "feat_dim": 17}, "train_graphs": 8192, "device": "cuda"}
+finished hgood 41 d775315b5f098c03033dbbf7a16ee3ff2d666ca7cb3f60ca61e6427b2aaa3421
+{"torch": "2.10.0+cu128", "pyg": "2.7.0", "faiss": "1.13.2", "numpy": "1.26.4", "python": "3.12.13", "cuda": "12.8", "device": "NVIDIA A100-SXM4-80GB"}
+goodd 17 training blocks 8192
+HDFS-v1-17 1 11.067950825206935 5.493400022460314
+{"epoch": 1, "loss": 6.062183306876541, "seconds": 22.84528979891911}
+{"epoch": 10, "loss": -8.451889822118426, "seconds": 186.89424030622467}
+HDFS-v1-17 25 220.07032053219154 -6.089409039496633
+HDFS-v1-17 40 368.81486415909603 -5.590731904140004
+finished goodd 17 e52d062b18173dab21b4b32cd402906265a3b4ece8ec0d07f606bff750e2ea89
+{"torch": "2.10.0+cu128", "pyg": "2.7.0", "faiss": "1.13.2", "numpy": "1.26.4", "python": "3.12.13", "cuda": "12.8", "device": "NVIDIA A100-SXM4-80GB"}
+goodd 41 training blocks 8192
+HDFS-v1-41 1 9.880185305140913 5.470162808650672
+{"epoch": 20, "loss": -11.860800403045495, "seconds": 388.56582791591063}
+{"epoch": 30, "loss": -9.293647385997325, "seconds": 568.1040475429036}
+HDFS-v1-41 25 216.08741708425805 -6.9130715008215375
+HDFS-v1-41 40 365.7919845604338 -7.074223055257819
+finished goodd 41 fc45eb93a64c56b4718b9a700d182c836924e6f2fb3315077141bacf1d1497a2
+{"torch": "2.10.0+cu128", "pyg": "2.7.0", "faiss": "1.13.2", "numpy": "1.26.4", "python": "3.12.13", "cuda": "12.8", "device": "NVIDIA A100-SXM4-80GB"}
+goodd 73 training blocks 8192
+HDFS-v1-73 1 10.139502714853734 5.606412943296627
+{"epoch": 40, "loss": -10.339084569237432, "seconds": 774.012003089767}
+finished hgood 73 7505b981e717bb4b4b72bcae953897cb1eacbb7bda51cfb438bbd6c2bc2c5716
+HDFS-v1-73 25 193.21116922888905 -5.968563852491004
+HDFS-v1-73 40 295.95964874792844 -5.6758290417344615
+finished goodd 73 923a9e8918369713f7dd06d180bca29a94d446c4a321daddcab23f3dca321a57

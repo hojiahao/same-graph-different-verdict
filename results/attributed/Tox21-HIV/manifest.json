@@ -1,0 +1,59 @@
+{
+  "sources": {
+    "Tox21": {
+      "rows": 7831,
+      "fragments": 244,
+      "size": 17,
+      "duplicate": 120,
+      "invalid": 8,
+      "unique": 7442,
+      "overlap": 535,
+      "selected": 4096
+    },
+    "HIV": {
+      "rows": 41127,
+      "fragments": 3079,
+      "invalid": 7,
+      "size": 37,
+      "unique": 38004,
+      "overlap": 535,
+      "selected": 4096
+    }
+  },
+  "rdkit": "2025.09.6",
+  "files": {
+    "Tox21": [
+      "tox21.csv.gz",
+      "smiles",
+      "45d09792492ce049039dd24aa27b07fc79ce20c573187d4d90bcd178c0c0d360"
+    ],
+    "HIV": [
+      "HIV.csv",
+      "smiles",
+      "9ffa7fe57dc86c342627ee1d5255e937e2ab812393c73c4d16c697022f6e1d22"
+    ]
+  },
+  "sampling": "ascending SHA-256 of non-isomeric canonical SMILES after mutual exclusion",
+  "atom_features": {
+    "one_hot_atomic_numbers": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      14,
+      15,
+      16,
+      17,
+      35,
+      53,
+      "other"
+    ],
+    "numeric": [
+      "degree/4",
+      "formal_charge",
+      "total_H/4",
+      "aromatic"
+    ]
+  }
+}

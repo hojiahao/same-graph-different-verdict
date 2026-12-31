@@ -1,0 +1,57 @@
+/root/graph-study/vendor/HGOOD/data_loader.py:43: SyntaxWarning: invalid escape sequence '\s'
+  line = line.strip("\s\n")
+/root/graph-study/vendor/HGOOD/data_loader.py:44: SyntaxWarning: invalid escape sequence '\s'
+  attrs = [float(attr) for attr in re.split("[,\s]+", line) if not attr == '']
+/root/.local/lib/python3.12/site-packages/outdated/__init__.py:36: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import parse_version
+{"torch": "2.10.0+cu128", "pyg": "2.7.0", "faiss": "1.13.2", "numpy": "1.26.4", "python": "3.12.13", "cuda": "12.8", "device": "NVIDIA A100-SXM4-80GB"}
+Processing...
+Done!
+{"config": {"pair": "ENZYMES-PROTEINS", "seed": 17, "epochs": 400, "threads": 1, "clusters": 10, "alpha": 0.2, "layers": 5, "hidden_dim": 16, "lr": 0.0001, "batch_size": 128, "rw_dim": 16, "dg_dim": 16, "feat_dim": 1}, "train_graphs": 300, "device": "cuda"}
+{"epoch": 1, "loss": 14.563320780992509, "seconds": 0.8477052547968924}
+{"epoch": 10, "loss": 14.0185947743119, "seconds": 5.1202677097171545}
+{"epoch": 20, "loss": 13.65993992068675, "seconds": 10.371034836862236}
+{"epoch": 30, "loss": 12.9280570009212, "seconds": 15.623066973872483}
+{"epoch": 40, "loss": 12.158690229523842, "seconds": 20.8905260078609}
+{"epoch": 50, "loss": 11.543319295462434, "seconds": 26.138240001630038}
+{"epoch": 60, "loss": 11.296881916650905, "seconds": 31.393090165685862}
+{"epoch": 70, "loss": 10.843643496718714, "seconds": 36.40417238464579}
+{"epoch": 80, "loss": 10.503163189508575, "seconds": 40.822781048715115}
+{"epoch": 90, "loss": 10.240976828749249, "seconds": 45.81752016581595}
+{"epoch": 100, "loss": 9.946013160128352, "seconds": 50.983204365707934}
+{"epoch": 110, "loss": 9.858238049515084, "seconds": 56.15596085507423}
+{"epoch": 120, "loss": 9.638847871111837, "seconds": 61.30401268368587}
+{"epoch": 130, "loss": 9.050983549325709, "seconds": 65.71756266104057}
+{"epoch": 140, "loss": 8.972519404462703, "seconds": 70.90405042096972}
+{"epoch": 150, "loss": 8.729421523735649, "seconds": 76.16209875466302}
+{"epoch": 160, "loss": 8.59947293648826, "seconds": 81.40669988794252}
+{"epoch": 170, "loss": 8.38745796658799, "seconds": 86.6639809529297}
+{"epoch": 180, "loss": 8.239932346868137, "seconds": 91.93991297390312}
+{"epoch": 190, "loss": 8.150546823964268, "seconds": 97.21446530800313}
+{"epoch": 200, "loss": 7.996822014758688, "seconds": 102.49925446463749}
+{"epoch": 210, "loss": 7.827914252733575, "seconds": 107.78020564978942}
+{"epoch": 220, "loss": 7.598377914350699, "seconds": 113.10417877603322}
+{"epoch": 230, "loss": 7.756054334525421, "seconds": 118.42215738864616}
+{"epoch": 240, "loss": 7.136557802417504, "seconds": 123.71020151069388}
+{"epoch": 250, "loss": 7.644519868416834, "seconds": 129.00784901389852}
+{"epoch": 260, "loss": 7.4630808708508125, "seconds": 134.26323641696945}
+{"epoch": 270, "loss": 7.338852678517713, "seconds": 139.22840358875692}
+{"epoch": 280, "loss": 7.202780581494406, "seconds": 144.37653773277998}
+{"epoch": 290, "loss": 7.388989176868818, "seconds": 149.55601952085271}
+{"epoch": 300, "loss": 6.48528314339357, "seconds": 154.71666510170326}
+{"epoch": 310, "loss": 6.2086322558983795, "seconds": 159.8803040329367}
+{"epoch": 320, "loss": 6.205589832189207, "seconds": 165.05817021103576}
+{"epoch": 330, "loss": 6.520510190065749, "seconds": 170.2001718627289}
+{"epoch": 340, "loss": 6.645420239633754, "seconds": 175.36595495184883}
+{"epoch": 350, "loss": 6.517321896342588, "seconds": 180.4916269350797}
+{"epoch": 360, "loss": 6.728941898889814, "seconds": 185.79540873784572}
+{"epoch": 370, "loss": 6.759653061046379, "seconds": 191.08986201882362}
+{"epoch": 380, "loss": 6.702428586670749, "seconds": 196.39695305097848}
+{"epoch": 390, "loss": 6.946987335342853, "seconds": 201.70232901489362}
+{"epoch": 400, "loss": 6.18546054204669, "seconds": 206.99236410064623}
+Processing...
+Done!
+Processing...
+Done!
+{"checks": 18, "rtol": 2e-05, "atol": 0.0002, "score_mismatches": 0, "decision_mismatches": 0, "max_abs_errors": {"b": 6.705522537231445e-08, "n": 1.1920928955078125e-06, "cross": 5.960464477539062e-07, "g": 5.659592846374295e-06, "full": 1.2323126522773009e-05}, "pair": "ENZYMES-PROTEINS", "seed": 17, "checkpoint_sha256": "420fc1bd5346dd3ebe70804ab4e29574be76b499a255069e336273172d1b2ed1", "export_sha256": "185b9780d607aa5bba2b80eb169b5f0bfecb01ba0e489576ad53de25c4850388"}
+{"radius": 1.2323126522773009e-05, "checks": 0, "decision_mismatches": 0}

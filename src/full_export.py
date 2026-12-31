@@ -165,7 +165,7 @@ def check_margins(model, checkpoint, graphs, roles, device, replay_dir, batches,
 
 
 @torch.inference_mode()
-def run(checkpoint_path, out, device, batches, margins_only=False):
+def run(checkpoint_path, out, device, batches, margins_only=False, splits_path=ROOT / 'results/splits.csv'):
     from full_data import load_split
     torch.backends.cuda.matmul.allow_tf32 = False
     torch.backends.cudnn.allow_tf32 = False
@@ -173,7 +173,8 @@ def run(checkpoint_path, out, device, batches, margins_only=False):
     model.eval()
     config = checkpoint['config']
     pair, seed = config['pair'], config['seed']
-    roles, graphs = load_split(pair, seed, rw_dim=config.get('rw_dim', 16), dg_dim=config.get('dg_dim', 16))
+    roles, graphs = load_split(pair, seed, rw_dim=config.get('rw_dim', 16),
+                               dg_dim=config.get('dg_dim', 16), splits_path=splits_path)
     if list(checkpoint['train_ids']) != roles['train']:
         raise ValueError('Ordered checkpoint training IDs differ from the held-out split')
     for name in ('exports', 'score-parity', 'replay'):
@@ -189,7 +190,7 @@ def run(checkpoint_path, out, device, batches, margins_only=False):
     else:
         export(model, checkpoint, graphs, device, export_path, checkpoint_sha)
         for batch in batches:
-            replay(export_path, ROOT / 'results/splits.csv', pair, seed, batch, out / 'replay')
+            replay(export_path, splits_path, pair, seed, batch, out / 'replay')
         report = validate(model, checkpoint, graphs, roles, device, export_path, out / 'replay', batches)
         report.update(pair=pair, seed=seed, checkpoint_sha256=checkpoint_sha,
                       export_sha256=hashlib.sha256(export_path.read_bytes()).hexdigest())

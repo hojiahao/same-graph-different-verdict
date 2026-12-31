@@ -1,0 +1,10 @@
+{
+  "method": "GLocalKD",
+  "pair": "BZR-COX2",
+  "seed": 41,
+  "epochs": 1,
+  "device": "cpu",
+  "repeats": 1,
+  "torch": "2.10.0+cpu",
+  "numpy": "2.5.5"
+}
